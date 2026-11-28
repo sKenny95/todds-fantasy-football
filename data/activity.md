@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sat Nov 28 2026, 05:14 AM ET · NFL week 12 · The Re-Todds
+Updated: Sat Nov 28 2026, 01:51 PM ET · NFL week 12 · The Re-Todds
 
 ## Trade offers
 
@@ -205,6 +205,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sat Nov 28, 01:03 PM ET | The Ghee-talians | FA ADDED | Josh Cameron | WR | JAX |
+| Sat Nov 28, 01:03 PM ET | The Ghee-talians | DROPPED | Ja'Kobi Lane | WR | BAL |
 | Fri Nov 27, 07:52 PM ET | Thr Short Bus | FA ADDED | Anthony Richardson Sr. | QB | IND |
 | Fri Nov 27, 07:52 PM ET | Thr Short Bus | DROPPED | Jordan Addison | WR | MIN |
 | Wed Nov 25, 10:02 PM ET | Frizztards | FA ADDED | Deshaun Watson | QB | CLE |
@@ -274,4 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Tue Nov 17, 09:01 AM ET | Baba Yaga Swede | DROPPED | Audric Estime | RB | NO |
 | Tue Nov 17, 07:07 AM ET | Christian McCracker | DROPPED | Brian Thomas Jr. | WR | JAX |
 | Sun Nov 15, 09:31 AM ET | The Slim Reapers | FA ADDED | MarShawn Lloyd | RB | GB |
-| Sun Nov 15, 09:20 AM ET | The Slim Reapers | DROPPED | Corey Kiner | RB | NE |
