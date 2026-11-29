@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sun Nov 29 2026, 03:39 AM ET · NFL week 12 · The Re-Todds
+Updated: Sun Nov 29 2026, 12:42 PM ET · NFL week 12 · The Re-Todds
 
 ## Trade offers
 
@@ -205,6 +205,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sun Nov 29, 08:46 AM ET | Tuten the train | FA ADDED | Brian Thomas Jr. | WR | JAX |
+| Sun Nov 29, 08:46 AM ET | Tuten the train | DROPPED | Omar Cooper Jr. | WR | NYJ |
 | Sat Nov 28, 01:03 PM ET | The Ghee-talians | FA ADDED | Josh Cameron | WR | JAX |
 | Sat Nov 28, 01:03 PM ET | The Ghee-talians | DROPPED | Ja'Kobi Lane | WR | BAL |
 | Fri Nov 27, 07:52 PM ET | Thr Short Bus | FA ADDED | Anthony Richardson Sr. | QB | IND |
@@ -274,5 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 18, 04:02 AM ET | Christian McCracker | WAIVER ADDED | Ryan Flournoy | WR | DAL |
 | Tue Nov 17, 10:16 PM ET | Brock Hard for TDs | DROPPED | Adonai Mitchell | WR | NYJ |
 | Tue Nov 17, 09:01 AM ET | Baba Yaga Swede | DROPPED | Audric Estime | RB | NO |
-| Tue Nov 17, 07:07 AM ET | Christian McCracker | DROPPED | Brian Thomas Jr. | WR | JAX |
-| Sun Nov 15, 09:31 AM ET | The Slim Reapers | FA ADDED | MarShawn Lloyd | RB | GB |
