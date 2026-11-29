@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sun Nov 29 2026, 12:42 PM ET · NFL week 12 · The Re-Todds
+Updated: Sun Nov 29 2026, 04:22 PM ET · NFL week 12 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 8-3-0, seed 2, waiver rank 10.
 
@@ -9,7 +9,7 @@ Updated: Sun Nov 29 2026, 12:42 PM ET · NFL week 12 · The Re-Todds
 | Seed | Team | Owner | Div | W-L-T | PF | PA | Streak | Waiver rank | ESPN playoff % | ESPN projected finish | Adds | Trades | Lineup moves |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Big Papa | Alex | East | 10-1-0 | 1512.9 | 1170.8 | W4 | 1 | 100.0 | 1 | 29 | 3 | 68 |
-| 2 | Brock Hard for TDs **(me)** | Sina | West | 8-3-0 | 1447.7 | 1076.2 | L1 | 10 | 100.0 | 2 | 14 | 1 | 47 |
+| 2 | Brock Hard for TDs **(me)** | Sina | West | 8-3-0 | 1447.7 | 1076.2 | L1 | 10 | 100.0 | 2 | 14 | 1 | 48 |
 | 3 | The Ghee-talians | Christian | East | 7-4-0 | 1430.1 | 1386.3 | W1 | 5 | 96.4 | 5 | 18 | 3 | 82 |
 | 4 | Baba Yaga Swede | Victor | East | 7-4-0 | 1370.1 | 1307.7 | W2 | 3 | 96.9 | 4 | 4 | 3 | 45 |
 | 5 | the blind side | Nick | West | 7-4-0 | 1250.5 | 1201.0 | L2 | 6 | 98.4 | 3 | 26 | 5 | 102 |
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Frizztards | 63.1 | 110.72 | vs | Baba Yaga Swede | 0.0 | 129.0 |
-| the blind side | 62.5 | 157.87 | vs | The Ghee-talians | 45.0 | 118.0 |
-| GioDoesCokeOnKamara | 25.8 | 109.16 | vs | Big Papa | 73.82 | 117.5 |
-| Brock Hard for TDs | 93.2 | 165.27 | vs | The Slim Reapers | 81.16 | 117.53 |
-| Tuten the train | 28.7 | 98.15 | vs | Thr Short Bus | 6.0 | 110.21 |
-| Murderapolis | 13.24 | 88.35 | vs | Christian McCracker | 46.44 | 99.88 |
+| Frizztards | 79.9 | 113.33 | vs | Baba Yaga Swede | 18.4 | 125.88 |
+| the blind side | 111.14 | 130.74 | vs | The Ghee-talians | 93.6 | 123.86 |
+| GioDoesCokeOnKamara | 59.74 | 94.22 | vs | Big Papa | 73.82 | 117.26 |
+| Brock Hard for TDs | 179.82 | 187.35 | vs | The Slim Reapers | 110.46 | 123.38 |
+| Tuten the train | 44.4 | 95.64 | vs | Thr Short Bus | 87.52 | 110.48 |
+| Murderapolis | 78.04 | 88.9 | vs | Christian McCracker | 60.74 | 86.45 |
 
 ## My schedule
 
