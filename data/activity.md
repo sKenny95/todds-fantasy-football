@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Tue Dec 01 2026, 05:45 AM ET · NFL week 13 · The Re-Todds
+Updated: Wed Dec 02 2026, 03:52 AM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -176,6 +176,7 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Wanted | Would have dropped |
 |---|---|---|---|
+| Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | Sam Roush | Michael Mayer |
 | Tue Nov 24, 12:55 PM ET | Christian McCracker | Harrison Butker | Chad Ryland |
 | Tue Nov 24, 12:35 PM ET | Christian McCracker | Justice Hill | Rachaad White |
 | Tue Nov 24, 07:26 AM ET | The Ghee-talians | Anthony Richardson Sr. | Baker Mayfield |
@@ -205,6 +206,23 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Brandon McManus | K | LAR |
+| Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Malachi Fields | WR | NYG |
+| Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Antonio Williams | WR | WSH |
+| Wed Dec 02, 03:09 AM ET | Christian McCracker | DROPPED | Ryan Flournoy | WR | DAL |
+| Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Marvin Harrison Jr. | WR | HOU |
+| Wed Dec 02, 03:09 AM ET | The Ghee-talians | WAIVER ADDED | Raiders D/ST | D/ST | LV |
+| Wed Dec 02, 03:09 AM ET | The Ghee-talians | DROPPED | Panthers D/ST | D/ST | CAR |
+| Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Eagles D/ST | D/ST | PHI |
+| Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Jets D/ST | D/ST | NYJ |
+| Wed Dec 02, 03:09 AM ET | Brock Hard for TDs | WAIVER ADDED | Sam Roush | TE | CHI |
+| Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Chris Rodriguez Jr. | RB | JAX |
+| Wed Dec 02, 03:09 AM ET | Christian McCracker | DROPPED | Kaelon Black | RB | SF |
+| Wed Dec 02, 03:09 AM ET | The Ghee-talians | DROPPED | Baker Mayfield | QB | TB |
+| Wed Dec 02, 03:09 AM ET | The Ghee-talians | WAIVER ADDED | Joe Milton III | QB | PHI |
+| Tue Dec 01, 12:20 PM ET | Christian McCracker | DROPPED | Harrison Butker | K | KC |
+| Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | DROPPED | Terrance Ferguson | TE | LAR |
+| Tue Dec 01, 11:11 AM ET | Frizztards | DROPPED | Deshaun Watson | QB | CLE |
 | Sun Nov 29, 08:46 AM ET | Tuten the train | FA ADDED | Brian Thomas Jr. | WR | JAX |
 | Sun Nov 29, 08:46 AM ET | Tuten the train | DROPPED | Omar Cooper Jr. | WR | NYJ |
 | Sat Nov 28, 01:03 PM ET | The Ghee-talians | FA ADDED | Josh Cameron | WR | JAX |
@@ -258,21 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 18, 11:56 AM ET | Murderapolis | DROPPED | Tutu Atwell | WR | LAR |
 | Wed Nov 18, 10:56 AM ET | Murderapolis | FA ADDED | Lions D/ST | D/ST | DET |
 | Wed Nov 18, 10:56 AM ET | Murderapolis | DROPPED | Raiders D/ST | D/ST | LV |
-| Wed Nov 18, 09:35 AM ET | the blind side | FA ADDED | Courtland Sutton | WR | DEN |
-| Wed Nov 18, 09:35 AM ET | the blind side | DROPPED | Tyreek Hill | WR | None |
-| Wed Nov 18, 09:31 AM ET | the blind side | FA ADDED | Mike Gesicki | TE | CIN |
-| Wed Nov 18, 09:31 AM ET | the blind side | DROPPED | AJ Barner | TE | SEA |
-| Wed Nov 18, 09:30 AM ET | Big Papa | FA ADDED | Joey Slye | K | TEN |
-| Wed Nov 18, 09:30 AM ET | Big Papa | DROPPED | Brandon McManus | K | LAR |
-| Wed Nov 18, 09:29 AM ET | Big Papa | DROPPED | Carson Beck | QB | ARI |
-| Wed Nov 18, 09:29 AM ET | Big Papa | FA ADDED | Jacoby Brissett | QB | BAL |
-| Wed Nov 18, 09:01 AM ET | Brock Hard for TDs | FA ADDED | Seth McGowan | RB | IND |
-| Wed Nov 18, 09:01 AM ET | Brock Hard for TDs | DROPPED | Woody Marks | RB | HOU |
-| Wed Nov 18, 09:00 AM ET | Brock Hard for TDs | FA ADDED | Michael Mayer | TE | LV |
-| Wed Nov 18, 04:02 AM ET | Tuten the train | WAIVER ADDED | Pat Bryant | WR | DEN |
-| Wed Nov 18, 04:02 AM ET | Tuten the train | DROPPED | Wan'Dale Robinson | WR | TEN |
-| Wed Nov 18, 04:02 AM ET | Brock Hard for TDs | DROPPED | Geno Smith | QB | NYJ |
-| Wed Nov 18, 04:02 AM ET | Brock Hard for TDs | WAIVER ADDED | Cam Ward | QB | TEN |
-| Wed Nov 18, 04:02 AM ET | Christian McCracker | WAIVER ADDED | Ryan Flournoy | WR | DAL |
-| Tue Nov 17, 10:16 PM ET | Brock Hard for TDs | DROPPED | Adonai Mitchell | WR | NYJ |
-| Tue Nov 17, 09:01 AM ET | Baba Yaga Swede | DROPPED | Audric Estime | RB | NO |
