@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Wed Dec 02 2026, 03:52 AM ET · NFL week 13 · The Re-Todds
+Updated: Thu Dec 03 2026, 06:23 AM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,22 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 02, 09:42 PM ET | Thr Short Bus | DROPPED | Mark Andrews | TE | BAL |
+| Wed Dec 02, 09:42 PM ET | Thr Short Bus | FA ADDED | Greg Dulcich | TE | MIA |
+| Wed Dec 02, 04:34 PM ET | Tuten the train | FA ADDED | Shedeur Sanders | QB | CLE |
+| Wed Dec 02, 04:34 PM ET | Tuten the train | DROPPED | Tyler Shough | QB | NO |
+| Wed Dec 02, 02:10 PM ET | Tuten the train | DROPPED | Brian Thomas Jr. | WR | JAX |
+| Wed Dec 02, 02:10 PM ET | Tuten the train | FA ADDED | Treylon Burks | WR | WSH |
+| Wed Dec 02, 10:34 AM ET | Tuten the train | FA ADDED | AJ Barner | TE | SEA |
+| Wed Dec 02, 10:34 AM ET | Tuten the train | DROPPED | Darren Waller | TE | CAR |
+| Wed Dec 02, 08:36 AM ET | the blind side | DROPPED | Courtland Sutton | WR | DEN |
+| Wed Dec 02, 08:36 AM ET | the blind side | FA ADDED | Simi Fehoko | WR | ARI |
+| Wed Dec 02, 08:35 AM ET | the blind side | DROPPED | Malik Washington | WR | MIA |
+| Wed Dec 02, 08:35 AM ET | the blind side | FA ADDED | Chimere Dike | WR | TEN |
+| Wed Dec 02, 08:34 AM ET | Murderapolis | FA ADDED | Jordan Addison | WR | MIN |
+| Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Jack Bech | WR | LV |
+| Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
+| Wed Dec 02, 08:34 AM ET | Murderapolis | FA ADDED | Tyler Allgeier | RB | ARI |
 | Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Brandon McManus | K | LAR |
 | Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Malachi Fields | WR | NYG |
 | Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Antonio Williams | WR | WSH |
@@ -260,19 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Thu Nov 19, 07:36 PM ET | The Slim Reapers | FA ADDED | Michael Pittman Jr. | WR | PIT |
 | Thu Nov 19, 03:52 PM ET | GioDoesCokeOnKamara | DROPPED | Tyler Loop | K | BAL |
 | Thu Nov 19, 03:52 PM ET | GioDoesCokeOnKamara | FA ADDED | Cairo Santos | K | CHI |
-| Thu Nov 19, 02:10 PM ET | Tuten the train | FA ADDED | Roman Wilson | WR | PIT |
-| Thu Nov 19, 02:10 PM ET | Tuten the train | DROPPED | Pat Bryant | WR | DEN |
-| Thu Nov 19, 04:02 AM ET | Murderapolis | WAIVER ADDED | Adonai Mitchell | WR | NYJ |
-| Thu Nov 19, 04:02 AM ET | Murderapolis | DROPPED | Khalil Shakir | WR | BUF |
-| Thu Nov 19, 12:33 AM ET | The Slim Reapers | FA ADDED | Chris Godwin Jr. | WR | TB |
-| Thu Nov 19, 12:33 AM ET | The Slim Reapers | DROPPED | DeMario Douglas | WR | NE |
-| Thu Nov 19, 12:32 AM ET | The Slim Reapers | FA ADDED | Bam Knight | RB | ARI |
-| Thu Nov 19, 12:32 AM ET | The Slim Reapers | DROPPED | MarShawn Lloyd | RB | GB |
-| Wed Nov 18, 08:59 PM ET | The Ghee-talians | FA ADDED | Ja'Kobi Lane | WR | BAL |
-| Wed Nov 18, 08:59 PM ET | The Ghee-talians | DROPPED | Xavier Worthy | WR | KC |
-| Wed Nov 18, 04:40 PM ET | Big Papa | FA ADDED | Jalon Daniels | QB | TB |
-| Wed Nov 18, 04:40 PM ET | Big Papa | DROPPED | Jacoby Brissett | QB | BAL |
-| Wed Nov 18, 11:56 AM ET | Murderapolis | FA ADDED | Elic Ayomanor | WR | TEN |
-| Wed Nov 18, 11:56 AM ET | Murderapolis | DROPPED | Tutu Atwell | WR | LAR |
-| Wed Nov 18, 10:56 AM ET | Murderapolis | FA ADDED | Lions D/ST | D/ST | DET |
-| Wed Nov 18, 10:56 AM ET | Murderapolis | DROPPED | Raiders D/ST | D/ST | LV |
