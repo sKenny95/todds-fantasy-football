@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Fri Dec 04 2026, 11:55 AM ET · NFL week 13 · The Re-Todds
+Updated: Fri Dec 04 2026, 06:51 PM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Fri Dec 04, 04:36 PM ET | Murderapolis | DROPPED | Jadarian Price | RB | SEA |
+| Fri Dec 04, 04:36 PM ET | Murderapolis | FA ADDED | Samaje Perine | RB | CIN |
 | Thu Dec 03, 07:37 PM ET | Murderapolis | FA ADDED | Treylon Burks | WR | WSH |
 | Thu Dec 03, 07:37 PM ET | Murderapolis | DROPPED | Devaughn Vele | WR | NO |
 | Thu Dec 03, 06:49 PM ET | Frizztards | FA ADDED | Mack Hollins | WR | NE |
@@ -274,4 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Tue Nov 24, 08:00 AM ET | the blind side | DROPPED | Tyler Allgeier | RB | ARI |
 | Mon Nov 23, 11:53 AM ET | Christian McCracker | DROPPED | Drake Maye | QB | NE |
 | Mon Nov 23, 11:53 AM ET | Christian McCracker | FA ADDED | Sam Darnold | QB | SEA |
-| Sat Nov 21, 04:51 PM ET | Thr Short Bus | FA ADDED | Xavier Worthy | WR | KC |
