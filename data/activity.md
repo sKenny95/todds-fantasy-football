@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 03 2026, 06:23 AM ET · NFL week 13 · The Re-Todds
+Updated: Fri Dec 04 2026, 02:49 AM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,14 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 03, 07:37 PM ET | Murderapolis | FA ADDED | Treylon Burks | WR | WSH |
+| Thu Dec 03, 07:37 PM ET | Murderapolis | DROPPED | Devaughn Vele | WR | NO |
+| Thu Dec 03, 06:49 PM ET | Frizztards | FA ADDED | Mack Hollins | WR | NE |
+| Thu Dec 03, 06:43 PM ET | Frizztards | FA ADDED | Baker Mayfield | QB | TB |
+| Thu Dec 03, 06:40 PM ET | Frizztards | DROPPED | Kenny Gainwell | RB | TB |
+| Thu Dec 03, 06:40 PM ET | Frizztards | FA ADDED | Woody Marks | RB | HOU |
+| Thu Dec 03, 01:52 PM ET | Tuten the train | FA ADDED | Omar Cooper Jr. | WR | NYJ |
+| Thu Dec 03, 01:52 PM ET | Tuten the train | DROPPED | Treylon Burks | WR | WSH |
 | Wed Dec 02, 09:42 PM ET | Thr Short Bus | DROPPED | Mark Andrews | TE | BAL |
 | Wed Dec 02, 09:42 PM ET | Thr Short Bus | FA ADDED | Greg Dulcich | TE | MIA |
 | Wed Dec 02, 04:34 PM ET | Tuten the train | FA ADDED | Shedeur Sanders | QB | CLE |
@@ -267,12 +275,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Mon Nov 23, 11:53 AM ET | Christian McCracker | DROPPED | Drake Maye | QB | NE |
 | Mon Nov 23, 11:53 AM ET | Christian McCracker | FA ADDED | Sam Darnold | QB | SEA |
 | Sat Nov 21, 04:51 PM ET | Thr Short Bus | FA ADDED | Xavier Worthy | WR | KC |
-| Sat Nov 21, 04:50 PM ET | Thr Short Bus | DROPPED | Dontayvion Wicks | WR | PHI |
-| Sat Nov 21, 11:31 AM ET | Big Papa | DROPPED | Jalon Daniels | QB | TB |
-| Sat Nov 21, 11:31 AM ET | Big Papa | FA ADDED | Geno Smith | QB | NYJ |
-| Fri Nov 20, 12:54 PM ET | Tuten the train | FA ADDED | Khalil Shakir | WR | BUF |
-| Fri Nov 20, 12:54 PM ET | Tuten the train | DROPPED | Roman Wilson | WR | PIT |
-| Thu Nov 19, 07:36 PM ET | The Slim Reapers | DROPPED | Chris Godwin Jr. | WR | TB |
-| Thu Nov 19, 07:36 PM ET | The Slim Reapers | FA ADDED | Michael Pittman Jr. | WR | PIT |
-| Thu Nov 19, 03:52 PM ET | GioDoesCokeOnKamara | DROPPED | Tyler Loop | K | BAL |
-| Thu Nov 19, 03:52 PM ET | GioDoesCokeOnKamara | FA ADDED | Cairo Santos | K | CHI |
