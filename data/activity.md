@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sat Dec 05 2026, 02:31 AM ET · NFL week 13 · The Re-Todds
+Updated: Sat Dec 05 2026, 12:05 PM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sat Dec 05, 03:59 AM ET | Murderapolis | WAIVER ADDED | Devaughn Vele | WR | NO |
+| Sat Dec 05, 03:59 AM ET | Murderapolis | DROPPED | Treylon Burks | WR | WSH |
 | Sat Dec 05, 12:12 AM ET | The Ghee-talians | FA ADDED | Devin Singletary | RB | NYG |
 | Sat Dec 05, 12:12 AM ET | The Ghee-talians | DROPPED | De'Zhaun Stribling | WR | SF |
 | Fri Dec 04, 08:26 PM ET | the blind side | FA ADDED | Elic Ayomanor | WR | TEN |
@@ -273,5 +275,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 25, 08:26 AM ET | Murderapolis | DROPPED | Elic Ayomanor | WR | TEN |
 | Wed Nov 25, 08:20 AM ET | Brock Hard for TDs | DROPPED | Seth McGowan | RB | IND |
 | Wed Nov 25, 08:20 AM ET | Brock Hard for TDs | FA ADDED | Sione Vaki | RB | DET |
-| Wed Nov 25, 08:17 AM ET | Murderapolis | DROPPED | Mike Washington Jr. | RB | LV |
-| Wed Nov 25, 08:17 AM ET | Murderapolis | FA ADDED | Justice Hill | RB | BAL |
