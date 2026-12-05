@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sat Dec 05 2026, 12:05 PM ET · NFL week 13 · The Re-Todds
+Updated: Sat Dec 05 2026, 06:12 PM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sat Dec 05, 05:18 PM ET | the blind side | FA ADDED | Jashaun Corbin | RB | DAL |
+| Sat Dec 05, 05:18 PM ET | the blind side | DROPPED | Rachaad White | RB | WSH |
 | Sat Dec 05, 03:59 AM ET | Murderapolis | WAIVER ADDED | Devaughn Vele | WR | NO |
 | Sat Dec 05, 03:59 AM ET | Murderapolis | DROPPED | Treylon Burks | WR | WSH |
 | Sat Dec 05, 12:12 AM ET | The Ghee-talians | FA ADDED | Devin Singletary | RB | NYG |
@@ -273,5 +275,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 25, 09:42 AM ET | Christian McCracker | TRADE_RECEIVED | Kaelon Black | RB | SF |
 | Wed Nov 25, 08:26 AM ET | Murderapolis | FA ADDED | DeMario Douglas | WR | NE |
 | Wed Nov 25, 08:26 AM ET | Murderapolis | DROPPED | Elic Ayomanor | WR | TEN |
-| Wed Nov 25, 08:20 AM ET | Brock Hard for TDs | DROPPED | Seth McGowan | RB | IND |
-| Wed Nov 25, 08:20 AM ET | Brock Hard for TDs | FA ADDED | Sione Vaki | RB | DET |

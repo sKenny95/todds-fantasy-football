@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sat Dec 05 2026, 12:05 PM ET · NFL week 13 · The Re-Todds
+Updated: Sat Dec 05 2026, 06:12 PM ET · NFL week 13 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-3-0, seed 2, waiver rank 8.
 
@@ -10,7 +10,7 @@ Updated: Sat Dec 05 2026, 12:05 PM ET · NFL week 13 · The Re-Todds
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Big Papa | Alex | East | 11-1-0 | 1666.2 | 1295.1 | W5 | 1 | 100.0 | 1 | 29 | 3 | 71 |
 | 2 | Brock Hard for TDs **(me)** | Sina | West | 9-3-0 | 1645.8 | 1204.5 | W1 | 8 | 100.0 | 2 | 15 | 1 | 52 |
-| 3 | the blind side | Nick | West | 8-4-0 | 1397.4 | 1325.7 | W1 | 5 | 100.0 | 3 | 29 | 5 | 108 |
+| 3 | the blind side | Nick | West | 8-4-0 | 1397.4 | 1325.7 | W1 | 5 | 100.0 | 3 | 30 | 5 | 109 |
 | 4 | The Ghee-talians | Christian | East | 7-5-0 | 1554.9 | 1533.1 | L1 | 9 | 96.3 | 4 | 21 | 3 | 86 |
 | 5 | Baba Yaga Swede | Victor | East | 7-5-0 | 1465.6 | 1423.7 | L1 | 3 | 96.1 | 5 | 4 | 3 | 49 |
 | 6 | Frizztards | Spencer | West | 5-7-0 | 1393.8 | 1394.4 | W1 | 6 | 23.8 | 7 | 10 | 0 | 34 |
@@ -28,9 +28,9 @@ Scores are live points so far; Proj is ESPN's projected final.
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
 | The Ghee-talians | 0.0 | 107.91 | vs | Frizztards | 10.24 | 104.56 |
-| Big Papa | 19.0 | 128.99 | vs | the blind side | 0.0 | 113.56 |
-| The Slim Reapers | 0.0 | 119.73 | vs | GioDoesCokeOnKamara | 6.4 | 103.63 |
-| Thr Short Bus | 8.5 | 114.47 | vs | Brock Hard for TDs | 15.5 | 111.21 |
+| Big Papa | 19.0 | 128.99 | vs | the blind side | 0.0 | 114.68 |
+| The Slim Reapers | 0.0 | 119.79 | vs | GioDoesCokeOnKamara | 6.4 | 103.62 |
+| Thr Short Bus | 8.5 | 114.47 | vs | Brock Hard for TDs | 15.5 | 111.16 |
 | Christian McCracker | 3.0 | 107.31 | vs | Tuten the train | 9.2 | 112.85 |
 | Baba Yaga Swede | 0.0 | 124.39 | vs | Murderapolis | 0.0 | 109.23 |
 
