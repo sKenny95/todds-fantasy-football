@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Fri Dec 04 2026, 06:51 PM ET · NFL week 13 · The Re-Todds
+Updated: Sat Dec 05 2026, 02:31 AM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sat Dec 05, 12:12 AM ET | The Ghee-talians | FA ADDED | Devin Singletary | RB | NYG |
+| Sat Dec 05, 12:12 AM ET | The Ghee-talians | DROPPED | De'Zhaun Stribling | WR | SF |
+| Fri Dec 04, 08:26 PM ET | the blind side | FA ADDED | Elic Ayomanor | WR | TEN |
+| Fri Dec 04, 08:26 PM ET | the blind side | DROPPED | Chimere Dike | WR | TEN |
 | Fri Dec 04, 04:36 PM ET | Murderapolis | DROPPED | Jadarian Price | RB | SEA |
 | Fri Dec 04, 04:36 PM ET | Murderapolis | FA ADDED | Samaje Perine | RB | CIN |
 | Thu Dec 03, 07:37 PM ET | Murderapolis | FA ADDED | Treylon Burks | WR | WSH |
@@ -271,8 +275,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 25, 08:20 AM ET | Brock Hard for TDs | FA ADDED | Sione Vaki | RB | DET |
 | Wed Nov 25, 08:17 AM ET | Murderapolis | DROPPED | Mike Washington Jr. | RB | LV |
 | Wed Nov 25, 08:17 AM ET | Murderapolis | FA ADDED | Justice Hill | RB | BAL |
-| Wed Nov 25, 07:16 AM ET | Christian McCracker | DROPPED | Chad Ryland | K | ARI |
-| Wed Nov 25, 07:16 AM ET | Christian McCracker | FA ADDED | Harrison Butker | K | KC |
-| Tue Nov 24, 08:00 AM ET | the blind side | DROPPED | Tyler Allgeier | RB | ARI |
-| Mon Nov 23, 11:53 AM ET | Christian McCracker | DROPPED | Drake Maye | QB | NE |
-| Mon Nov 23, 11:53 AM ET | Christian McCracker | FA ADDED | Sam Darnold | QB | SEA |
