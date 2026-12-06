@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sun Dec 06 2026, 12:00 PM ET · NFL week 13 · The Re-Todds
+Updated: Sun Dec 06 2026, 04:22 PM ET · NFL week 13 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-3-0, seed 2, waiver rank 8.
 
@@ -11,13 +11,13 @@ Updated: Sun Dec 06 2026, 12:00 PM ET · NFL week 13 · The Re-Todds
 | 1 | Big Papa | Alex | East | 11-1-0 | 1666.2 | 1295.1 | W5 | 1 | 100.0 | 1 | 29 | 3 | 72 |
 | 2 | Brock Hard for TDs **(me)** | Sina | West | 9-3-0 | 1645.8 | 1204.5 | W1 | 8 | 100.0 | 2 | 15 | 1 | 55 |
 | 3 | the blind side | Nick | West | 8-4-0 | 1397.4 | 1325.7 | W1 | 5 | 100.0 | 3 | 30 | 5 | 109 |
-| 4 | The Ghee-talians | Christian | East | 7-5-0 | 1554.9 | 1533.1 | L1 | 9 | 96.1 | 4 | 21 | 3 | 86 |
-| 5 | Baba Yaga Swede | Victor | East | 7-5-0 | 1465.6 | 1423.7 | L1 | 3 | 95.6 | 5 | 4 | 3 | 49 |
-| 6 | Frizztards | Spencer | West | 5-7-0 | 1393.8 | 1394.4 | W1 | 6 | 23.2 | 7 | 10 | 0 | 34 |
+| 4 | The Ghee-talians | Christian | East | 7-5-0 | 1554.9 | 1533.1 | L1 | 9 | 96.1 | 4 | 21 | 3 | 88 |
+| 5 | Baba Yaga Swede | Victor | East | 7-5-0 | 1465.6 | 1423.7 | L1 | 3 | 95.6 | 5 | 4 | 3 | 50 |
+| 6 | Frizztards | Spencer | West | 5-7-0 | 1393.8 | 1394.4 | W1 | 6 | 23.2 | 7 | 10 | 0 | 35 |
 | 7 | Christian McCracker | devin | East | 5-7-0 | 1270.8 | 1298.8 | W3 | 11 | 25.4 | 8 | 16 | 2 | 89 |
 | 8 | Thr Short Bus | Dunbarr | East | 5-7-0 | 1338.6 | 1360.6 | W1 | 2 | 27.7 | 6 | 6 | 3 | 52 |
-| 9 | Murderapolis | Toby | West | 5-7-0 | 1174.2 | 1385.0 | L1 | 12 | 19.2 | 9 | 41 | 2 | 157 |
-| 10 | Tuten the train | Aziz | West | 5-7-0 | 1203.0 | 1419.3 | L1 | 10 | 12.9 | 10 | 29 | 3 | 90 |
+| 9 | Murderapolis | Toby | West | 5-7-0 | 1174.2 | 1385.0 | L1 | 12 | 19.2 | 9 | 41 | 2 | 158 |
+| 10 | Tuten the train | Aziz | West | 5-7-0 | 1203.0 | 1419.3 | L1 | 10 | 12.9 | 10 | 30 | 3 | 91 |
 | 11 | The Slim Reapers | Yovani | East | 3-9-0 | 1325.1 | 1517.6 | L3 | 7 | 0.0 | 11 | 38 | 2 | 155 |
 | 12 | GioDoesCokeOnKamara | Andy | West | 2-10-0 | 1228.5 | 1506.2 | L3 | 4 | 0.0 | 12 | 18 | 3 | 58 |
 
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| The Ghee-talians | 0.0 | 106.95 | vs | Frizztards | 10.24 | 103.17 |
-| Big Papa | 19.0 | 125.13 | vs | the blind side | 0.0 | 112.98 |
-| The Slim Reapers | 0.0 | 119.77 | vs | GioDoesCokeOnKamara | 6.4 | 103.72 |
-| Thr Short Bus | 8.5 | 115.84 | vs | Brock Hard for TDs | 15.5 | 105.45 |
-| Christian McCracker | 3.0 | 106.06 | vs | Tuten the train | 9.2 | 109.84 |
-| Baba Yaga Swede | 0.0 | 110.28 | vs | Murderapolis | 0.0 | 108.61 |
+| The Ghee-talians | 31.02 | 109.53 | vs | Frizztards | 55.44 | 95.15 |
+| Big Papa | 115.76 | 134.99 | vs | the blind side | 68.14 | 104.8 |
+| The Slim Reapers | 50.2 | 107.19 | vs | GioDoesCokeOnKamara | 28.6 | 89.59 |
+| Thr Short Bus | 82.92 | 106.23 | vs | Brock Hard for TDs | 75.46 | 93.91 |
+| Christian McCracker | 60.6 | 101.12 | vs | Tuten the train | 63.56 | 100.19 |
+| Baba Yaga Swede | 62.7 | 96.54 | vs | Murderapolis | 42.1 | 124.62 |
 
 ## My schedule
 

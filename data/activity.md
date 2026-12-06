@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sun Dec 06 2026, 12:00 PM ET · NFL week 13 · The Re-Todds
+Updated: Sun Dec 06 2026, 04:22 PM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sun Dec 06, 12:55 PM ET | Tuten the train | DROPPED | AJ Barner | TE | SEA |
+| Sun Dec 06, 12:55 PM ET | Tuten the train | FA ADDED | Gunnar Helm | TE | TEN |
 | Sat Dec 05, 07:10 PM ET | Thr Short Bus | DROPPED | Anthony Richardson Sr. | QB | IND |
 | Sat Dec 05, 05:18 PM ET | the blind side | FA ADDED | Jashaun Corbin | RB | DAL |
 | Sat Dec 05, 05:18 PM ET | the blind side | DROPPED | Rachaad White | RB | WSH |
@@ -270,7 +272,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 25, 07:07 PM ET | Murderapolis | DROPPED | DeMario Douglas | WR | NE |
 | Wed Nov 25, 03:53 PM ET | Baba Yaga Swede | FA ADDED | Brandon Aiyuk | WR | None |
 | Wed Nov 25, 03:53 PM ET | Baba Yaga Swede | DROPPED | Tre Tucker | WR | LV |
-| Wed Nov 25, 09:42 AM ET | Christian McCracker | TRADE_SENT | Rachaad White | RB | WSH |
-| Wed Nov 25, 09:42 AM ET | the blind side | TRADE_RECEIVED | Rachaad White | RB | WSH |
-| Wed Nov 25, 09:42 AM ET | the blind side | TRADE_SENT | Kaelon Black | RB | SF |
-| Wed Nov 25, 09:42 AM ET | Christian McCracker | TRADE_RECEIVED | Kaelon Black | RB | SF |
