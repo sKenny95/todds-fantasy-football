@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sat Dec 05 2026, 06:12 PM ET · NFL week 13 · The Re-Todds
+Updated: Sun Dec 06 2026, 02:19 AM ET · NFL week 13 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-3-0, seed 2, waiver rank 8.
 
@@ -15,7 +15,7 @@ Updated: Sat Dec 05 2026, 06:12 PM ET · NFL week 13 · The Re-Todds
 | 5 | Baba Yaga Swede | Victor | East | 7-5-0 | 1465.6 | 1423.7 | L1 | 3 | 96.1 | 5 | 4 | 3 | 49 |
 | 6 | Frizztards | Spencer | West | 5-7-0 | 1393.8 | 1394.4 | W1 | 6 | 23.8 | 7 | 10 | 0 | 34 |
 | 7 | Christian McCracker | devin | East | 5-7-0 | 1270.8 | 1298.8 | W3 | 11 | 25.2 | 8 | 16 | 2 | 89 |
-| 8 | Thr Short Bus | Dunbarr | East | 5-7-0 | 1338.6 | 1360.6 | W1 | 2 | 26.6 | 6 | 6 | 3 | 51 |
+| 8 | Thr Short Bus | Dunbarr | East | 5-7-0 | 1338.6 | 1360.6 | W1 | 2 | 26.6 | 6 | 6 | 3 | 52 |
 | 9 | Murderapolis | Toby | West | 5-7-0 | 1174.2 | 1385.0 | L1 | 12 | 17.6 | 9 | 41 | 2 | 157 |
 | 10 | Tuten the train | Aziz | West | 5-7-0 | 1203.0 | 1419.3 | L1 | 10 | 14.3 | 10 | 29 | 3 | 90 |
 | 11 | The Slim Reapers | Yovani | East | 3-9-0 | 1325.1 | 1517.6 | L3 | 7 | 0.0 | 11 | 38 | 2 | 155 |
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| The Ghee-talians | 0.0 | 107.91 | vs | Frizztards | 10.24 | 104.56 |
-| Big Papa | 19.0 | 128.99 | vs | the blind side | 0.0 | 114.68 |
-| The Slim Reapers | 0.0 | 119.79 | vs | GioDoesCokeOnKamara | 6.4 | 103.62 |
-| Thr Short Bus | 8.5 | 114.47 | vs | Brock Hard for TDs | 15.5 | 111.16 |
-| Christian McCracker | 3.0 | 107.31 | vs | Tuten the train | 9.2 | 112.85 |
-| Baba Yaga Swede | 0.0 | 124.39 | vs | Murderapolis | 0.0 | 109.23 |
+| The Ghee-talians | 0.0 | 107.32 | vs | Frizztards | 10.24 | 104.41 |
+| Big Papa | 19.0 | 128.33 | vs | the blind side | 0.0 | 114.19 |
+| The Slim Reapers | 0.0 | 119.77 | vs | GioDoesCokeOnKamara | 6.4 | 103.59 |
+| Thr Short Bus | 8.5 | 116.22 | vs | Brock Hard for TDs | 15.5 | 107.58 |
+| Christian McCracker | 3.0 | 106.61 | vs | Tuten the train | 9.2 | 111.95 |
+| Baba Yaga Swede | 0.0 | 124.49 | vs | Murderapolis | 0.0 | 109.21 |
 
 ## My schedule
 

@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sat Dec 05 2026, 06:12 PM ET · NFL week 13 · The Re-Todds
+Updated: Sun Dec 06 2026, 02:19 AM ET · NFL week 13 · The Re-Todds
 
 ## Trade offers
 
@@ -206,6 +206,7 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sat Dec 05, 07:10 PM ET | Thr Short Bus | DROPPED | Anthony Richardson Sr. | QB | IND |
 | Sat Dec 05, 05:18 PM ET | the blind side | FA ADDED | Jashaun Corbin | RB | DAL |
 | Sat Dec 05, 05:18 PM ET | the blind side | DROPPED | Rachaad White | RB | WSH |
 | Sat Dec 05, 03:59 AM ET | Murderapolis | WAIVER ADDED | Devaughn Vele | WR | NO |
@@ -273,5 +274,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Nov 25, 09:42 AM ET | the blind side | TRADE_RECEIVED | Rachaad White | RB | WSH |
 | Wed Nov 25, 09:42 AM ET | the blind side | TRADE_SENT | Kaelon Black | RB | SF |
 | Wed Nov 25, 09:42 AM ET | Christian McCracker | TRADE_RECEIVED | Kaelon Black | RB | SF |
-| Wed Nov 25, 08:26 AM ET | Murderapolis | FA ADDED | DeMario Douglas | WR | NE |
-| Wed Nov 25, 08:26 AM ET | Murderapolis | DROPPED | Elic Ayomanor | WR | TEN |
