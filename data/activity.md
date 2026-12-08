@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Tue Dec 08 2026, 02:37 AM ET · NFL week 13 · The Re-Todds
+Updated: Tue Dec 08 2026, 03:18 PM ET · NFL week 14 · The Re-Todds
 
 ## Trade offers
 
@@ -176,6 +176,7 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Wanted | Would have dropped |
 |---|---|---|---|
+| Tue Dec 08, 01:16 PM ET | Tuten the train | Cade Otton | Gunnar Helm |
 | Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | Sam Roush | Michael Mayer |
 | Tue Nov 24, 12:55 PM ET | Christian McCracker | Harrison Butker | Chad Ryland |
 | Tue Nov 24, 12:35 PM ET | Christian McCracker | Justice Hill | Rachaad White |
