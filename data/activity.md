@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Wed Dec 09 2026, 12:37 AM ET · NFL week 14 · The Re-Todds
+Updated: Wed Dec 09 2026, 03:40 PM ET · NFL week 14 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,16 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 09, 01:32 PM ET | Big Papa | DROPPED | Geno Smith | QB | NYJ |
+| Wed Dec 09, 01:32 PM ET | Big Papa | FA ADDED | Anthony Richardson Sr. | QB | IND |
+| Wed Dec 09, 09:05 AM ET | Tuten the train | DROPPED | Gunnar Helm | TE | TEN |
+| Wed Dec 09, 09:05 AM ET | Tuten the train | FA ADDED | AJ Barner | TE | SEA |
+| Wed Dec 09, 08:56 AM ET | Murderapolis | FA ADDED | Panthers D/ST | D/ST | CAR |
+| Wed Dec 09, 08:56 AM ET | Murderapolis | DROPPED | Giants D/ST | D/ST | NYG |
+| Wed Dec 09, 08:56 AM ET | Murderapolis | DROPPED | Samaje Perine | RB | CIN |
+| Wed Dec 09, 08:56 AM ET | Murderapolis | FA ADDED | Justice Hill | RB | BAL |
+| Wed Dec 09, 08:52 AM ET | Big Papa | FA ADDED | Pat Bryant | WR | DEN |
+| Wed Dec 09, 08:52 AM ET | Big Papa | DROPPED | Xavier Hutchinson | WR | HOU |
 | Sun Dec 06, 12:55 PM ET | Tuten the train | DROPPED | AJ Barner | TE | SEA |
 | Sun Dec 06, 12:55 PM ET | Tuten the train | FA ADDED | Gunnar Helm | TE | TEN |
 | Sat Dec 05, 07:10 PM ET | Thr Short Bus | DROPPED | Anthony Richardson Sr. | QB | IND |
@@ -265,11 +275,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Sun Nov 29, 08:46 AM ET | Tuten the train | DROPPED | Omar Cooper Jr. | WR | NYJ |
 | Sat Nov 28, 01:03 PM ET | The Ghee-talians | FA ADDED | Josh Cameron | WR | JAX |
 | Sat Nov 28, 01:03 PM ET | The Ghee-talians | DROPPED | Ja'Kobi Lane | WR | BAL |
-| Fri Nov 27, 07:52 PM ET | Thr Short Bus | FA ADDED | Anthony Richardson Sr. | QB | IND |
-| Fri Nov 27, 07:52 PM ET | Thr Short Bus | DROPPED | Jordan Addison | WR | MIN |
-| Wed Nov 25, 10:02 PM ET | Frizztards | FA ADDED | Deshaun Watson | QB | CLE |
-| Wed Nov 25, 10:02 PM ET | Frizztards | DROPPED | Aaron Rodgers | QB | None |
-| Wed Nov 25, 07:07 PM ET | Murderapolis | FA ADDED | Jack Bech | WR | LV |
-| Wed Nov 25, 07:07 PM ET | Murderapolis | DROPPED | DeMario Douglas | WR | NE |
-| Wed Nov 25, 03:53 PM ET | Baba Yaga Swede | FA ADDED | Brandon Aiyuk | WR | None |
-| Wed Nov 25, 03:53 PM ET | Baba Yaga Swede | DROPPED | Tre Tucker | WR | LV |
