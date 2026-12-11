@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 10 2026, 04:27 AM ET · NFL week 14 · The Re-Todds
+Updated: Thu Dec 10 2026, 10:19 PM ET · NFL week 14 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 10, 06:23 PM ET | The Slim Reapers | DROPPED | Bam Knight | RB | ARI |
+| Thu Dec 10, 06:23 PM ET | The Slim Reapers | FA ADDED | Jaylen Wright | RB | MIA |
+| Thu Dec 10, 03:02 PM ET | Baba Yaga Swede | FA ADDED | Colts D/ST | D/ST | IND |
+| Thu Dec 10, 03:02 PM ET | Baba Yaga Swede | DROPPED | Bengals D/ST | D/ST | CIN |
 | Wed Dec 09, 01:32 PM ET | Big Papa | DROPPED | Geno Smith | QB | NYJ |
 | Wed Dec 09, 01:32 PM ET | Big Papa | FA ADDED | Anthony Richardson Sr. | QB | IND |
 | Wed Dec 09, 09:05 AM ET | Tuten the train | DROPPED | Gunnar Helm | TE | TEN |
@@ -272,6 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | DROPPED | Terrance Ferguson | TE | LAR |
 | Tue Dec 01, 11:11 AM ET | Frizztards | DROPPED | Deshaun Watson | QB | CLE |
 | Sun Nov 29, 08:46 AM ET | Tuten the train | FA ADDED | Brian Thomas Jr. | WR | JAX |
-| Sun Nov 29, 08:46 AM ET | Tuten the train | DROPPED | Omar Cooper Jr. | WR | NYJ |
-| Sat Nov 28, 01:03 PM ET | The Ghee-talians | FA ADDED | Josh Cameron | WR | JAX |
-| Sat Nov 28, 01:03 PM ET | The Ghee-talians | DROPPED | Ja'Kobi Lane | WR | BAL |
