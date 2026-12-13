@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sat Dec 12 2026, 09:46 PM ET · NFL week 14 · The Re-Todds
+Updated: Sun Dec 13 2026, 12:27 PM ET · NFL week 14 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,7 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sun Dec 13, 08:39 AM ET | Brock Hard for TDs | DROPPED | Sam Roush | TE | CHI |
 | Sat Dec 12, 06:46 PM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
 | Sat Dec 12, 06:46 PM ET | Murderapolis | FA ADDED | Dylan Sampson | RB | CLE |
 | Thu Dec 10, 06:23 PM ET | The Slim Reapers | DROPPED | Bam Knight | RB | ARI |
@@ -276,4 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 03:09 AM ET | The Ghee-talians | WAIVER ADDED | Joe Milton III | QB | PHI |
 | Tue Dec 01, 12:20 PM ET | Christian McCracker | DROPPED | Harrison Butker | K | KC |
 | Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | DROPPED | Terrance Ferguson | TE | LAR |
-| Tue Dec 01, 11:11 AM ET | Frizztards | DROPPED | Deshaun Watson | QB | CLE |
