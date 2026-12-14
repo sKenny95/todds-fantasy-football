@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sun Dec 13 2026, 12:27 PM ET · NFL week 14 · The Re-Todds
+Updated: Sun Dec 13 2026, 11:27 PM ET · NFL week 14 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-4-0, seed 2, waiver rank 8.
 
@@ -17,7 +17,7 @@ Updated: Sun Dec 13 2026, 12:27 PM ET · NFL week 14 · The Re-Todds
 | 7 | Murderapolis | Toby | West | 6-7-0 | 1330.1 | 1460.8 | W1 | 12 | 32.6 | 7 | 44 | 2 | 169 |
 | 8 | Tuten the train | Aziz | West | 6-7-0 | 1320.1 | 1503.5 | W1 | 10 | 10.8 | 8 | 31 | 3 | 101 |
 | 9 | Christian McCracker | devin | East | 5-8-0 | 1355.1 | 1415.8 | L1 | 11 | 1.1 | 9 | 16 | 2 | 92 |
-| 10 | Frizztards | Spencer | West | 5-8-0 | 1486.1 | 1518.2 | L1 | 6 | 3.0 | 10 | 10 | 0 | 35 |
+| 10 | Frizztards | Spencer | West | 5-8-0 | 1486.1 | 1518.2 | L1 | 6 | 3.0 | 10 | 10 | 0 | 36 |
 | 11 | The Slim Reapers | Yovani | East | 4-9-0 | 1438.2 | 1588.8 | W1 | 7 | 0.0 | 11 | 39 | 2 | 157 |
 | 12 | GioDoesCokeOnKamara | Andy | West | 2-11-0 | 1299.7 | 1619.3 | L4 | 4 | 0.0 | 12 | 18 | 3 | 61 |
 
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Frizztards | 0.0 | 94.06 | vs | Big Papa | 0.0 | 138.15 |
-| the blind side | 0.0 | 90.51 | vs | The Slim Reapers | 11.0 | 114.33 |
-| GioDoesCokeOnKamara | 12.04 | 87.47 | vs | Thr Short Bus | 6.0 | 108.2 |
-| Brock Hard for TDs | 13.0 | 130.71 | vs | Christian McCracker | 11.0 | 110.12 |
-| Tuten the train | 0.0 | 119.17 | vs | Baba Yaga Swede | 0.0 | 120.21 |
-| Murderapolis | 15.3 | 114.15 | vs | The Ghee-talians | 0.0 | 124.83 |
+| Frizztards | 98.94 | 125.4 | vs | Big Papa | 167.46 | 169.16 |
+| the blind side | 91.18 | 91.18 | vs | The Slim Reapers | 117.36 | 118.3 |
+| GioDoesCokeOnKamara | 126.24 | 126.24 | vs | Thr Short Bus | 97.34 | 97.88 |
+| Brock Hard for TDs | 105.94 | 116.35 | vs | Christian McCracker | 96.96 | 120.08 |
+| Tuten the train | 93.28 | 94.43 | vs | Baba Yaga Swede | 131.32 | 131.32 |
+| Murderapolis | 106.16 | 106.59 | vs | The Ghee-talians | 152.28 | 153.27 |
 
 ## My schedule
 
