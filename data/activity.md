@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Wed Dec 16 2026, 07:18 AM ET · NFL week 15 · The Re-Todds
+Updated: Wed Dec 16 2026, 04:40 PM ET · NFL week 15 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,9 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 16, 09:52 AM ET | Christian McCracker | FA ADDED | Sean Tucker | RB | TB |
+| Wed Dec 16, 09:52 AM ET | Christian McCracker | DROPPED | Chris Rodriguez Jr. | RB | JAX |
+| Wed Dec 16, 09:52 AM ET | Christian McCracker | DROPPED | A.J. Brown | WR | NE |
 | Wed Dec 16, 03:29 AM ET | the blind side | WAIVER ADDED | Cade Otton | TE | TB |
 | Wed Dec 16, 03:29 AM ET | the blind side | DROPPED | Mike Gesicki | TE | CIN |
 | Sun Dec 13, 08:39 AM ET | Brock Hard for TDs | DROPPED | Sam Roush | TE | CHI |
@@ -273,8 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Eagles D/ST | D/ST | PHI |
 | Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Jets D/ST | D/ST | NYJ |
 | Wed Dec 02, 03:09 AM ET | Brock Hard for TDs | WAIVER ADDED | Sam Roush | TE | CHI |
-| Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Chris Rodriguez Jr. | RB | JAX |
-| Wed Dec 02, 03:09 AM ET | Christian McCracker | DROPPED | Kaelon Black | RB | SF |
-| Wed Dec 02, 03:09 AM ET | The Ghee-talians | DROPPED | Baker Mayfield | QB | TB |
-| Wed Dec 02, 03:09 AM ET | The Ghee-talians | WAIVER ADDED | Joe Milton III | QB | PHI |
-| Tue Dec 01, 12:20 PM ET | Christian McCracker | DROPPED | Harrison Butker | K | KC |
