@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Tue Dec 15 2026, 08:03 PM ET · NFL week 15 · The Re-Todds
+Updated: Wed Dec 16 2026, 07:18 AM ET · NFL week 15 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 16, 03:29 AM ET | the blind side | WAIVER ADDED | Cade Otton | TE | TB |
+| Wed Dec 16, 03:29 AM ET | the blind side | DROPPED | Mike Gesicki | TE | CIN |
 | Sun Dec 13, 08:39 AM ET | Brock Hard for TDs | DROPPED | Sam Roush | TE | CHI |
 | Sat Dec 12, 06:46 PM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
 | Sat Dec 12, 06:46 PM ET | Murderapolis | FA ADDED | Dylan Sampson | RB | CLE |
@@ -276,4 +278,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 03:09 AM ET | The Ghee-talians | DROPPED | Baker Mayfield | QB | TB |
 | Wed Dec 02, 03:09 AM ET | The Ghee-talians | WAIVER ADDED | Joe Milton III | QB | PHI |
 | Tue Dec 01, 12:20 PM ET | Christian McCracker | DROPPED | Harrison Butker | K | KC |
-| Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | DROPPED | Terrance Ferguson | TE | LAR |
