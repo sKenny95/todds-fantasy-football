@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Thu Dec 17 2026, 11:28 AM ET · NFL week 15 · The Re-Todds
+Updated: Thu Dec 17 2026, 04:08 PM ET · NFL week 15 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 7.
 
@@ -9,10 +9,10 @@ Updated: Thu Dec 17 2026, 11:28 AM ET · NFL week 15 · The Re-Todds
 | Seed | Team | Owner | Div | W-L-T | PF | PA | Streak | Waiver rank | ESPN playoff % | ESPN projected finish | Adds | Trades | Lineup moves |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 1 | 100.0 | 1 | 31 | 3 | 75 |
-| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 7 | 100.0 | 2 | 15 | 1 | 63 |
+| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 7 | 100.0 | 2 | 15 | 1 | 65 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 8 | 100.0 | 3 | 21 | 3 | 109 |
-| 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 3 | 100.0 | 4 | 5 | 3 | 55 |
-| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 31 | 5 | 113 |
+| 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 3 | 100.0 | 4 | 5 | 3 | 57 |
+| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 32 | 5 | 113 |
 | 6 | Thr Short Bus | Dunbarr | East | 6-8-0 | 1537.4 | 1572.8 | L1 | 2 | 100.0 | 6 | 6 | 3 | 56 |
 | 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 10 | 0.0 | 7 | 17 | 2 | 94 |
 | 8 | Murderapolis | Toby | West | 6-8-0 | 1436.3 | 1613.3 | L1 | 11 | 0.0 | 8 | 44 | 2 | 175 |
@@ -28,7 +28,7 @@ Scores are live points so far; Proj is ESPN's projected final.
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
 | Big Papa | 0.0 | 142.12 | bye |  |  |  |
-| Baba Yaga Swede | 0.0 | 120.66 | vs | the blind side | 0.0 | 124.08 |
+| Baba Yaga Swede | 0.0 | 126.46 | vs | the blind side | 0.0 | 124.08 |
 | The Ghee-talians | 0.0 | 134.33 | vs | Christian McCracker | 0.0 | 115.78 |
 | Brock Hard for TDs | 0.0 | 128.75 | bye |  |  |  |
 | Thr Short Bus | 0.0 | 121.02 | vs | Murderapolis | 0.0 | 114.54 |

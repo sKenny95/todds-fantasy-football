@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 17 2026, 11:28 AM ET · NFL week 15 · The Re-Todds
+Updated: Thu Dec 17 2026, 04:08 PM ET · NFL week 15 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 17, 01:47 PM ET | the blind side | DROPPED | Jashaun Corbin | RB | DAL |
+| Thu Dec 17, 01:47 PM ET | the blind side | FA ADDED | Kendre Miller | RB | DAL |
 | Wed Dec 16, 09:52 AM ET | Christian McCracker | FA ADDED | Sean Tucker | RB | TB |
 | Wed Dec 16, 09:52 AM ET | Christian McCracker | DROPPED | Chris Rodriguez Jr. | RB | JAX |
 | Wed Dec 16, 09:52 AM ET | Christian McCracker | DROPPED | A.J. Brown | WR | NE |
@@ -275,4 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 03:09 AM ET | The Ghee-talians | DROPPED | Panthers D/ST | D/ST | CAR |
 | Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Eagles D/ST | D/ST | PHI |
 | Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Jets D/ST | D/ST | NYJ |
-| Wed Dec 02, 03:09 AM ET | Brock Hard for TDs | WAIVER ADDED | Sam Roush | TE | CHI |
