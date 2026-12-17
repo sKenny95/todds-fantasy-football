@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Wed Dec 16 2026, 04:40 PM ET · NFL week 15 · The Re-Todds
+Updated: Wed Dec 16 2026, 09:16 PM ET · NFL week 15 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 7.
 
@@ -12,14 +12,14 @@ Updated: Wed Dec 16 2026, 04:40 PM ET · NFL week 15 · The Re-Todds
 | 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 7 | 100.0 | 2 | 15 | 1 | 63 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 8 | 100.0 | 3 | 21 | 3 | 109 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 3 | 100.0 | 4 | 5 | 3 | 55 |
-| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 31 | 5 | 112 |
+| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 31 | 5 | 113 |
 | 6 | Thr Short Bus | Dunbarr | East | 6-8-0 | 1537.4 | 1572.8 | L1 | 2 | 100.0 | 6 | 6 | 3 | 56 |
 | 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 10 | 0.0 | 7 | 17 | 2 | 94 |
 | 8 | Murderapolis | Toby | West | 6-8-0 | 1436.3 | 1613.3 | L1 | 11 | 0.0 | 8 | 44 | 2 | 175 |
 | 9 | Tuten the train | Aziz | West | 6-8-0 | 1413.4 | 1634.9 | L1 | 9 | 0.0 | 9 | 31 | 3 | 109 |
 | 10 | The Slim Reapers | Yovani | East | 5-9-0 | 1555.6 | 1679.9 | W2 | 6 | 0.0 | 10 | 39 | 2 | 162 |
 | 11 | Frizztards | Spencer | West | 5-9-0 | 1607.7 | 1686.6 | L2 | 5 | 0.0 | 11 | 10 | 0 | 36 |
-| 12 | GioDoesCokeOnKamara | Andy | West | 3-11-0 | 1425.9 | 1714.6 | W1 | 4 | 0.0 | 12 | 18 | 3 | 61 |
+| 12 | GioDoesCokeOnKamara | Andy | West | 3-11-0 | 1425.9 | 1714.6 | W1 | 4 | 0.0 | 12 | 18 | 3 | 62 |
 
 ## Week 15 matchups
 
@@ -28,12 +28,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
 | Big Papa | 0.0 | 142.12 | bye |  |  |  |
-| Baba Yaga Swede | 0.0 | 120.65 | vs | the blind side | 0.0 | 122.71 |
+| Baba Yaga Swede | 0.0 | 120.65 | vs | the blind side | 0.0 | 124.08 |
 | The Ghee-talians | 0.0 | 133.28 | vs | Christian McCracker | 0.0 | 115.82 |
 | Brock Hard for TDs | 0.0 | 128.75 | bye |  |  |  |
 | Thr Short Bus | 0.0 | 121.0 | vs | Murderapolis | 0.0 | 114.6 |
 | Tuten the train | 0.0 | 104.77 | vs | The Slim Reapers | 0.0 | 121.78 |
-| Frizztards | 0.0 | 107.06 | vs | GioDoesCokeOnKamara | 0.0 | 107.42 |
+| Frizztards | 0.0 | 107.06 | vs | GioDoesCokeOnKamara | 0.0 | 111.67 |
 
 ## My schedule
 
