@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 17 2026, 08:26 PM ET · NFL week 15 · The Re-Todds
+Updated: Fri Dec 18 2026, 03:04 AM ET · NFL week 15 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 17, 11:20 PM ET | the blind side | FA ADDED | Ted Hurst III | WR | TB |
+| Thu Dec 17, 11:20 PM ET | the blind side | DROPPED | Simi Fehoko | WR | ARI |
+| Thu Dec 17, 11:12 PM ET | the blind side | FA ADDED | Raheim Sanders | RB | CLE |
+| Thu Dec 17, 11:12 PM ET | the blind side | DROPPED | Kendre Miller | RB | DAL |
 | Thu Dec 17, 07:40 PM ET | Thr Short Bus | FA ADDED | Tommy Tremble | TE | CAR |
 | Thu Dec 17, 07:40 PM ET | Thr Short Bus | DROPPED | Greg Dulcich | TE | MIA |
 | Thu Dec 17, 07:39 PM ET | Thr Short Bus | FA ADDED | Jets D/ST | D/ST | NYJ |
@@ -273,7 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
 | Wed Dec 02, 08:34 AM ET | Murderapolis | FA ADDED | Tyler Allgeier | RB | ARI |
 | Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Brandon McManus | K | LAR |
-| Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Malachi Fields | WR | NYG |
-| Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Antonio Williams | WR | WSH |
-| Wed Dec 02, 03:09 AM ET | Christian McCracker | DROPPED | Ryan Flournoy | WR | DAL |
-| Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Marvin Harrison Jr. | WR | HOU |
