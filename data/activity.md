@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 17 2026, 04:08 PM ET · NFL week 15 · The Re-Todds
+Updated: Thu Dec 17 2026, 08:26 PM ET · NFL week 15 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 17, 07:40 PM ET | Thr Short Bus | FA ADDED | Tommy Tremble | TE | CAR |
+| Thu Dec 17, 07:40 PM ET | Thr Short Bus | DROPPED | Greg Dulcich | TE | MIA |
+| Thu Dec 17, 07:39 PM ET | Thr Short Bus | FA ADDED | Jets D/ST | D/ST | NYJ |
+| Thu Dec 17, 07:39 PM ET | Thr Short Bus | DROPPED | Saints D/ST | D/ST | NO |
 | Thu Dec 17, 01:47 PM ET | the blind side | DROPPED | Jashaun Corbin | RB | DAL |
 | Thu Dec 17, 01:47 PM ET | the blind side | FA ADDED | Kendre Miller | RB | DAL |
 | Wed Dec 16, 09:52 AM ET | Christian McCracker | FA ADDED | Sean Tucker | RB | TB |
@@ -273,7 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Antonio Williams | WR | WSH |
 | Wed Dec 02, 03:09 AM ET | Christian McCracker | DROPPED | Ryan Flournoy | WR | DAL |
 | Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Marvin Harrison Jr. | WR | HOU |
-| Wed Dec 02, 03:09 AM ET | The Ghee-talians | WAIVER ADDED | Raiders D/ST | D/ST | LV |
-| Wed Dec 02, 03:09 AM ET | The Ghee-talians | DROPPED | Panthers D/ST | D/ST | CAR |
-| Wed Dec 02, 03:09 AM ET | Tuten the train | WAIVER ADDED | Eagles D/ST | D/ST | PHI |
-| Wed Dec 02, 03:09 AM ET | Tuten the train | DROPPED | Jets D/ST | D/ST | NYJ |
