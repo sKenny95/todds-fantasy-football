@@ -1,6 +1,6 @@
 # All rosters
 
-Updated: Sat Dec 19 2026, 05:40 AM ET · NFL week 15 · The Re-Todds
+Updated: Sat Dec 19 2026, 10:50 AM ET · NFL week 15 · The Re-Todds
 
 Proj and Opp are for this week. Avg/gm and Season pts are season to date.
 
@@ -12,24 +12,24 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Jordan Love | QB | GB |  | MIA (#16 vs QB) | 20.3 | 0 | 19.8 | 257.5 | 18.4 | 2.9 | 11 | 92.68 | 0.37 |
+| QB | Jordan Love | QB | GB |  | MIA (#16 vs QB) | 20.3 | 0 | 19.8 | 257.5 | 18.4 | 2.9 | 11 | 92.71 | 0.31 |
 | RB | Kenneth Walker III | RB | KC |  | NE (#17 vs RB) | 22.6 | 0 | 22.6 | 225.9 | 22.6 | 2.4 | 5 | 99.89 | 0.0 |
-| RB | Chuba Hubbard | RB | CAR |  | CIN (#8 vs RB) | 22.0 | 0 | 23.4 | 303.5 | 20.6 | 2.1 | 5 | 99.14 | 0.04 |
-| WR | Amon-Ra St. Brown | WR | DET |  | MIN (#3 vs WR) | 17.5 | 0 | 19.8 | 257.0 | 18.5 | 5.9 | 6 | 99.92 | 0.0 |
-| WR | Christian Watson | WR | GB |  | MIA (#7 vs WR) | 16.6 | 0 | 18.2 | 237.2 | 16.0 | 7.9 | 11 | 97.77 | 0.05 |
+| RB | Chuba Hubbard | RB | CAR |  | CIN (#8 vs RB) | 22.0 | 0 | 23.4 | 303.5 | 20.6 | 2.1 | 5 | 99.14 | 0.02 |
+| WR | Amon-Ra St. Brown | WR | DET |  | MIN (#3 vs WR) | 17.6 | 0 | 19.8 | 257.0 | 18.5 | 5.9 | 6 | 99.92 | 0.0 |
+| WR | Christian Watson | WR | GB |  | MIA (#7 vs WR) | 16.6 | 0 | 18.2 | 237.2 | 16.0 | 7.9 | 11 | 97.76 | 0.02 |
 | TE | George Kittle | TE | SF |  | LAC (#13 vs TE) | 14.1 | 13.8 | 14.2 | 199.2 | 13.8 |  | 8 | 99.31 | 0.0 |
-| RB/WR/TE | Luther Burden III | WR | CHI |  | BUF (#15 vs WR) | 12.3 | 0 | 13.1 | 169.7 | 12.3 | 25.4 | 10 | 92.74 | 0.01 |
-| D/ST | Buccaneers D/ST | D/ST | TB |  | NO (#25 vs D/ST) | 7.8 | 0 | 8.3 | 108.0 | 1.4 | 3.6 | 10 | 69.38 | 0.7 |
-| K | Joey Slye | K | TEN |  | IND (#21 vs K) | 8.8 | 0 | 8.2 | 106.0 | 8.6 | 16.6 | 9 | 4.24 | -0.02 |
-| BE | Dallas Goedert | TE | PHI | OUT | SEA (#10 vs TE) | 0.0 | 0 | 9.0 | 80.7 | 7.5 | 25.5 | 10 | 55.18 | -0.39 |
-| BE | Jordyn Tyson | WR | NO |  | TB (#13 vs WR) | 8.2 | 0 | 8.4 | 50.2 | 8.8 | 46.1 | 8 | 45.28 | -0.24 |
-| BE | Matt Gay | K | LV |  | DEN (#13 vs K) | 9.4 | 0 | 9.8 | 128.0 | 9.7 | 12.1 | 13 | 21.26 | 0.07 |
-| BE | Browns D/ST | D/ST | CLE |  | NYG (#22 vs D/ST) | 7.4 | 0 | 6.5 | 85.0 | 1.6 | 7.5 | 11 | 63.2 | 0.06 |
-| BE | Emmett Johnson | RB | KC |  | NE (#17 vs RB) | 6.1 | 0 | 11.2 | 146.2 | 6.2 | 46.0 | 5 | 70.74 | -0.48 |
-| BE | Jonathon Brooks | RB | CAR |  | CIN (#8 vs RB) | 5.8 | 0 | 6.8 | 27.0 | 5.4 | 47.9 | 5 | 24.97 | 0.02 |
-| BE | Pat Bryant | WR | DEN |  | LV (#27 vs WR) | 11.7 | 0 | 12.4 | 111.3 | 11.1 | 24.4 | 10 | 59.6 | 0.83 |
-| BE | Anthony Richardson Sr. | QB | IND |  | TEN (#32 vs QB) | 19.9 | 0 | 9.0 | 44.8 | 15.8 | 5.2 | 13 | 51.29 | 2.47 |
-| IR | Jeremiyah Love | RB | ARI | INJURY_RESERVE | NYJ (#24 vs RB) | 11.0 | 0 | 8.9 | 53.4 | 15.8 | 29.2 | 14 | 81.21 | 0.09 |
+| RB/WR/TE | Luther Burden III | WR | CHI |  | BUF (#15 vs WR) | 12.3 | 0 | 13.1 | 169.7 | 12.3 | 25.4 | 10 | 92.72 | -0.03 |
+| D/ST | Buccaneers D/ST | D/ST | TB |  | NO (#25 vs D/ST) | 7.8 | 0 | 8.3 | 108.0 | 1.4 | 3.6 | 10 | 69.46 | 0.59 |
+| K | Joey Slye | K | TEN |  | IND (#21 vs K) | 8.8 | 0 | 8.2 | 106.0 | 8.6 | 16.6 | 9 | 4.24 | -0.03 |
+| BE | Dallas Goedert | TE | PHI | OUT | SEA (#10 vs TE) | 0.0 | 0 | 9.0 | 80.7 | 7.5 |  | 10 | 55.12 | -0.38 |
+| BE | Jordyn Tyson | WR | NO |  | TB (#13 vs WR) | 8.2 | 0 | 8.4 | 50.2 | 8.8 | 46.0 | 8 | 45.23 | -0.28 |
+| BE | Matt Gay | K | LV |  | DEN (#13 vs K) | 9.4 | 0 | 9.8 | 128.0 | 9.7 | 12.1 | 13 | 21.27 | 0.06 |
+| BE | Browns D/ST | D/ST | CLE |  | NYG (#22 vs D/ST) | 7.4 | 0 | 6.5 | 85.0 | 1.6 | 7.5 | 11 | 63.19 | 0.03 |
+| BE | Emmett Johnson | RB | KC |  | NE (#17 vs RB) | 6.1 | 0 | 11.2 | 146.2 | 6.2 | 46.0 | 5 | 70.66 | -0.5 |
+| BE | Jonathon Brooks | RB | CAR |  | CIN (#8 vs RB) | 5.8 | 0 | 6.8 | 27.0 | 5.4 | 47.9 | 5 | 24.98 | 0.05 |
+| BE | Pat Bryant | WR | DEN |  | LV (#27 vs WR) | 11.7 | 0 | 12.4 | 111.3 | 11.1 | 24.4 | 10 | 59.7 | 0.73 |
+| BE | Anthony Richardson Sr. | QB | IND |  | TEN (#32 vs QB) | 19.9 | 0 | 9.0 | 44.8 | 15.8 | 5.2 | 13 | 51.56 | 2.33 |
+| IR | Jeremiyah Love | RB | ARI | INJURY_RESERVE | NYJ (#24 vs RB) | 11.0 | 0 | 8.9 | 53.4 | 15.8 | 29.2 | 14 | 81.22 | 0.07 |
 
 ## Brock Hard for TDs (MY TEAM)
 
@@ -39,23 +39,23 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Cam Ward | QB | TEN |  | IND (#18 vs QB) | 18.1 | 0 | 16.5 | 213.9 | 17.6 | 6.0 | 9 | 60.64 | 0.8 |
-| RB | Jahmyr Gibbs | RB | DET |  | MIN (#2 vs RB) | 22.1 | 0 | 29.4 | 352.9 | 33.0 | 1.8 | 6 | 99.94 | 0.0 |
-| RB | Blake Corum | RB | LAR |  | DAL (#29 vs RB) | 19.5 | 0 | 13.0 | 169.1 | 15.0 | 6.0 | 11 | 93.32 | 0.21 |
-| WR | Zay Flowers | WR | BAL |  | PIT (#10 vs WR) | 13.9 | 0 | 16.3 | 196.1 | 19.1 | 14.6 | 13 | 98.05 | 0.0 |
+| QB | Cam Ward | QB | TEN |  | IND (#18 vs QB) | 18.1 | 0 | 16.5 | 213.9 | 17.6 | 6.0 | 9 | 60.71 | 0.71 |
+| RB | Jahmyr Gibbs | RB | DET |  | MIN (#2 vs RB) | 23.1 | 0 | 29.4 | 352.9 | 25.0 | 1.8 | 6 | 99.94 | 0.0 |
+| RB | Blake Corum | RB | LAR |  | DAL (#29 vs RB) | 19.5 | 0 | 13.0 | 169.1 | 15.0 | 6.0 | 11 | 93.32 | 0.14 |
+| WR | Zay Flowers | WR | BAL |  | PIT (#10 vs WR) | 14.0 | 0 | 16.3 | 196.1 | 14.4 | 14.6 | 13 | 98.05 | 0.0 |
 | WR | Nico Collins | WR | HOU |  | JAX (#23 vs WR) | 12.1 | 0 | 15.2 | 166.8 | 13.3 | 16.6 | 8 | 98.48 | -0.01 |
-| TE | Brock Bowers | TE | LV |  | DEN (#28 vs TE) | 13.4 | 0 | 17.6 | 158.3 | 19.2 | 2.0 | 13 | 99.77 | 0.01 |
-| RB/WR/TE | Rome Odunze | WR | CHI |  | BUF (#15 vs WR) | 12.8 | 0 | 12.6 | 164.2 | 12.8 | 20.9 | 10 | 91.32 | 0.02 |
-| D/ST | Jaguars D/ST | D/ST | JAX |  | HOU (#8 vs D/ST) | 6.4 | 0 | 6.8 | 88.0 | 1.6 | 11.0 | 7 | 65.31 | -0.35 |
-| K | Cam Little | K | JAX |  | HOU (#18 vs K) | 9.7 | 0 | 10.5 | 137.0 | 10.6 | 6.4 | 7 | 93.54 | -0.13 |
-| BE | Kyren Williams | RB | LAR |  | DAL (#29 vs RB) | 14.3 | 0 | 14.4 | 186.8 | 11.3 | 18.5 | 11 | 95.85 | 0.03 |
-| BE | Trevor Lawrence | QB | JAX | OUT | HOU (#14 vs QB) | 0.0 | 0 | 17.0 | 220.9 | 9.2 | 24.2 | 7 | 91.07 | -0.39 |
-| BE | Deebo Samuel Sr. | WR | SF | QUESTIONABLE | LAC (#17 vs WR) | 14.3 | 9.5 | 13.5 | 134.6 | 14.1 |  | 8 | 84.27 | 0.05 |
-| BE | Vikings D/ST | D/ST | MIN |  | DET (#1 vs D/ST) | 4.9 | 0 | 10.9 | 142.0 | 1.4 | 14.9 | 6 | 90.09 | -0.04 |
-| BE | Spencer Shrader | K | IND |  | TEN (#32 vs K) | 11.5 | 0 | 10.3 | 134.0 | 10.6 | 2.8 | 13 | 71.06 | 0.66 |
-| BE | Keenan Allen | WR | SF |  | LAC (#17 vs WR) | 7.5 | 3.3 | 9.6 | 134.4 | 7.3 |  | 8 | 48.57 | 0.03 |
-| BE | Michael Mayer | TE | LV |  | DEN (#28 vs TE) | 6.0 | 0 | 8.5 | 111.0 | 6.5 | 25.5 | 13 | 19.78 | -0.1 |
-| BE | Sione Vaki | RB | DET | OUT | MIN (#2 vs RB) | 0.0 | 0 | 3.9 | 50.3 | 2.8 |  | 6 | 25.11 | -1.48 |
+| TE | Brock Bowers | TE | LV |  | DEN (#28 vs TE) | 13.4 | 0 | 17.6 | 158.3 | 14.4 | 2.0 | 13 | 99.77 | 0.01 |
+| RB/WR/TE | Rome Odunze | WR | CHI |  | BUF (#15 vs WR) | 12.8 | 0 | 12.6 | 164.2 | 12.8 | 20.9 | 10 | 91.32 | 0.0 |
+| D/ST | Jaguars D/ST | D/ST | JAX |  | HOU (#8 vs D/ST) | 6.4 | 0 | 6.8 | 88.0 | 1.6 | 11.0 | 7 | 65.25 | -0.38 |
+| K | Cam Little | K | JAX |  | HOU (#18 vs K) | 9.7 | 0 | 10.5 | 137.0 | 10.6 | 6.4 | 7 | 93.52 | -0.17 |
+| BE | Kyren Williams | RB | LAR |  | DAL (#29 vs RB) | 14.3 | 0 | 14.4 | 186.8 | 11.3 | 18.5 | 11 | 95.85 | 0.02 |
+| BE | Trevor Lawrence | QB | JAX | OUT | HOU (#14 vs QB) | 0.0 | 0 | 17.0 | 220.9 | 9.2 |  | 7 | 91.02 | -0.45 |
+| BE | Deebo Samuel Sr. | WR | SF | QUESTIONABLE | LAC (#17 vs WR) | 14.3 | 9.5 | 13.5 | 134.6 | 14.1 |  | 8 | 84.26 | -0.02 |
+| BE | Vikings D/ST | D/ST | MIN |  | DET (#1 vs D/ST) | 5.0 | 0 | 10.9 | 142.0 | 1.4 | 14.9 | 6 | 90.07 | -0.08 |
+| BE | Spencer Shrader | K | IND |  | TEN (#32 vs K) | 11.5 | 0 | 10.3 | 134.0 | 10.6 | 2.8 | 13 | 71.16 | 0.61 |
+| BE | Keenan Allen | WR | SF |  | LAC (#17 vs WR) | 7.5 | 3.3 | 9.6 | 134.4 | 7.3 |  | 8 | 48.56 | -0.01 |
+| BE | Michael Mayer | TE | LV |  | DEN (#28 vs TE) | 6.0 | 0 | 8.5 | 111.0 | 6.5 | 25.5 | 13 | 19.75 | -0.12 |
+| BE | Sione Vaki | RB | DET | OUT | MIN (#2 vs RB) | 0.0 | 0 | 3.9 | 50.3 | 2.8 |  | 6 | 24.87 | -1.47 |
 
 ## The Ghee-talians
 
@@ -65,24 +65,24 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Bryce Young | QB | CAR |  | CIN (#19 vs QB) | 17.0 | 0 | 18.4 | 239.2 | 16.2 | 8.5 | 5 | 76.24 | 0.17 |
+| QB | Bryce Young | QB | CAR |  | CIN (#19 vs QB) | 17.0 | 0 | 18.4 | 239.2 | 16.2 | 8.5 | 5 | 76.24 | 0.12 |
 | RB | James Cook III | RB | BUF |  | CHI (#18 vs RB) | 17.9 | 0 | 19.1 | 247.8 | 17.7 | 8.1 | 7 | 99.9 | 0.0 |
-| RB | Jonah Coleman | RB | DEN |  | LV (#25 vs RB) | 18.2 | 0 | 15.6 | 140.2 | 16.3 | 11.1 | 10 | 94.4 | 0.1 |
-| WR | Parker Washington | WR | JAX |  | HOU (#18 vs WR) | 13.4 | 0 | 15.6 | 156.1 | 15.1 | 13.2 | 7 | 95.76 | 0.06 |
-| WR | Tetairoa McMillan | WR | CAR |  | CIN (#9 vs WR) | 14.7 | 0 | 15.7 | 204.3 | 14.3 | 12.0 | 5 | 97.96 | 0.02 |
-| TE | Isaiah Likely | TE | NYG |  | CLE (#20 vs TE) | 12.5 | 0 | 15.6 | 203.3 | 13.7 | 3.0 | 8 | 97.76 | 0.05 |
-| RB/WR/TE | Jonathan Taylor | RB | IND |  | TEN (#21 vs RB) | 20.2 | 0 | 17.6 | 229.0 | 16.9 | 4.5 | 13 | 99.68 | 0.03 |
-| D/ST | Seahawks D/ST | D/ST | SEA |  | PHI (#27 vs D/ST) | 9.2 | 0 | 9.4 | 122.0 | 1.9 | 1.0 | 11 | 96.58 | 0.2 |
-| K | Wil Lutz | K | DEN |  | LV (#6 vs K) | 9.4 | 0 | 8.2 | 106.0 | 9.1 | 11.5 | 10 | 13.12 | 0.03 |
-| BE | Malik Nabers | WR | NYG |  | CLE (#8 vs WR) | 13.7 | 0 | 14.3 | 185.7 | 15.0 | 17.0 | 8 | 98.5 | 0.01 |
-| BE | Brenton Strange | TE | JAX |  | HOU (#8 vs TE) | 6.3 | 0 | 8.0 | 95.9 | 6.9 | 19.5 | 7 | 41.01 | -0.36 |
-| BE | Andre Szmyt | K | CLE |  | NYG (#8 vs K) | 9.4 | 0 | 9.0 | 117.0 | 9.3 | 15.2 | 11 | 10.73 | -0.01 |
-| BE | Jaylen Waddle | WR | DEN |  | LV (#27 vs WR) | 9.2 | 0 | 9.4 | 121.7 | 8.7 | 38.5 | 10 | 79.63 | -0.09 |
-| BE | Josh Cameron | WR | JAX |  | HOU (#18 vs WR) | 4.9 | 0 | 6.2 | 80.6 | 5.5 |  | 7 | 22.71 | -0.46 |
-| BE | Joe Milton III | QB | PHI |  | SEA (#2 vs QB) | 10.9 | 0 | 12.4 | 62.0 | 13.0 |  | 10 | 28.48 | -0.71 |
-| BE | Raiders D/ST | D/ST | LV |  | DEN (#14 vs D/ST) | 3.4 | 0 | 4.2 | 54.0 | 0.7 |  | 13 | 10.68 | -0.44 |
-| BE | Devin Singletary | RB | NYG |  | CLE (#10 vs RB) | 0.0 | 0 | 5.7 | 57.1 | 0.0 |  | 8 | 19.54 | -0.3 |
-| IR | RJ Harvey | RB | DEN |  | LV (#25 vs RB) | 12.1 | 0 | 12.5 | 100.1 | 11.5 | 25.5 | 10 | 71.93 | 0.19 |
+| RB | Jonah Coleman | RB | DEN |  | LV (#25 vs RB) | 18.2 | 0 | 15.6 | 140.2 | 16.3 | 11.1 | 10 | 94.39 | 0.04 |
+| WR | Parker Washington | WR | JAX |  | HOU (#18 vs WR) | 13.4 | 0 | 15.6 | 156.1 | 15.1 | 13.2 | 7 | 95.76 | 0.01 |
+| WR | Tetairoa McMillan | WR | CAR |  | CIN (#9 vs WR) | 14.7 | 0 | 15.7 | 204.3 | 14.3 | 12.0 | 5 | 97.96 | 0.01 |
+| TE | Isaiah Likely | TE | NYG |  | CLE (#20 vs TE) | 12.4 | 0 | 15.6 | 203.3 | 13.7 | 3.0 | 8 | 97.75 | 0.02 |
+| RB/WR/TE | Jonathan Taylor | RB | IND |  | TEN (#21 vs RB) | 20.1 | 0 | 17.6 | 229.0 | 16.9 | 4.5 | 13 | 99.68 | 0.02 |
+| D/ST | Seahawks D/ST | D/ST | SEA |  | PHI (#27 vs D/ST) | 9.2 | 0 | 9.4 | 122.0 | 1.9 | 1.0 | 11 | 96.6 | 0.16 |
+| K | Wil Lutz | K | DEN |  | LV (#6 vs K) | 9.4 | 0 | 8.2 | 106.0 | 9.1 | 11.5 | 10 | 13.13 | 0.02 |
+| BE | Malik Nabers | WR | NYG |  | CLE (#8 vs WR) | 13.7 | 0 | 14.3 | 185.7 | 15.0 | 17.0 | 8 | 98.5 | 0.0 |
+| BE | Brenton Strange | TE | JAX |  | HOU (#8 vs TE) | 6.3 | 0 | 8.0 | 95.9 | 6.9 | 19.5 | 7 | 40.95 | -0.4 |
+| BE | Andre Szmyt | K | CLE |  | NYG (#8 vs K) | 9.4 | 0 | 9.0 | 117.0 | 9.3 | 15.2 | 11 | 10.73 | -0.02 |
+| BE | Jaylen Waddle | WR | DEN |  | LV (#27 vs WR) | 9.2 | 0 | 9.4 | 121.7 | 8.7 | 38.4 | 10 | 79.61 | -0.11 |
+| BE | Josh Cameron | WR | JAX |  | HOU (#18 vs WR) | 4.9 | 0 | 6.2 | 80.6 | 5.5 |  | 7 | 22.63 | -0.48 |
+| BE | Joe Milton III | QB | PHI |  | SEA (#2 vs QB) | 10.9 | 0 | 12.4 | 62.0 | 13.0 |  | 10 | 28.37 | -0.69 |
+| BE | Raiders D/ST | D/ST | LV |  | DEN (#14 vs D/ST) | 3.4 | 0 | 4.2 | 54.0 | 0.7 |  | 13 | 10.62 | -0.41 |
+| BE | Devin Singletary | RB | NYG |  | CLE (#10 vs RB) | 0.0 | 0 | 5.7 | 57.1 | 0.0 |  | 8 | 19.49 | -0.31 |
+| IR | RJ Harvey | RB | DEN |  | LV (#25 vs RB) | 12.1 | 0 | 12.5 | 100.1 | 11.5 | 25.6 | 10 | 71.94 | 0.13 |
 
 ## Baba Yaga Swede
 
@@ -92,22 +92,22 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Patrick Mahomes | QB | KC |  | NE (#12 vs QB) | 18.2 | 0 | 18.2 | 236.6 | 18.5 | 7.2 | 5 | 93.72 | 0.07 |
+| QB | Patrick Mahomes | QB | KC |  | NE (#12 vs QB) | 18.2 | 0 | 18.2 | 236.6 | 18.5 | 7.2 | 5 | 93.72 | 0.04 |
 | RB | Ashton Jeanty | RB | LV |  | DEN (#20 vs RB) | 15.1 | 0 | 15.7 | 203.9 | 16.2 | 15.2 | 13 | 98.33 | 0.01 |
-| RB | Quinshon Judkins | RB | CLE | OUT | NYG (#12 vs RB) | 0.0 | 0 | 11.6 | 127.2 | 13.4 |  | 11 | 90.42 | -0.21 |
+| RB | Quinshon Judkins | RB | CLE | OUT | NYG (#12 vs RB) | 0.0 | 0 | 11.6 | 127.2 | 13.4 |  | 11 | 90.38 | -0.23 |
 | WR | Jaxon Smith-Njigba | WR | SEA |  | PHI (#31 vs WR) | 21.1 | 0 | 25.9 | 337.3 | 20.7 | 1.2 | 11 | 99.93 | 0.0 |
-| WR | Mike Evans | WR | SF | QUESTIONABLE | LAC (#17 vs WR) | 14.4 | 15.6 | 13.2 | 145.6 | 14.1 |  | 8 | 92.81 | 0.03 |
-| TE | Harold Fannin Jr. | TE | CLE |  | NYG (#14 vs TE) | 13.2 | 0 | 12.1 | 156.9 | 16.0 | 5.6 | 11 | 93.55 | 0.1 |
-| RB/WR/TE | Tee Higgins | WR | CIN |  | CAR (#28 vs WR) | 15.0 | 0 | 17.4 | 191.3 | 14.4 | 10.1 | 6 | 98.54 | 0.04 |
-| D/ST | Chiefs D/ST | D/ST | KC |  | NE (#21 vs D/ST) | 8.3 | 0 | 6.9 | 90.0 | 1.9 | 2.1 | 5 | 76.61 | 0.9 |
-| K | Cameron Dicker | K | LAC |  | SF (#20 vs K) | 8.6 | 0.0 | 7.4 | 103.0 | 8.4 |  | 7 | 57.58 | -0.02 |
-| BE | Garrett Wilson | WR | NYJ |  | ARI (#16 vs WR) | 13.3 | 0 | 13.1 | 157.2 | 12.5 | 19.2 | 13 | 95.89 | 0.0 |
-| BE | Jayden Daniels | QB | WSH |  | ATL (#21 vs QB) | 18.9 | 0 | 15.9 | 175.2 | 17.0 | 6.9 | 7 | 92.28 | 0.03 |
-| BE | Trey Smack | K | GB |  | MIA (#28 vs K) | 9.7 | 0 | 8.1 | 105.0 | 9.2 | 10.4 | 11 | 10.55 | 0.46 |
-| BE | Dalton Schultz | TE | HOU |  | JAX (#1 vs TE) | 5.9 | 0 | 7.8 | 100.8 | 6.5 | 24.8 | 8 | 26.23 | -0.15 |
-| BE | Travis Etienne Jr. | RB | NO |  | TB (#4 vs RB) | 12.7 | 0 | 10.6 | 85.1 | 14.0 | 27.0 | 8 | 87.69 | 0.0 |
-| BE | David Montgomery | RB | HOU | INJURY_RESERVE | JAX (#1 vs RB) | 0.0 | 0 | 9.5 | 75.7 | 0.0 |  | 8 | 51.96 | -0.44 |
-| BE | Brandon Aiyuk | WR | None |  | BYE | 0.0 | 0 | 0.0 | 0.0 | 6.1 |  |  | 13.26 | -0.45 |
+| WR | Mike Evans | WR | SF | QUESTIONABLE | LAC (#17 vs WR) | 14.4 | 15.6 | 13.2 | 145.6 | 14.1 |  | 8 | 92.8 | -0.01 |
+| TE | Harold Fannin Jr. | TE | CLE |  | NYG (#14 vs TE) | 13.2 | 0 | 12.1 | 156.9 | 12.0 | 5.6 | 11 | 93.56 | 0.08 |
+| RB/WR/TE | Tee Higgins | WR | CIN |  | CAR (#28 vs WR) | 15.0 | 0 | 17.4 | 191.3 | 14.4 | 10.1 | 6 | 98.54 | 0.02 |
+| D/ST | Chiefs D/ST | D/ST | KC |  | NE (#21 vs D/ST) | 8.3 | 0 | 6.9 | 90.0 | 1.9 | 2.1 | 5 | 76.73 | 0.79 |
+| K | Cameron Dicker | K | LAC |  | SF (#20 vs K) | 8.6 | 0.0 | 7.4 | 103.0 | 8.4 |  | 7 | 57.58 | 0.0 |
+| BE | Garrett Wilson | WR | NYJ |  | ARI (#16 vs WR) | 13.3 | 0 | 13.1 | 157.2 | 12.5 | 19.2 | 13 | 95.89 | -0.01 |
+| BE | Jayden Daniels | QB | WSH |  | ATL (#21 vs QB) | 18.9 | 0 | 15.9 | 175.2 | 17.0 | 6.9 | 7 | 92.28 | 0.02 |
+| BE | Trey Smack | K | GB |  | MIA (#28 vs K) | 9.7 | 0 | 8.1 | 105.0 | 9.2 | 10.4 | 11 | 10.63 | 0.45 |
+| BE | Dalton Schultz | TE | HOU |  | JAX (#1 vs TE) | 5.9 | 0 | 7.8 | 100.8 | 6.5 | 24.8 | 8 | 26.2 | -0.17 |
+| BE | Travis Etienne Jr. | RB | NO |  | TB (#4 vs RB) | 12.7 | 0 | 10.6 | 85.1 | 14.0 | 27.0 | 8 | 87.68 | -0.02 |
+| BE | David Montgomery | RB | HOU | INJURY_RESERVE | JAX (#1 vs RB) | 0.0 | 0 | 9.5 | 75.7 | 0.0 |  | 8 | 51.89 | -0.42 |
+| BE | Brandon Aiyuk | WR | None |  | BYE | 0.0 | 0 | 0.0 | 0.0 | 6.1 |  |  | 13.2 | -0.46 |
 | BE | Colts D/ST | D/ST | IND |  | TEN (#15 vs D/ST) | 3.9 | 0 | 4.1 | 53.0 | 1.0 |  | 13 | 4.95 | -0.03 |
 
 ## the blind side
@@ -118,23 +118,23 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Joe Burrow | QB | CIN |  | CAR (#20 vs QB) | 21.9 | 0 | 22.8 | 296.3 | 27.5 | 1.4 | 6 | 99.59 | 0.02 |
-| RB | Javonte Williams | RB | DAL |  | LAR (#6 vs RB) | 15.5 | 0 | 17.9 | 232.3 | 17.2 | 11.9 | 14 | 98.84 | 0.04 |
-| RB | D'Andre Swift | RB | CHI |  | BUF (#22 vs RB) | 14.2 | 0 | 16.5 | 198.4 | 14.4 | 16.6 | 10 | 96.86 | 0.02 |
+| QB | Joe Burrow | QB | CIN |  | CAR (#20 vs QB) | 21.9 | 0 | 22.8 | 296.3 | 20.6 | 1.4 | 6 | 99.59 | 0.02 |
+| RB | Javonte Williams | RB | DAL |  | LAR (#6 vs RB) | 15.5 | 0 | 17.9 | 232.3 | 17.2 | 11.9 | 14 | 98.84 | 0.02 |
+| RB | D'Andre Swift | RB | CHI |  | BUF (#22 vs RB) | 14.2 | 0 | 16.5 | 198.4 | 14.4 | 16.6 | 10 | 96.85 | 0.01 |
 | WR | Ja'Marr Chase | WR | CIN |  | CAR (#28 vs WR) | 21.5 | 0 | 19.1 | 248.6 | 20.6 | 1.9 | 6 | 99.93 | 0.0 |
-| WR | Caleb Douglas | WR | MIA |  | GB (#25 vs WR) | 10.9 | 0 | 10.7 | 107.0 | 10.9 | 32.1 | 6 | 40.38 | 0.22 |
-| TE | Cade Otton | TE | TB |  | NO (#26 vs TE) | 9.2 | 0 | 6.8 | 88.2 | 8.9 | 10.2 | 10 | 49.29 | 1.01 |
-| RB/WR/TE | Jacory Croskey-Merritt | RB | WSH |  | ATL (#31 vs RB) | 13.6 | 0 | 11.4 | 102.6 | 11.7 | 20.4 | 7 | 77.86 | 0.3 |
-| D/ST | Commanders D/ST | D/ST | WSH |  | ATL (#29 vs D/ST) | 6.9 | 0 | 5.5 | 72.0 | 1.4 | 8.8 | 7 | 27.28 | 0.41 |
-| K | Ka'imi Fairbairn | K | HOU |  | JAX (#15 vs K) | 10.3 | 0 | 10.8 | 140.0 | 10.9 | 3.4 | 8 | 90.22 | 0.08 |
-| BE | Texans D/ST | D/ST | HOU |  | JAX (#5 vs D/ST) | 6.2 | 0 | 5.5 | 71.0 | 1.5 | 15.5 | 8 | 70.97 | 0.08 |
-| BE | Chase McLaughlin | K | TB |  | NO (#30 vs K) | 8.4 | 0 | 8.8 | 115.0 | 7.9 | 18.4 | 10 | 28.85 | -0.15 |
-| BE | Kyle Pitts Sr. | TE | ATL |  | WSH (#31 vs TE) | 7.8 | 0 | 7.5 | 97.1 | 11.0 | 14.2 | 11 | 71.75 | -0.17 |
-| BE | Germie Bernard | WR | PIT |  | BAL (#26 vs WR) | 6.9 | 0 | 7.0 | 91.5 | 7.1 |  | 9 | 24.86 | -0.14 |
-| BE | Fernando Mendoza | QB | LV |  | DEN (#13 vs QB) | 14.4 | 0 | 8.8 | 61.3 | 16.7 | 20.2 | 13 | 37.46 | -0.41 |
-| BE | Elic Ayomanor | WR | TEN |  | IND (#14 vs WR) | 7.5 | 0 | 6.8 | 87.8 | 7.4 | 58.1 | 9 | 10.04 | -0.08 |
-| BE | Raheim Sanders | RB | CLE |  | NYG (#12 vs RB) | 12.5 | 0 | 5.8 | 46.7 | 4.0 | 25.2 | 11 | 30.15 | 6.69 |
-| BE | Ted Hurst III | WR | TB |  | NO (#11 vs WR) | 9.2 | 0 | 7.3 | 95.2 | 8.8 | 40.2 | 10 | 17.19 | 0.47 |
+| WR | Caleb Douglas | WR | MIA |  | GB (#25 vs WR) | 10.9 | 0 | 10.7 | 107.0 | 10.9 | 32.0 | 6 | 40.39 | 0.18 |
+| TE | Cade Otton | TE | TB |  | NO (#26 vs TE) | 9.2 | 0 | 6.8 | 88.2 | 8.9 | 10.2 | 10 | 49.41 | 0.86 |
+| RB/WR/TE | Jacory Croskey-Merritt | RB | WSH |  | ATL (#31 vs RB) | 13.6 | 0 | 11.4 | 102.6 | 11.7 | 20.4 | 7 | 77.87 | 0.23 |
+| D/ST | Commanders D/ST | D/ST | WSH |  | ATL (#29 vs D/ST) | 6.9 | 0 | 5.5 | 72.0 | 1.4 | 8.8 | 7 | 27.33 | 0.35 |
+| K | Ka'imi Fairbairn | K | HOU |  | JAX (#15 vs K) | 10.3 | 0 | 10.8 | 140.0 | 10.9 | 3.4 | 8 | 90.22 | 0.05 |
+| BE | Texans D/ST | D/ST | HOU |  | JAX (#5 vs D/ST) | 6.2 | 0 | 5.5 | 71.0 | 1.5 | 15.5 | 8 | 71.01 | 0.17 |
+| BE | Chase McLaughlin | K | TB |  | NO (#30 vs K) | 8.4 | 0 | 8.8 | 115.0 | 7.9 | 18.4 | 10 | 28.81 | -0.18 |
+| BE | Kyle Pitts Sr. | TE | ATL |  | WSH (#31 vs TE) | 7.9 | 0 | 7.5 | 97.1 | 8.2 | 14.2 | 11 | 71.72 | -0.16 |
+| BE | Germie Bernard | WR | PIT |  | BAL (#26 vs WR) | 6.9 | 0 | 7.0 | 91.5 | 7.1 |  | 9 | 24.84 | -0.15 |
+| BE | Fernando Mendoza | QB | LV |  | DEN (#13 vs QB) | 14.4 | 0 | 8.8 | 61.3 | 16.7 | 20.1 | 13 | 37.39 | -0.42 |
+| BE | Elic Ayomanor | WR | TEN |  | IND (#14 vs WR) | 7.5 | 0 | 6.8 | 87.8 | 7.4 | 58.0 | 9 | 10.02 | -0.1 |
+| BE | Raheim Sanders | RB | CLE |  | NYG (#12 vs RB) | 12.5 | 0 | 5.8 | 46.7 | 4.0 | 25.2 | 11 | 30.97 | 6.43 |
+| BE | Ted Hurst III | WR | TB |  | NO (#11 vs WR) | 9.2 | 0 | 7.3 | 95.2 | 8.8 | 40.2 | 10 | 17.23 | 0.39 |
 
 ## Thr Short Bus
 
@@ -144,23 +144,23 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Brock Purdy | QB | SF |  | LAC (#15 vs QB) | 23.0 | 22.6 | 22.8 | 296.5 | 22.5 |  | 8 | 99.1 | 0.01 |
+| QB | Brock Purdy | QB | SF |  | LAC (#15 vs QB) | 23.0 | 22.6 | 22.8 | 296.5 | 22.5 |  | 8 | 99.09 | 0.0 |
 | RB | Bijan Robinson | RB | ATL |  | WSH (#9 vs RB) | 19.4 | 0 | 19.5 | 253.6 | 21.6 | 6.6 | 11 | 99.9 | 0.0 |
-| RB | Tony Pollard | RB | TEN |  | IND (#19 vs RB) | 19.9 | 0 | 15.6 | 202.1 | 18.8 | 5.9 | 9 | 95.67 | 0.14 |
-| WR | Emeka Egbuka | WR | TB |  | NO (#11 vs WR) | 11.9 | 0 | 11.1 | 121.8 | 11.4 | 28.1 | 10 | 90.61 | -0.01 |
-| WR | Stefon Diggs | WR | WSH |  | ATL (#21 vs WR) | 11.2 | 0 | 12.3 | 147.5 | 10.3 | 29.6 | 7 | 87.37 | -0.03 |
-| TE | Tyler Warren | TE | IND |  | TEN (#12 vs TE) | 10.2 | 0 | 9.8 | 108.4 | 9.0 | 6.9 | 13 | 91.95 | 0.09 |
-| RB/WR/TE | Cam Skattebo | RB | NYG |  | CLE (#10 vs RB) | 9.9 | 0 | 10.6 | 116.9 | 10.9 | 31.4 | 8 | 90.35 | -0.06 |
-| D/ST | Jets D/ST | D/ST | NYJ |  | ARI (#26 vs D/ST) | 7.5 | 0 | 5.3 | 69.0 | 1.4 | 6.8 | 13 | 31.45 | 1.03 |
-| K | Will Reichard | K | MIN |  | DET (#1 vs K) | 10.2 | 0 | 9.8 | 127.0 | 10.1 | 6.4 | 6 | 85.7 | -0.05 |
-| BE | Jared Goff | QB | DET |  | MIN (#1 vs QB) | 15.0 | 0 | 18.9 | 245.1 | 17.1 | 17.1 | 6 | 92.12 | -0.09 |
-| BE | Bills D/ST | D/ST | BUF |  | CHI (#9 vs D/ST) | 5.2 | 0 | 5.1 | 66.0 | 1.4 | 16.5 | 7 | 52.1 | -0.45 |
-| BE | Keon Coleman | WR | BUF |  | CHI (#12 vs WR) | 4.6 | 0 | 6.6 | 79.7 | 4.7 |  | 7 | 10.05 | -0.03 |
-| BE | Braelon Allen | RB | NYJ |  | ARI (#23 vs RB) | 11.0 | 0 | 10.5 | 136.7 | 10.0 | 28.8 | 13 | 63.74 | 0.2 |
-| BE | Eddy Pineiro | K | SF |  | LAC (#25 vs K) | 8.2 | 5.0 | 6.7 | 94.0 | 8.1 |  | 8 | 30.26 | -0.02 |
-| BE | Xavier Worthy | WR | KC |  | NE (#29 vs WR) | 5.3 | 0 | 6.7 | 87.1 | 5.4 |  | 5 | 48.1 | -0.14 |
-| BE | Tommy Tremble | TE | CAR |  | CIN (#23 vs TE) | 9.0 | 0 | 8.0 | 103.7 | 7.0 | 12.2 | 5 | 17.32 | 3.36 |
-| IR | Alec Pierce | WR | IND | INJURY_RESERVE | TEN (#32 vs WR) | 0.0 | 0 | 6.1 | 12.2 | 0.0 |  | 13 | 32.47 | -0.08 |
+| RB | Tony Pollard | RB | TEN |  | IND (#19 vs RB) | 19.9 | 0 | 15.6 | 202.1 | 18.8 | 5.9 | 9 | 95.67 | 0.09 |
+| WR | Emeka Egbuka | WR | TB |  | NO (#11 vs WR) | 11.9 | 0 | 11.1 | 121.8 | 11.4 | 28.1 | 10 | 90.6 | -0.02 |
+| WR | Stefon Diggs | WR | WSH |  | ATL (#21 vs WR) | 11.2 | 0 | 12.3 | 147.5 | 10.3 | 29.6 | 7 | 87.34 | -0.08 |
+| TE | Tyler Warren | TE | IND |  | TEN (#12 vs TE) | 10.2 | 0 | 9.8 | 108.4 | 9.0 | 6.9 | 13 | 91.96 | 0.07 |
+| RB/WR/TE | Cam Skattebo | RB | NYG |  | CLE (#10 vs RB) | 9.9 | 0 | 10.6 | 116.9 | 10.8 | 31.4 | 8 | 90.33 | -0.08 |
+| D/ST | Jets D/ST | D/ST | NYJ |  | ARI (#26 vs D/ST) | 7.5 | 0 | 5.3 | 69.0 | 1.4 | 6.8 | 13 | 31.59 | 0.9 |
+| K | Will Reichard | K | MIN |  | DET (#1 vs K) | 10.2 | 0 | 9.8 | 127.0 | 10.1 | 6.4 | 6 | 85.69 | -0.08 |
+| BE | Jared Goff | QB | DET |  | MIN (#1 vs QB) | 15.0 | 0 | 18.9 | 245.1 | 17.1 | 17.0 | 6 | 92.09 | -0.12 |
+| BE | Bills D/ST | D/ST | BUF |  | CHI (#9 vs D/ST) | 5.1 | 0 | 5.1 | 66.0 | 1.4 | 16.5 | 7 | 52.02 | -0.47 |
+| BE | Keon Coleman | WR | BUF |  | CHI (#12 vs WR) | 4.6 | 0 | 6.6 | 79.7 | 4.7 |  | 7 | 10.04 | -0.05 |
+| BE | Braelon Allen | RB | NYJ |  | ARI (#23 vs RB) | 11.0 | 0 | 10.5 | 136.7 | 10.0 | 28.8 | 13 | 63.75 | 0.13 |
+| BE | Eddy Pineiro | K | SF |  | LAC (#25 vs K) | 8.2 | 5.0 | 6.7 | 94.0 | 8.1 |  | 8 | 30.26 | 0.0 |
+| BE | Xavier Worthy | WR | KC |  | NE (#29 vs WR) | 5.3 | 0 | 6.7 | 87.1 | 5.4 |  | 5 | 48.07 | -0.15 |
+| BE | Tommy Tremble | TE | CAR |  | CIN (#23 vs TE) | 9.0 | 0 | 8.0 | 103.7 | 7.0 | 12.2 | 5 | 17.82 | 3.25 |
+| IR | Alec Pierce | WR | IND | INJURY_RESERVE | TEN (#32 vs WR) | 0.0 | 0 | 6.1 | 12.2 | 0.0 |  | 13 | 32.46 | -0.07 |
 
 ## Christian McCracker
 
@@ -170,23 +170,23 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Sam Darnold | QB | SEA |  | PHI (#27 vs QB) | 15.1 | 0 | 14.3 | 143.0 | 13.7 | 17.0 | 11 | 40.44 | 0.25 |
+| QB | Sam Darnold | QB | SEA |  | PHI (#27 vs QB) | 15.1 | 0 | 14.3 | 143.0 | 13.7 | 16.9 | 11 | 40.44 | 0.21 |
 | RB | Christian McCaffrey | RB | SF |  | LAC (#26 vs RB) | 21.4 | 28.2 | 22.4 | 312.9 | 21.2 |  | 8 | 99.92 | 0.0 |
-| RB | Breece Hall | RB | NYJ |  | ARI (#23 vs RB) | 13.8 | 0 | 12.4 | 98.9 | 12.9 | 20.4 | 13 | 93.51 | 0.02 |
-| WR | DJ Moore | WR | BUF |  | CHI (#12 vs WR) | 13.0 | 0 | 12.1 | 133.0 | 13.2 | 18.1 | 7 | 93.06 | 0.02 |
-| WR | DK Metcalf | WR | PIT |  | BAL (#26 vs WR) | 11.5 | 0 | 9.9 | 129.1 | 11.8 | 29.6 | 9 | 84.1 | 0.04 |
-| TE | Sam LaPorta | TE | DET |  | MIN (#6 vs TE) | 9.5 | 0 | 10.0 | 130.4 | 10.0 | 8.0 | 6 | 95.47 | -0.02 |
-| RB/WR/TE | Sean Tucker | RB | TB |  | NO (#30 vs RB) | 14.2 | 0 | 2.2 | 24.3 | 5.9 | 18.0 | 10 | 68.45 | 2.13 |
-| D/ST | 49ers D/ST | D/ST | SF |  | LAC (#32 vs D/ST) | 8.8 | 8.0 | 8.8 | 123.0 | 1.9 |  | 8 | 84.42 | 0.09 |
-| K | Brandon McManus | K | LAR |  | DAL (#28 vs K) | 9.5 | 0 | 9.0 | 63.0 | 8.3 | 11.8 | 11 | 3.22 | 0.22 |
-| BE | Romeo Doubs | WR | NE |  | KC (#1 vs WR) | 9.4 | 0 | 8.9 | 71.4 | 10.4 | 39.2 | 11 | 36.82 | 0.0 |
-| BE | Dak Prescott | QB | DAL |  | LAR (#6 vs QB) | 16.6 | 0 | 20.9 | 271.1 | 18.8 | 11.8 | 14 | 94.03 | 0.04 |
-| BE | Patriots D/ST | D/ST | NE |  | KC (#3 vs D/ST) | 3.1 | 0 | 5.2 | 67.0 | 1.1 |  | 11 | 26.84 | -0.05 |
-| BE | Ryan Fitzgerald | K | CAR |  | CIN (#16 vs K) | 7.9 | 0 | 8.2 | 106.0 | 7.7 |  | 5 | 4.84 | -0.01 |
-| BE | Hunter Henry | TE | NE |  | KC (#24 vs TE) | 7.0 | 0 | 8.6 | 111.7 | 7.6 | 18.9 | 11 | 46.94 | -0.1 |
-| BE | Jakobi Meyers | WR | JAX |  | HOU (#18 vs WR) | 9.3 | 0 | 11.3 | 147.6 | 10.5 | 33.5 | 7 | 81.41 | -0.08 |
-| BE | Aaron Jones Sr. | RB | MIN |  | DET (#16 vs RB) | 10.4 | 0 | 11.3 | 147.2 | 10.6 | 29.2 | 6 | 83.86 | -0.03 |
-| BE | Marvin Harrison Jr. | WR | HOU |  | JAX (#23 vs WR) | 8.9 | 0 | 7.1 | 71.4 | 9.9 | 43.0 | 8 | 53.03 | -0.07 |
+| RB | Breece Hall | RB | NYJ |  | ARI (#23 vs RB) | 13.8 | 0 | 12.4 | 98.9 | 12.9 | 20.4 | 13 | 93.51 | 0.0 |
+| WR | DJ Moore | WR | BUF |  | CHI (#12 vs WR) | 13.0 | 0 | 12.1 | 133.0 | 13.2 | 18.1 | 7 | 93.05 | -0.01 |
+| WR | DK Metcalf | WR | PIT |  | BAL (#26 vs WR) | 11.5 | 0 | 9.9 | 129.1 | 11.8 | 29.6 | 9 | 84.09 | 0.0 |
+| TE | Sam LaPorta | TE | DET |  | MIN (#6 vs TE) | 9.6 | 0 | 10.0 | 130.4 | 10.0 | 8.0 | 6 | 95.45 | -0.04 |
+| RB/WR/TE | Sean Tucker | RB | TB |  | NO (#30 vs RB) | 14.2 | 0 | 2.2 | 24.3 | 5.9 | 17.9 | 10 | 68.7 | 1.84 |
+| D/ST | 49ers D/ST | D/ST | SF |  | LAC (#32 vs D/ST) | 8.8 | 8.0 | 8.8 | 123.0 | 1.9 |  | 8 | 84.4 | -0.02 |
+| K | Brandon McManus | K | LAR |  | DAL (#28 vs K) | 9.5 | 0 | 9.0 | 63.0 | 8.3 | 11.8 | 11 | 3.27 | 0.23 |
+| BE | Romeo Doubs | WR | NE |  | KC (#1 vs WR) | 9.4 | 0 | 8.9 | 71.4 | 10.4 | 39.1 | 11 | 36.81 | -0.03 |
+| BE | Dak Prescott | QB | DAL |  | LAR (#6 vs QB) | 16.6 | 0 | 20.9 | 271.1 | 18.8 | 11.6 | 14 | 94.02 | 0.01 |
+| BE | Patriots D/ST | D/ST | NE |  | KC (#3 vs D/ST) | 3.1 | 0 | 5.2 | 67.0 | 1.1 |  | 11 | 26.84 | -0.03 |
+| BE | Ryan Fitzgerald | K | CAR |  | CIN (#16 vs K) | 7.9 | 0 | 8.2 | 106.0 | 7.7 |  | 5 | 4.84 | -0.02 |
+| BE | Hunter Henry | TE | NE |  | KC (#24 vs TE) | 7.0 | 0 | 8.6 | 111.7 | 7.6 | 18.9 | 11 | 46.91 | -0.13 |
+| BE | Jakobi Meyers | WR | JAX |  | HOU (#18 vs WR) | 9.3 | 0 | 11.3 | 147.6 | 10.5 | 33.4 | 7 | 81.37 | -0.14 |
+| BE | Aaron Jones Sr. | RB | MIN |  | DET (#16 vs RB) | 10.4 | 0 | 11.3 | 147.2 | 10.6 | 29.2 | 6 | 83.84 | -0.06 |
+| BE | Marvin Harrison Jr. | WR | HOU |  | JAX (#23 vs WR) | 8.8 | 0 | 7.1 | 71.4 | 9.9 | 42.9 | 8 | 53.01 | -0.09 |
 
 ## Murderapolis
 
@@ -197,22 +197,22 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | QB | Josh Allen | QB | BUF |  | CHI (#17 vs QB) | 21.5 | 0 | 22.7 | 295.5 | 21.8 | 1.8 | 7 | 99.92 | 0.0 |
-| RB | Derrick Henry | RB | BAL |  | PIT (#15 vs RB) | 13.4 | 0 | 15.3 | 198.6 | 14.9 | 23.0 | 13 | 98.32 | -0.01 |
-| RB | Tyler Allgeier | RB | ARI |  | NYJ (#24 vs RB) | 9.7 | 0 | 10.2 | 132.8 | 8.3 | 34.1 | 14 | 66.03 | -0.02 |
+| RB | Derrick Henry | RB | BAL |  | PIT (#15 vs RB) | 13.4 | 0 | 15.3 | 198.6 | 14.9 | 23.0 | 13 | 98.31 | -0.01 |
+| RB | Tyler Allgeier | RB | ARI |  | NYJ (#24 vs RB) | 9.7 | 0 | 10.2 | 132.8 | 8.3 | 34.1 | 14 | 66.01 | -0.07 |
 | WR | Justin Jefferson | WR | MIN |  | DET (#22 vs WR) | 20.3 | 0 | 16.4 | 196.9 | 20.0 | 3.4 | 6 | 99.86 | 0.01 |
-| WR | Ladd McConkey | WR | LAC |  | SF (#19 vs WR) | 12.8 | 4.3 | 10.7 | 117.6 | 12.6 |  | 7 | 87.92 | 0.02 |
-| TE | T.J. Hockenson | TE | MIN | QUESTIONABLE | DET (#32 vs TE) | 11.7 | 0 | 11.3 | 136.2 | 15.4 | 4.4 | 6 | 91.95 | -0.01 |
-| RB/WR/TE | Adonai Mitchell | WR | NYJ |  | ARI (#16 vs WR) | 10.1 | 0 | 9.4 | 85.0 | 9.4 | 34.2 | 13 | 37.88 | 0.03 |
-| D/ST | Lions D/ST | D/ST | DET |  | MIN (#24 vs D/ST) | 5.9 | 0 | 5.5 | 71.0 | 1.5 | 11.5 | 6 | 43.99 | -0.04 |
-| K | Brandon Aubrey | K | DAL |  | LAR (#24 vs K) | 9.0 | 0 | 8.8 | 114.0 | 9.7 | 13.2 | 14 | 83.29 | -0.07 |
-| BE | Dalton Kincaid | TE | BUF |  | CHI (#9 vs TE) | 7.8 | 0 | 9.8 | 117.9 | 7.9 | 14.4 | 7 | 76.78 | -0.07 |
-| BE | C.J. Stroud | QB | HOU |  | JAX (#9 vs QB) | 15.2 | 0 | 19.6 | 254.6 | 18.8 | 14.9 | 8 | 87.1 | -0.14 |
-| BE | Saquon Barkley | RB | PHI |  | SEA (#3 vs RB) | 8.3 | 0 | 9.3 | 102.8 | 10.1 | 37.4 | 10 | 94.56 | -0.08 |
-| BE | Jason Sanders | K | NYJ |  | ARI (#21 vs K) | 13.2 | 0 | 10.8 | 140.0 | 12.7 | 1.4 | 13 | 66.7 | 1.51 |
-| BE | Jordan Addison | WR | MIN |  | DET (#22 vs WR) | 9.1 | 0 | 7.8 | 70.0 | 9.0 | 40.0 | 6 | 64.59 | -0.05 |
-| BE | Devaughn Vele | WR | NO |  | TB (#13 vs WR) | 7.8 | 0 | 10.6 | 137.3 | 8.3 | 53.9 | 8 | 35.9 | -0.14 |
-| BE | Panthers D/ST | D/ST | CAR |  | CIN (#7 vs D/ST) | 3.7 | 0 | 3.9 | 51.0 | 1.0 |  | 5 | 16.18 | -0.44 |
-| BE | Dylan Sampson | RB | CLE |  | NYG (#12 vs RB) | 11.7 | 0 | 8.9 | 71.4 | 9.4 | 31.4 | 11 | 49.63 | 0.33 |
+| WR | Ladd McConkey | WR | LAC |  | SF (#19 vs WR) | 12.8 | 4.3 | 10.7 | 117.6 | 12.6 |  | 7 | 87.91 | -0.01 |
+| TE | T.J. Hockenson | TE | MIN | QUESTIONABLE | DET (#32 vs TE) | 11.7 | 0 | 11.3 | 136.2 | 15.4 | 4.4 | 6 | 91.93 | -0.06 |
+| RB/WR/TE | Adonai Mitchell | WR | NYJ |  | ARI (#16 vs WR) | 10.1 | 0 | 9.4 | 85.0 | 9.4 | 34.1 | 13 | 37.87 | -0.01 |
+| D/ST | Lions D/ST | D/ST | DET |  | MIN (#24 vs D/ST) | 6.0 | 0 | 5.5 | 71.0 | 1.5 | 11.5 | 6 | 43.97 | -0.07 |
+| K | Brandon Aubrey | K | DAL |  | LAR (#24 vs K) | 9.0 | 0 | 8.8 | 114.0 | 9.7 | 13.2 | 14 | 83.29 | -0.06 |
+| BE | Dalton Kincaid | TE | BUF |  | CHI (#9 vs TE) | 7.8 | 0 | 9.8 | 117.9 | 7.9 | 14.4 | 7 | 76.75 | -0.11 |
+| BE | C.J. Stroud | QB | HOU |  | JAX (#9 vs QB) | 15.2 | 0 | 19.6 | 254.6 | 18.8 | 14.8 | 8 | 87.06 | -0.19 |
+| BE | Saquon Barkley | RB | PHI |  | SEA (#3 vs RB) | 8.3 | 0 | 9.3 | 102.8 | 10.1 | 37.4 | 10 | 94.54 | -0.08 |
+| BE | Jason Sanders | K | NYJ |  | ARI (#21 vs K) | 13.2 | 0 | 10.8 | 140.0 | 12.7 | 1.4 | 13 | 66.91 | 1.37 |
+| BE | Jordan Addison | WR | MIN |  | DET (#22 vs WR) | 9.1 | 0 | 7.8 | 70.0 | 9.0 | 39.9 | 6 | 64.56 | -0.08 |
+| BE | Devaughn Vele | WR | NO |  | TB (#13 vs WR) | 7.8 | 0 | 10.6 | 137.3 | 8.3 | 53.8 | 8 | 35.87 | -0.17 |
+| BE | Panthers D/ST | D/ST | CAR |  | CIN (#7 vs D/ST) | 3.8 | 0 | 3.9 | 51.0 | 1.0 |  | 5 | 16.11 | -0.42 |
+| BE | Dylan Sampson | RB | CLE |  | NYG (#12 vs RB) | 11.7 | 0 | 8.9 | 71.4 | 9.4 | 31.4 | 11 | 49.64 | 0.28 |
 
 ## Tuten the train
 
@@ -222,24 +222,24 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Caleb Williams | QB | CHI |  | BUF (#10 vs QB) | 16.8 | 0 | 18.8 | 188.0 | 17.0 | 8.4 | 10 | 92.18 | 0.03 |
-| RB | Bhayshul Tuten | RB | JAX |  | HOU (#13 vs RB) | 14.7 | 0 | 15.4 | 169.7 | 21.7 | 14.6 | 7 | 94.0 | 0.05 |
-| RB | Zach Charbonnet | RB | SEA | QUESTIONABLE | PHI (#14 vs RB) | 19.8 | 0 | 13.1 | 78.3 | 24.2 | 8.1 | 11 | 92.95 | 0.12 |
-| WR | Rashee Rice | WR | KC |  | NE (#29 vs WR) | 9.6 | 0 | 9.9 | 109.3 | 9.8 | 35.6 | 5 | 91.73 | -0.1 |
-| WR | Khalil Shakir | WR | BUF |  | CHI (#12 vs WR) | 11.5 | 0 | 11.3 | 146.6 | 11.7 | 27.0 | 7 | 73.24 | 0.18 |
-| TE | AJ Barner | TE | SEA |  | PHI (#2 vs TE) | 8.2 | 0 | 7.1 | 91.9 | 7.9 | 13.2 | 11 | 54.51 | -0.55 |
-| RB/WR/TE | Omar Cooper Jr. | WR | NYJ |  | ARI (#16 vs WR) | 8.8 | 0 | 9.6 | 67.5 | 8.3 | 43.2 | 13 | 22.99 | -0.1 |
-| D/ST | Rams D/ST | D/ST | LAR |  | DAL (#4 vs D/ST) | 5.3 | 0 | 6.2 | 80.0 | 1.8 | 13.9 | 11 | 61.63 | -0.17 |
-| K | Jason Myers | K | SEA |  | PHI (#31 vs K) | 8.8 | 0 | 8.0 | 104.0 | 8.3 | 18.5 | 11 | 53.08 | -0.11 |
-| BE | Tyler Bass | K | BUF |  | CHI (#4 vs K) | 9.5 | 0 | 10.5 | 137.0 | 9.5 | 10.6 | 7 | 85.07 | -0.22 |
-| BE | Bucky Irving | RB | TB | OUT | NO (#30 vs RB) | 0.0 | 0 | 18.3 | 238.4 | 19.8 |  | 10 | 96.3 | -0.38 |
-| BE | Colston Loveland | TE | CHI | OUT | BUF (#17 vs TE) | 0.0 | 0 | 8.6 | 94.7 | 9.4 |  | 10 | 82.97 | -0.18 |
-| BE | Denzel Boston | WR | CLE | QUESTIONABLE | NYG (#20 vs WR) | 0.0 | 0 | 9.3 | 111.4 | 10.9 | 57.4 | 11 | 64.96 | -0.5 |
-| BE | Kyle Monangai | RB | CHI |  | BUF (#22 vs RB) | 9.6 | 0 | 12.6 | 101.0 | 9.8 | 32.9 | 10 | 80.63 | -0.12 |
-| BE | Eagles D/ST | D/ST | PHI |  | SEA (#20 vs D/ST) | 4.5 | 0 | 3.5 | 46.0 | 0.8 | 18.6 | 10 | 36.18 | -0.4 |
-| BE | Malachi Fields | WR | NYG |  | CLE (#8 vs WR) | 8.3 | 0 | 7.4 | 95.9 | 9.2 | 47.4 | 8 | 33.67 | -0.38 |
-| BE | Shedeur Sanders | QB | CLE |  | NYG (#28 vs QB) | 16.5 | 0 | 8.6 | 60.3 | 16.1 | 14.4 | 11 | 29.07 | 0.46 |
-| IR | Davante Adams | WR | LAR | INJURY_RESERVE | DAL (#30 vs WR) | 0.0 | 0 | 17.0 | 102.0 | 12.2 |  | 11 | 88.56 | -0.05 |
+| QB | Caleb Williams | QB | CHI |  | BUF (#10 vs QB) | 16.8 | 0 | 18.8 | 188.0 | 17.0 | 8.4 | 10 | 92.17 | -0.01 |
+| RB | Bhayshul Tuten | RB | JAX |  | HOU (#13 vs RB) | 14.7 | 0 | 15.4 | 169.7 | 16.2 | 14.6 | 7 | 94.0 | 0.03 |
+| RB | Zach Charbonnet | RB | SEA | QUESTIONABLE | PHI (#14 vs RB) | 19.8 | 0 | 13.1 | 78.3 | 24.2 | 8.1 | 11 | 92.94 | 0.05 |
+| WR | Rashee Rice | WR | KC |  | NE (#29 vs WR) | 9.6 | 0 | 9.9 | 109.3 | 9.8 | 35.5 | 5 | 91.7 | -0.11 |
+| WR | Khalil Shakir | WR | BUF |  | CHI (#12 vs WR) | 11.5 | 0 | 11.3 | 146.6 | 11.7 | 27.0 | 7 | 73.24 | 0.12 |
+| TE | AJ Barner | TE | SEA |  | PHI (#2 vs TE) | 8.2 | 0 | 7.1 | 91.9 | 7.9 | 13.2 | 11 | 54.4 | -0.6 |
+| RB/WR/TE | Omar Cooper Jr. | WR | NYJ |  | ARI (#16 vs WR) | 8.8 | 0 | 9.6 | 67.5 | 8.3 | 43.1 | 13 | 22.97 | -0.12 |
+| D/ST | Rams D/ST | D/ST | LAR |  | DAL (#4 vs D/ST) | 5.4 | 0 | 6.2 | 80.0 | 1.8 | 13.9 | 11 | 61.6 | -0.17 |
+| K | Jason Myers | K | SEA |  | PHI (#31 vs K) | 8.8 | 0 | 8.0 | 104.0 | 8.3 | 18.5 | 11 | 53.07 | -0.08 |
+| BE | Tyler Bass | K | BUF |  | CHI (#4 vs K) | 9.5 | 0 | 10.5 | 137.0 | 9.5 | 10.6 | 7 | 85.0 | -0.28 |
+| BE | Bucky Irving | RB | TB | OUT | NO (#30 vs RB) | 0.0 | 0 | 18.3 | 238.4 | 19.8 |  | 10 | 96.24 | -0.39 |
+| BE | Colston Loveland | TE | CHI | OUT | BUF (#17 vs TE) | 0.0 | 0 | 8.6 | 94.7 | 9.4 |  | 10 | 82.94 | -0.18 |
+| BE | Denzel Boston | WR | CLE | QUESTIONABLE | NYG (#20 vs WR) | 0.0 | 0 | 9.3 | 111.4 | 10.9 |  | 11 | 64.87 | -0.53 |
+| BE | Kyle Monangai | RB | CHI |  | BUF (#22 vs RB) | 9.6 | 0 | 12.6 | 101.0 | 9.8 | 32.9 | 10 | 80.6 | -0.16 |
+| BE | Eagles D/ST | D/ST | PHI |  | SEA (#20 vs D/ST) | 4.5 | 0 | 3.5 | 46.0 | 0.8 | 18.6 | 10 | 36.11 | -0.37 |
+| BE | Malachi Fields | WR | NYG |  | CLE (#8 vs WR) | 8.8 | 0 | 7.4 | 95.9 | 9.3 | 47.2 | 8 | 33.6 | -0.41 |
+| BE | Shedeur Sanders | QB | CLE |  | NYG (#28 vs QB) | 16.5 | 0 | 8.6 | 60.3 | 16.1 | 14.2 | 11 | 29.1 | 0.43 |
+| IR | Davante Adams | WR | LAR | INJURY_RESERVE | DAL (#30 vs WR) | 0.0 | 0 | 17.0 | 102.0 | 12.2 |  | 11 | 88.54 | -0.07 |
 
 ## The Slim Reapers
 
@@ -249,24 +249,24 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Bo Nix | QB | DEN |  | LV (#29 vs QB) | 18.9 | 0 | 14.1 | 183.3 | 16.8 | 10.0 | 10 | 70.14 | 0.57 |
-| RB | Omarion Hampton | RB | LAC |  | SF (#5 vs RB) | 11.6 | 8.6 | 10.2 | 142.3 | 11.4 |  | 7 | 92.38 | 0.01 |
-| RB | Ollie Gordon II | RB | MIA | QUESTIONABLE | GB (#28 vs RB) | 13.6 | 0 | 10.6 | 127.7 | 17.8 | 23.9 | 6 | 83.71 | 0.08 |
-| WR | CeeDee Lamb | WR | DAL |  | LAR (#4 vs WR) | 20.4 | 0 | 22.6 | 293.5 | 21.3 | 3.5 | 14 | 99.91 | 0.01 |
-| WR | Matthew Golden | WR | GB |  | MIA (#7 vs WR) | 18.0 | 0 | 17.8 | 231.8 | 17.4 | 5.2 | 11 | 97.98 | 0.06 |
-| TE | Juwan Johnson | TE | NO |  | TB (#27 vs TE) | 6.7 | 0 | 8.2 | 98.0 | 7.0 | 23.4 | 8 | 23.86 | -0.01 |
-| RB/WR/TE | Carnell Tate | WR | TEN |  | IND (#14 vs WR) | 16.8 | 0 | 15.2 | 167.1 | 16.7 | 7.8 | 9 | 93.89 | 0.14 |
-| D/ST | Broncos D/ST | D/ST | DEN |  | LV (#18 vs D/ST) | 7.6 | 0 | 6.8 | 89.0 | 1.8 | 4.4 | 10 | 89.41 | 0.12 |
-| K | Evan McPherson | K | CIN |  | CAR (#8 vs K) | 8.8 | 0 | 9.5 | 123.0 | 8.6 | 16.4 | 6 | 24.1 | 0.1 |
-| BE | DeVonta Smith | WR | PHI |  | SEA (#2 vs WR) | 14.7 | 0 | 17.1 | 137.1 | 15.1 | 20.2 | 10 | 96.93 | -0.01 |
-| BE | Tucker Kraft | TE | GB | INJURY_RESERVE | MIA (#21 vs TE) | 0.0 | 0 | 8.4 | 109.1 | 0.0 |  | 11 | 58.79 | -1.31 |
-| BE | Jordan Mason | RB | MIN |  | DET (#16 vs RB) | 9.0 | 0 | 8.2 | 73.5 | 9.3 | 36.1 | 6 | 63.11 | -0.14 |
-| BE | Packers D/ST | D/ST | GB |  | MIA (#30 vs D/ST) | 6.9 | 0 | 6.4 | 83.0 | 1.1 | 6.6 | 11 | 49.47 | 0.85 |
-| BE | Dominic Zvada | K | NYG |  | CLE (#12 vs K) | 0.0 | 0 | 8.4 | 109.0 | 0.0 | 20.9 | 8 | 29.71 | -1.25 |
-| BE | Justin Herbert | QB | LAC |  | SF (#11 vs QB) | 14.2 | 22.4 | 13.8 | 179.3 | 14.0 |  | 7 | 33.15 | -0.01 |
-| BE | Michael Pittman Jr. | WR | PIT |  | BAL (#26 vs WR) | 3.9 | 0 | 4.0 | 24.2 | 4.0 |  | 9 | 29.18 | -0.1 |
-| BE | Jaylen Wright | RB | MIA |  | GB (#28 vs RB) | 4.2 | 0 | 2.4 | 26.8 | 4.1 | 50.5 | 6 | 20.97 | -0.56 |
-| IR | Lamar Jackson | QB | BAL | INJURY_RESERVE | PIT (#4 vs QB) | 0.0 | 0 | 15.8 | 79.1 | 0.0 |  | 13 | 67.45 | -0.16 |
+| QB | Bo Nix | QB | DEN |  | LV (#29 vs QB) | 18.9 | 0 | 14.1 | 183.3 | 16.8 | 10.0 | 10 | 70.19 | 0.53 |
+| RB | Omarion Hampton | RB | LAC |  | SF (#5 vs RB) | 11.6 | 8.6 | 10.2 | 142.3 | 11.4 |  | 7 | 92.38 | -0.01 |
+| RB | Ollie Gordon II | RB | MIA | QUESTIONABLE | GB (#28 vs RB) | 13.6 | 0 | 10.6 | 127.7 | 17.8 | 23.9 | 6 | 83.69 | 0.01 |
+| WR | CeeDee Lamb | WR | DAL |  | LAR (#4 vs WR) | 20.4 | 0 | 22.6 | 293.5 | 21.3 | 3.5 | 14 | 99.91 | 0.0 |
+| WR | Matthew Golden | WR | GB |  | MIA (#7 vs WR) | 18.0 | 0 | 17.8 | 231.8 | 17.4 | 5.2 | 11 | 97.97 | 0.02 |
+| TE | Juwan Johnson | TE | NO |  | TB (#27 vs TE) | 6.7 | 0 | 8.2 | 98.0 | 7.0 | 23.2 | 8 | 23.85 | -0.02 |
+| RB/WR/TE | Carnell Tate | WR | TEN |  | IND (#14 vs WR) | 16.8 | 0 | 15.2 | 167.1 | 16.7 | 7.8 | 9 | 93.9 | 0.09 |
+| D/ST | Broncos D/ST | D/ST | DEN |  | LV (#18 vs D/ST) | 7.6 | 0 | 6.8 | 89.0 | 1.8 | 4.4 | 10 | 89.42 | 0.09 |
+| K | Evan McPherson | K | CIN |  | CAR (#8 vs K) | 8.8 | 0 | 9.5 | 123.0 | 8.6 | 16.4 | 6 | 24.11 | 0.08 |
+| BE | DeVonta Smith | WR | PHI |  | SEA (#2 vs WR) | 14.7 | 0 | 17.1 | 137.1 | 15.1 | 20.2 | 10 | 96.93 | -0.02 |
+| BE | Tucker Kraft | TE | GB | INJURY_RESERVE | MIA (#21 vs TE) | 0.0 | 0 | 8.4 | 109.1 | 0.0 |  | 11 | 58.61 | -1.21 |
+| BE | Jordan Mason | RB | MIN |  | DET (#16 vs RB) | 9.0 | 0 | 8.2 | 73.5 | 9.3 | 36.1 | 6 | 63.07 | -0.19 |
+| BE | Packers D/ST | D/ST | GB |  | MIA (#30 vs D/ST) | 6.9 | 0 | 6.4 | 83.0 | 1.1 | 6.6 | 11 | 49.57 | 0.73 |
+| BE | Dominic Zvada | K | NYG |  | CLE (#12 vs K) | 0.0 | 0 | 8.4 | 109.0 | 0.0 | 20.9 | 8 | 29.51 | -1.19 |
+| BE | Justin Herbert | QB | LAC |  | SF (#11 vs QB) | 14.2 | 22.4 | 13.8 | 179.3 | 14.0 |  | 7 | 33.15 | 0.0 |
+| BE | Michael Pittman Jr. | WR | PIT |  | BAL (#26 vs WR) | 3.9 | 0 | 4.0 | 24.2 | 4.0 |  | 9 | 29.16 | -0.08 |
+| BE | Jaylen Wright | RB | MIA |  | GB (#28 vs RB) | 4.2 | 0 | 2.4 | 26.8 | 4.1 | 50.5 | 6 | 20.88 | -0.56 |
+| IR | Lamar Jackson | QB | BAL | INJURY_RESERVE | PIT (#4 vs QB) | 0.0 | 0 | 15.8 | 79.1 | 0.0 |  | 13 | 67.43 | -0.16 |
 
 ## Frizztards
 
@@ -276,24 +276,24 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Baker Mayfield | QB | TB |  | NO (#24 vs QB) | 18.0 | 0 | 13.2 | 132.5 | 16.3 | 9.5 | 10 | 38.43 | 1.05 |
-| RB | Jaylen Warren | RB | PIT |  | BAL (#11 vs RB) | 15.6 | 0 | 14.0 | 181.5 | 16.2 | 17.8 | 9 | 94.11 | 0.05 |
-| RB | Josh Jacobs | RB | GB |  | MIA (#27 vs RB) | 17.7 | 0 | 14.5 | 72.6 | 22.3 | 10.2 | 11 | 93.21 | 0.13 |
-| WR | Drake London | WR | ATL |  | WSH (#24 vs WR) | 15.2 | 0 | 15.8 | 204.7 | 15.9 | 8.4 | 11 | 99.18 | 0.02 |
-| WR | Jameson Williams | WR | DET |  | MIN (#3 vs WR) | 12.2 | 0 | 14.1 | 182.9 | 13.0 | 23.5 | 6 | 93.37 | 0.01 |
-| TE | Trey McBride | TE | ARI |  | NYJ (#22 vs TE) | 15.2 | 0 | 16.8 | 218.4 | 14.9 | 1.0 | 14 | 99.85 | 0.01 |
-| RB/WR/TE | Makai Lemon | WR | PHI |  | SEA (#2 vs WR) | 7.7 | 0 | 8.1 | 104.9 | 7.8 | 60.6 | 10 | 41.23 | -0.16 |
-| D/ST | Steelers D/ST | D/ST | PIT |  | BAL (#17 vs D/ST) | 7.4 | 0 | 8.5 | 111.0 | 1.7 | 5.1 | 9 | 86.86 | 0.14 |
-| K | Jake Bates | K | DET |  | MIN (#2 vs K) | 8.6 | 0 | 9.1 | 118.0 | 9.3 | 19.9 | 6 | 73.48 | -0.4 |
-| BE | Matthew Stafford | QB | LAR |  | DAL (#30 vs QB) | 15.6 | 0 | 14.0 | 181.5 | 11.4 | 15.4 | 11 | 71.03 | 0.01 |
-| BE | Pat Freiermuth | TE | PIT |  | BAL (#25 vs TE) | 7.6 | 0 | 9.4 | 122.6 | 7.8 | 17.4 | 9 | 41.09 | 0.1 |
-| BE | Chris Boswell | K | PIT | QUESTIONABLE | BAL (#27 vs K) | 9.9 | 0 | 9.5 | 123.0 | 9.9 | 7.5 | 9 | 58.49 | -0.63 |
-| BE | Bears D/ST | D/ST | CHI |  | BUF (#6 vs D/ST) | 4.1 | 0 | 7.2 | 94.0 | 1.2 | 19.6 | 10 | 56.34 | -1.04 |
-| BE | Tank Dell | WR | HOU |  | JAX (#23 vs WR) | 6.2 | 0 | 8.5 | 59.7 | 9.2 | 60.6 | 8 | 39.53 | -0.26 |
-| BE | Rico Dowdle | RB | PIT |  | BAL (#11 vs RB) | 7.8 | 0 | 6.9 | 68.6 | 8.1 | 40.6 | 9 | 55.38 | -0.13 |
-| BE | Woody Marks | RB | HOU |  | JAX (#1 vs RB) | 9.1 | 0 | 8.6 | 103.6 | 10.6 | 34.2 | 8 | 63.22 | -0.19 |
-| BE | Mack Hollins | WR | NE |  | KC (#1 vs WR) | 7.8 | 0 | 9.2 | 83.1 | 8.7 | 53.2 | 11 | 13.5 | -0.09 |
-| IR | Puka Nacua | WR | LAR | INJURY_RESERVE | DAL (#30 vs WR) | 0.0 | 0 | 24.8 | 173.6 | 0.0 |  | 11 | 62.12 | -0.22 |
+| QB | Baker Mayfield | QB | TB |  | NO (#24 vs QB) | 18.0 | 0 | 13.2 | 132.5 | 16.3 | 9.5 | 10 | 38.53 | 1.01 |
+| RB | Jaylen Warren | RB | PIT |  | BAL (#11 vs RB) | 15.6 | 0 | 14.0 | 181.5 | 16.2 | 17.8 | 9 | 94.11 | 0.01 |
+| RB | Josh Jacobs | RB | GB |  | MIA (#27 vs RB) | 17.7 | 0 | 14.5 | 72.6 | 16.7 | 10.2 | 11 | 93.22 | 0.1 |
+| WR | Drake London | WR | ATL |  | WSH (#24 vs WR) | 15.2 | 0 | 15.8 | 204.7 | 15.9 | 8.4 | 11 | 99.19 | 0.02 |
+| WR | Jameson Williams | WR | DET |  | MIN (#3 vs WR) | 12.2 | 0 | 14.1 | 182.9 | 13.0 | 23.5 | 6 | 93.36 | -0.02 |
+| TE | Trey McBride | TE | ARI |  | NYJ (#22 vs TE) | 15.2 | 0 | 16.8 | 218.4 | 14.9 | 1.0 | 14 | 99.85 | 0.0 |
+| RB/WR/TE | Makai Lemon | WR | PHI |  | SEA (#2 vs WR) | 7.7 | 0 | 8.1 | 104.9 | 7.8 | 60.6 | 10 | 41.19 | -0.18 |
+| D/ST | Steelers D/ST | D/ST | PIT |  | BAL (#17 vs D/ST) | 7.4 | 0 | 8.5 | 111.0 | 1.7 | 5.1 | 9 | 86.87 | 0.12 |
+| K | Jake Bates | K | DET |  | MIN (#2 vs K) | 8.6 | 0 | 9.1 | 118.0 | 9.3 | 19.9 | 6 | 73.39 | -0.42 |
+| BE | Matthew Stafford | QB | LAR |  | DAL (#30 vs QB) | 15.6 | 0 | 14.0 | 181.5 | 11.4 | 15.2 | 11 | 71.01 | 0.0 |
+| BE | Pat Freiermuth | TE | PIT |  | BAL (#25 vs TE) | 7.6 | 0 | 9.4 | 122.6 | 7.8 | 17.4 | 9 | 41.08 | 0.03 |
+| BE | Chris Boswell | K | PIT | QUESTIONABLE | BAL (#27 vs K) | 9.9 | 0 | 9.5 | 123.0 | 9.9 | 7.5 | 9 | 58.34 | -0.73 |
+| BE | Bears D/ST | D/ST | CHI |  | BUF (#6 vs D/ST) | 4.1 | 0 | 7.2 | 94.0 | 1.2 | 19.6 | 10 | 56.17 | -1.0 |
+| BE | Tank Dell | WR | HOU |  | JAX (#23 vs WR) | 6.2 | 0 | 8.5 | 59.7 | 6.9 | 60.6 | 8 | 39.48 | -0.27 |
+| BE | Rico Dowdle | RB | PIT |  | BAL (#11 vs RB) | 7.8 | 0 | 6.9 | 68.6 | 8.1 | 40.6 | 9 | 55.35 | -0.15 |
+| BE | Woody Marks | RB | HOU |  | JAX (#1 vs RB) | 9.1 | 0 | 8.6 | 103.6 | 10.6 | 34.2 | 8 | 63.18 | -0.22 |
+| BE | Mack Hollins | WR | NE |  | KC (#1 vs WR) | 7.8 | 0 | 9.2 | 83.1 | 8.7 | 53.1 | 11 | 13.48 | -0.1 |
+| IR | Puka Nacua | WR | LAR | INJURY_RESERVE | DAL (#30 vs WR) | 0.0 | 0 | 24.8 | 173.6 | 0.0 |  | 11 | 62.09 | -0.2 |
 
 ## GioDoesCokeOnKamara
 
@@ -303,21 +303,21 @@ Players held against the position limit (IR slot not counted): QB 2/2, RB 4/4, W
 
 | Slot | Player | Pos | NFL | Injury | Opp this week | Proj | Pts so far | Avg/gm | Season pts | ESPN proj/gm | Expert rank this wk | Bye wk | % rostered | % change |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QB | Kirk Cousins | QB | MIN |  | DET (#31 vs QB) | 14.4 | 0 | 16.5 | 230.5 | 14.2 | 18.2 | 6 | 65.7 | -0.18 |
-| RB | Rhamondre Stevenson | RB | NE | QUESTIONABLE | KC (#7 vs RB) | 13.5 | 0 | 13.9 | 180.3 | 20.9 | 21.9 | 11 | 91.23 | -0.03 |
-| RB | Chase Brown | RB | CIN |  | CAR (#32 vs RB) | 15.4 | 0 | 13.3 | 173.6 | 14.8 | 13.1 | 6 | 97.2 | 0.05 |
-| WR | Chris Olave | WR | NO |  | TB (#13 vs WR) | 14.7 | 0 | 16.6 | 216.0 | 15.6 | 12.1 | 8 | 98.94 | 0.02 |
-| WR | KC Concepcion | WR | CLE |  | NYG (#20 vs WR) | 13.6 | 0 | 11.2 | 145.7 | 12.3 | 22.8 | 11 | 79.37 | 0.32 |
-| TE | Travis Kelce | TE | KC |  | NE (#5 vs TE) | 11.6 | 0 | 13.1 | 170.2 | 11.8 | 5.1 | 5 | 95.68 | 0.04 |
+| QB | Kirk Cousins | QB | MIN |  | DET (#31 vs QB) | 14.4 | 0 | 16.5 | 230.5 | 14.2 | 18.1 | 6 | 65.65 | -0.23 |
+| RB | Rhamondre Stevenson | RB | NE | QUESTIONABLE | KC (#7 vs RB) | 13.5 | 0 | 13.9 | 180.3 | 20.9 | 21.9 | 11 | 91.21 | -0.07 |
+| RB | Chase Brown | RB | CIN |  | CAR (#32 vs RB) | 15.4 | 0 | 13.3 | 173.6 | 14.8 | 13.1 | 6 | 97.2 | 0.04 |
+| WR | Chris Olave | WR | NO |  | TB (#13 vs WR) | 14.7 | 0 | 16.6 | 216.0 | 15.6 | 12.1 | 8 | 98.94 | 0.01 |
+| WR | KC Concepcion | WR | CLE |  | NYG (#20 vs WR) | 13.6 | 0 | 11.2 | 145.7 | 12.3 | 22.8 | 11 | 79.39 | 0.25 |
+| TE | Travis Kelce | TE | KC |  | NE (#5 vs TE) | 11.6 | 0 | 13.1 | 170.2 | 11.8 | 5.1 | 5 | 95.67 | 0.01 |
 | RB/WR/TE | George Pickens | WR | DAL |  | LAR (#4 vs WR) | 14.0 | 0 | 15.7 | 188.6 | 14.7 | 14.5 | 14 | 98.24 | 0.01 |
-| D/ST | Ravens D/ST | D/ST | BAL |  | PIT (#19 vs D/ST) | 5.2 | 0 | 5.0 | 65.0 | 1.1 | 15.2 | 13 | 38.3 | -0.04 |
-| K | Drew Stevens | K | WSH |  | ATL (#8 vs K) | 10.8 | 0 | 9.7 | 126.0 | 10.2 | 5.2 | 7 | 44.74 | 0.52 |
-| BE | Alvin Kamara | RB | NO |  | TB (#4 vs RB) | 1.8 | 0 | 8.6 | 102.6 | 2.6 |  | 8 | 36.72 | -0.26 |
-| BE | Jalen Coker | WR | CAR |  | CIN (#9 vs WR) | 12.8 | 0 | 11.8 | 142.2 | 12.4 | 21.9 | 5 | 82.74 | 0.11 |
+| D/ST | Ravens D/ST | D/ST | BAL |  | PIT (#19 vs D/ST) | 5.2 | 0 | 5.0 | 65.0 | 1.1 | 15.2 | 13 | 38.29 | -0.04 |
+| K | Drew Stevens | K | WSH |  | ATL (#8 vs K) | 10.8 | 0 | 9.7 | 126.0 | 10.2 | 5.2 | 7 | 44.82 | 0.48 |
+| BE | Alvin Kamara | RB | NO |  | TB (#4 vs RB) | 1.8 | 0 | 8.6 | 102.6 | 1.9 |  | 8 | 36.67 | -0.27 |
+| BE | Jalen Coker | WR | CAR |  | CIN (#9 vs WR) | 12.8 | 0 | 11.8 | 142.2 | 12.4 | 21.9 | 5 | 82.73 | 0.06 |
 | BE | Cowboys D/ST | D/ST | DAL |  | LAR (#10 vs D/ST) | 3.4 | 0 | 1.5 | 19.0 | 0.8 |  | 14 | 6.63 | -0.03 |
-| BE | J.J. McCarthy | QB | NYG |  | CLE (#8 vs QB) | 14.1 | 0 | 11.6 | 104.1 | 16.3 | 24.0 | 8 | 25.66 | -0.09 |
-| BE | Josh Downs | WR | KC |  | NE (#29 vs WR) | 9.7 | 0 | 8.8 | 122.9 | 9.9 | 34.1 | 5 | 77.14 | -0.09 |
-| BE | Chig Okonkwo | TE | WSH |  | ATL (#19 vs TE) | 9.2 | 0 | 6.9 | 76.1 | 8.8 | 10.1 | 7 | 59.02 | -0.21 |
-| BE | Kaleb Johnson | RB | GB |  | MIA (#27 vs RB) | 0.7 | 0 | 3.0 | 32.8 | 0.6 |  | 11 | 2.54 | -0.02 |
-| BE | Cairo Santos | K | CHI |  | BUF (#14 vs K) | 9.4 | 0 | 9.1 | 118.0 | 9.7 | 11.9 | 10 | 34.34 | -0.02 |
+| BE | J.J. McCarthy | QB | NYG |  | CLE (#8 vs QB) | 14.1 | 0 | 11.6 | 104.1 | 16.3 | 23.9 | 8 | 25.63 | -0.11 |
+| BE | Josh Downs | WR | KC |  | NE (#29 vs WR) | 9.7 | 0 | 8.8 | 122.9 | 9.9 | 34.0 | 5 | 77.11 | -0.13 |
+| BE | Chig Okonkwo | TE | WSH |  | ATL (#19 vs TE) | 9.2 | 0 | 6.9 | 76.1 | 8.8 | 10.1 | 7 | 58.97 | -0.27 |
+| BE | Kaleb Johnson | RB | GB |  | MIA (#27 vs RB) | 0.7 | 0 | 3.0 | 32.8 | 0.6 |  | 11 | 2.53 | -0.03 |
+| BE | Cairo Santos | K | CHI |  | BUF (#14 vs K) | 9.4 | 0 | 9.1 | 118.0 | 9.7 | 11.9 | 10 | 34.33 | -0.04 |
 
