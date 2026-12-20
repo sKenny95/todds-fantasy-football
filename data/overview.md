@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sun Dec 20 2026, 09:23 AM ET · NFL week 15 · The Re-Todds
+Updated: Sun Dec 20 2026, 12:50 PM ET · NFL week 15 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 7.
 
@@ -12,7 +12,7 @@ Updated: Sun Dec 20 2026, 09:23 AM ET · NFL week 15 · The Re-Todds
 | 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 7 | 100.0 | 2 | 15 | 1 | 65 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 8 | 100.0 | 3 | 21 | 3 | 109 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 3 | 100.0 | 4 | 5 | 3 | 58 |
-| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 34 | 5 | 114 |
+| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 34 | 5 | 115 |
 | 6 | Thr Short Bus | Dunbarr | East | 6-8-0 | 1537.4 | 1572.8 | L1 | 2 | 100.0 | 6 | 8 | 3 | 57 |
 | 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 10 | 0.0 | 7 | 17 | 2 | 95 |
 | 8 | Murderapolis | Toby | West | 6-8-0 | 1436.3 | 1613.3 | L1 | 11 | 0.0 | 8 | 44 | 2 | 175 |
@@ -28,7 +28,7 @@ Scores are live points so far; Proj is ESPN's projected final.
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
 | Big Papa | 35.0 | 150.57 | bye |  |  |  |
-| Baba Yaga Swede | 33.1 | 114.32 | vs | the blind side | 16.5 | 125.45 |
+| Baba Yaga Swede | 33.1 | 114.32 | vs | the blind side | 16.5 | 126.22 |
 | The Ghee-talians | 17.5 | 123.06 | vs | Christian McCracker | 82.24 | 141.96 |
 | Brock Hard for TDs | 15.2 | 131.34 | bye |  |  |  |
 | Thr Short Bus | 22.58 | 122.33 | vs | Murderapolis | 36.84 | 118.84 |
