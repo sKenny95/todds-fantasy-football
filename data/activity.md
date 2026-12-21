@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sun Dec 20 2026, 06:25 PM ET · NFL week 15 · The Re-Todds
+Updated: Mon Dec 21 2026, 12:21 AM ET · NFL week 15 · The Re-Todds
 
 ## Trade offers
 
@@ -207,6 +207,7 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sun Dec 20, 06:31 PM ET | Brock Hard for TDs | FA ADDED | Isiah Pacheco | RB | DET |
 | Thu Dec 17, 11:20 PM ET | the blind side | FA ADDED | Ted Hurst III | WR | TB |
 | Thu Dec 17, 11:20 PM ET | the blind side | DROPPED | Simi Fehoko | WR | ARI |
 | Thu Dec 17, 11:12 PM ET | the blind side | FA ADDED | Raheim Sanders | RB | CLE |
@@ -276,4 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Jack Bech | WR | LV |
 | Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
 | Wed Dec 02, 08:34 AM ET | Murderapolis | FA ADDED | Tyler Allgeier | RB | ARI |
-| Wed Dec 02, 03:09 AM ET | Christian McCracker | WAIVER ADDED | Brandon McManus | K | LAR |
