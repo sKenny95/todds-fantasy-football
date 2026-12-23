@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Wed Dec 23 2026, 02:08 AM ET · NFL week 16 · The Re-Todds
+Updated: Wed Dec 23 2026, 10:43 AM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 23, 03:17 AM ET | Christian McCracker | WAIVER ADDED | Harrison Wallace III | WR | ARI |
+| Wed Dec 23, 03:17 AM ET | Christian McCracker | DROPPED | Romeo Doubs | WR | NE |
+| Wed Dec 23, 03:17 AM ET | Big Papa | WAIVER ADDED | Brian Robinson Jr. | RB | ATL |
+| Wed Dec 23, 03:17 AM ET | Big Papa | DROPPED | Jonathon Brooks | RB | CAR |
 | Sun Dec 20, 06:31 PM ET | Brock Hard for TDs | FA ADDED | Isiah Pacheco | RB | DET |
 | Thu Dec 17, 11:20 PM ET | the blind side | FA ADDED | Ted Hurst III | WR | TB |
 | Thu Dec 17, 11:20 PM ET | the blind side | DROPPED | Simi Fehoko | WR | ARI |
@@ -274,7 +278,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 08:36 AM ET | the blind side | FA ADDED | Simi Fehoko | WR | ARI |
 | Wed Dec 02, 08:35 AM ET | the blind side | DROPPED | Malik Washington | WR | MIA |
 | Wed Dec 02, 08:35 AM ET | the blind side | FA ADDED | Chimere Dike | WR | TEN |
-| Wed Dec 02, 08:34 AM ET | Murderapolis | FA ADDED | Jordan Addison | WR | MIN |
-| Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Jack Bech | WR | LV |
-| Wed Dec 02, 08:34 AM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
-| Wed Dec 02, 08:34 AM ET | Murderapolis | FA ADDED | Tyler Allgeier | RB | ARI |
