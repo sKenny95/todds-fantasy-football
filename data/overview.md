@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Tue Dec 22 2026, 02:12 PM ET · NFL week 16 · The Re-Todds
+Updated: Tue Dec 22 2026, 07:23 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 7.
 
@@ -12,9 +12,9 @@ Updated: Tue Dec 22 2026, 02:12 PM ET · NFL week 16 · The Re-Todds
 | 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 7 | 100.0 | 2 | 16 | 1 | 66 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 8 | 100.0 | 3 | 21 | 3 | 109 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 3 | 100.0 | 4 | 5 | 3 | 58 |
-| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 34 | 5 | 115 |
+| 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 12 | 100.0 | 5 | 34 | 5 | 117 |
 | 6 | Thr Short Bus | Dunbarr | East | 6-8-0 | 1537.4 | 1572.8 | L1 | 2 | 100.0 | 6 | 8 | 3 | 57 |
-| 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 10 | 0.0 | 7 | 17 | 2 | 98 |
+| 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 10 | 0.0 | 7 | 17 | 2 | 100 |
 | 8 | Murderapolis | Toby | West | 6-8-0 | 1436.3 | 1613.3 | L1 | 11 | 0.0 | 8 | 44 | 2 | 175 |
 | 9 | Tuten the train | Aziz | West | 6-8-0 | 1413.4 | 1634.9 | L1 | 9 | 0.0 | 9 | 31 | 3 | 110 |
 | 10 | The Slim Reapers | Yovani | East | 5-9-0 | 1555.6 | 1679.9 | W2 | 6 | 0.0 | 10 | 39 | 2 | 162 |
@@ -28,8 +28,8 @@ Scores are live points so far; Proj is ESPN's projected final.
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
 | Big Papa | 0.0 | 134.47 | vs | Baba Yaga Swede | 0.0 | 118.38 |
-| Brock Hard for TDs | 0.0 | 138.74 | vs | Christian McCracker | 0.0 | 112.31 |
-| The Ghee-talians | 0.0 |  | vs | the blind side | 0.0 | 116.57 |
+| Brock Hard for TDs | 0.0 | 138.74 | vs | Christian McCracker | 0.0 | 113.85 |
+| The Ghee-talians | 0.0 |  | vs | the blind side | 0.0 | 117.53 |
 | Murderapolis | 0.0 | 113.06 | vs | Tuten the train | 0.0 | 105.4 |
 | Thr Short Bus | 0.0 | 116.44 | vs | GioDoesCokeOnKamara | 0.0 | 89.96 |
 | The Slim Reapers | 0.0 | 102.25 | vs | Frizztards | 0.0 | 111.57 |

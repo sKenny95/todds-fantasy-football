@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Tue Dec 22 2026, 02:12 PM ET · NFL week 16 · The Re-Todds
+Updated: Tue Dec 22 2026, 07:23 PM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -176,6 +176,7 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Wanted | Would have dropped |
 |---|---|---|---|
+| Tue Dec 22, 07:16 PM ET | Big Papa | Samaje Perine | Jonathon Brooks |
 | Tue Dec 08, 01:16 PM ET | Tuten the train | Cade Otton | Gunnar Helm |
 | Tue Dec 01, 11:45 AM ET | Brock Hard for TDs | Sam Roush | Michael Mayer |
 | Tue Nov 24, 12:55 PM ET | Christian McCracker | Harrison Butker | Chad Ryland |
