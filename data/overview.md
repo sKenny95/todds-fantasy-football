@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Wed Dec 23 2026, 04:15 PM ET · NFL week 16 · The Re-Todds
+Updated: Wed Dec 23 2026, 09:28 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -14,7 +14,7 @@ Updated: Wed Dec 23 2026, 04:15 PM ET · NFL week 16 · The Re-Todds
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 2 | 100.0 | 4 | 5 | 3 | 58 |
 | 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 10 | 100.0 | 5 | 34 | 5 | 117 |
 | 6 | Thr Short Bus | Dunbarr | East | 6-8-0 | 1537.4 | 1572.8 | L1 | 1 | 100.0 | 6 | 8 | 3 | 57 |
-| 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 12 | 0.0 | 7 | 18 | 2 | 102 |
+| 7 | Christian McCracker | devin | East | 6-8-0 | 1492.3 | 1530.8 | W1 | 12 | 0.0 | 7 | 19 | 2 | 103 |
 | 8 | Murderapolis | Toby | West | 6-8-0 | 1436.3 | 1613.3 | L1 | 9 | 0.0 | 8 | 44 | 2 | 175 |
 | 9 | Tuten the train | Aziz | West | 6-8-0 | 1413.4 | 1634.9 | L1 | 8 | 0.0 | 9 | 31 | 3 | 111 |
 | 10 | The Slim Reapers | Yovani | East | 5-9-0 | 1555.6 | 1679.9 | W2 | 5 | 0.0 | 10 | 39 | 2 | 164 |
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Big Papa | 0.0 | 134.25 | vs | Baba Yaga Swede | 0.0 | 118.64 |
-| Brock Hard for TDs | 0.0 | 137.92 | vs | Christian McCracker | 0.0 | 110.96 |
-| The Ghee-talians | 0.0 |  | vs | the blind side | 0.0 | 118.19 |
-| Murderapolis | 0.0 | 112.98 | vs | Tuten the train | 0.0 | 108.65 |
+| Big Papa | 0.0 | 134.25 | vs | Baba Yaga Swede | 0.0 | 118.59 |
+| Brock Hard for TDs | 0.0 | 138.41 | vs | Christian McCracker | 0.0 | 113.54 |
+| The Ghee-talians | 0.0 |  | vs | the blind side | 0.0 | 118.2 |
+| Murderapolis | 0.0 | 112.98 | vs | Tuten the train | 0.0 | 93.04 |
 | Thr Short Bus | 0.0 | 116.45 | vs | GioDoesCokeOnKamara | 0.0 | 105.09 |
-| The Slim Reapers | 0.0 | 118.81 | vs | Frizztards | 0.0 | 111.59 |
+| The Slim Reapers | 0.0 | 119.55 | vs | Frizztards | 0.0 | 112.0 |
 
 ## My schedule
 

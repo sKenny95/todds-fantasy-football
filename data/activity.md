@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Wed Dec 23 2026, 04:15 PM ET · NFL week 16 · The Re-Todds
+Updated: Wed Dec 23 2026, 09:28 PM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Wed Dec 23, 09:20 PM ET | Christian McCracker | DROPPED | Aaron Jones Sr. | RB | MIN |
+| Wed Dec 23, 09:20 PM ET | Christian McCracker | FA ADDED | Emanuel Wilson | RB | SEA |
 | Wed Dec 23, 03:17 AM ET | Christian McCracker | WAIVER ADDED | Harrison Wallace III | WR | ARI |
 | Wed Dec 23, 03:17 AM ET | Christian McCracker | DROPPED | Romeo Doubs | WR | NE |
 | Wed Dec 23, 03:17 AM ET | Big Papa | WAIVER ADDED | Brian Robinson Jr. | RB | ATL |
@@ -276,5 +278,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 10:34 AM ET | Tuten the train | DROPPED | Darren Waller | TE | CAR |
 | Wed Dec 02, 08:36 AM ET | the blind side | DROPPED | Courtland Sutton | WR | DEN |
 | Wed Dec 02, 08:36 AM ET | the blind side | FA ADDED | Simi Fehoko | WR | ARI |
-| Wed Dec 02, 08:35 AM ET | the blind side | DROPPED | Malik Washington | WR | MIA |
-| Wed Dec 02, 08:35 AM ET | the blind side | FA ADDED | Chimere Dike | WR | TEN |
