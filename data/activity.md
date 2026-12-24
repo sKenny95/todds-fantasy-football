@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 24 2026, 12:40 PM ET · NFL week 16 · The Re-Todds
+Updated: Thu Dec 24 2026, 05:46 PM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 24, 03:57 PM ET | Big Papa | DROPPED | Dallas Goedert | TE | PHI |
+| Thu Dec 24, 03:57 PM ET | Big Papa | FA ADDED | Gunnar Helm | TE | TEN |
 | Thu Dec 24, 10:13 AM ET | Big Papa | DROPPED | Brian Robinson Jr. | RB | ATL |
 | Thu Dec 24, 10:13 AM ET | Big Papa | FA ADDED | Samaje Perine | RB | CIN |
 | Thu Dec 24, 07:02 AM ET | Baba Yaga Swede | DROPPED | Colts D/ST | D/ST | IND |
@@ -276,5 +278,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 09:42 PM ET | Thr Short Bus | FA ADDED | Greg Dulcich | TE | MIA |
 | Wed Dec 02, 04:34 PM ET | Tuten the train | FA ADDED | Shedeur Sanders | QB | CLE |
 | Wed Dec 02, 04:34 PM ET | Tuten the train | DROPPED | Tyler Shough | QB | NO |
-| Wed Dec 02, 02:10 PM ET | Tuten the train | DROPPED | Brian Thomas Jr. | WR | JAX |
-| Wed Dec 02, 02:10 PM ET | Tuten the train | FA ADDED | Treylon Burks | WR | WSH |
