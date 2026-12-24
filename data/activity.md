@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 24 2026, 05:08 AM ET · NFL week 16 · The Re-Todds
+Updated: Thu Dec 24 2026, 12:40 PM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 24, 10:13 AM ET | Big Papa | DROPPED | Brian Robinson Jr. | RB | ATL |
+| Thu Dec 24, 10:13 AM ET | Big Papa | FA ADDED | Samaje Perine | RB | CIN |
+| Thu Dec 24, 07:02 AM ET | Baba Yaga Swede | DROPPED | Colts D/ST | D/ST | IND |
+| Thu Dec 24, 07:02 AM ET | Baba Yaga Swede | FA ADDED | Chargers D/ST | D/ST | LAC |
 | Wed Dec 23, 09:20 PM ET | Christian McCracker | DROPPED | Aaron Jones Sr. | RB | MIN |
 | Wed Dec 23, 09:20 PM ET | Christian McCracker | FA ADDED | Emanuel Wilson | RB | SEA |
 | Wed Dec 23, 03:17 AM ET | Christian McCracker | WAIVER ADDED | Harrison Wallace III | WR | ARI |
@@ -274,7 +278,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Wed Dec 02, 04:34 PM ET | Tuten the train | DROPPED | Tyler Shough | QB | NO |
 | Wed Dec 02, 02:10 PM ET | Tuten the train | DROPPED | Brian Thomas Jr. | WR | JAX |
 | Wed Dec 02, 02:10 PM ET | Tuten the train | FA ADDED | Treylon Burks | WR | WSH |
-| Wed Dec 02, 10:34 AM ET | Tuten the train | FA ADDED | AJ Barner | TE | SEA |
-| Wed Dec 02, 10:34 AM ET | Tuten the train | DROPPED | Darren Waller | TE | CAR |
-| Wed Dec 02, 08:36 AM ET | the blind side | DROPPED | Courtland Sutton | WR | DEN |
-| Wed Dec 02, 08:36 AM ET | the blind side | FA ADDED | Simi Fehoko | WR | ARI |
