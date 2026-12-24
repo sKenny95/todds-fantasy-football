@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Wed Dec 23 2026, 09:28 PM ET · NFL week 16 · The Re-Todds
+Updated: Thu Dec 24 2026, 05:08 AM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
