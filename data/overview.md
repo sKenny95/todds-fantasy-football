@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Fri Dec 25 2026, 05:17 AM ET · NFL week 16 · The Re-Todds
+Updated: Fri Dec 25 2026, 12:39 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -9,7 +9,7 @@ Updated: Fri Dec 25 2026, 05:17 AM ET · NFL week 16 · The Re-Todds
 | Seed | Team | Owner | Div | W-L-T | PF | PA | Streak | Waiver rank | ESPN playoff % | ESPN projected finish | Adds | Trades | Lineup moves |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 11 | 100.0 | 1 | 35 | 3 | 79 |
-| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 66 |
+| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 67 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 7 | 100.0 | 3 | 21 | 3 | 118 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 2 | 100.0 | 4 | 6 | 3 | 60 |
 | 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 10 | 100.0 | 5 | 34 | 5 | 119 |
@@ -28,7 +28,7 @@ Scores are live points so far; Proj is ESPN's projected final.
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
 | Big Papa | 0.0 | 134.21 | vs | Baba Yaga Swede | 0.0 | 122.22 |
-| Brock Hard for TDs | 4.3 | 129.59 | vs | Christian McCracker | 0.0 | 114.92 |
+| Brock Hard for TDs | 4.3 | 128.17 | vs | Christian McCracker | 0.0 | 114.92 |
 | The Ghee-talians | 0.0 | 125.11 | vs | the blind side | 14.0 | 116.33 |
 | Murderapolis | 0.0 | 112.81 | vs | Tuten the train | 0.0 | 106.48 |
 | Thr Short Bus | 0.0 | 116.58 | vs | GioDoesCokeOnKamara | 0.0 | 106.4 |
