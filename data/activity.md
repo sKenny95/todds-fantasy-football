@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 24 2026, 05:46 PM ET · NFL week 16 · The Re-Todds
+Updated: Thu Dec 24 2026, 10:00 PM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 24, 06:34 PM ET | Big Papa | FA ADDED | Isaac TeSlaa | WR | DET |
+| Thu Dec 24, 06:34 PM ET | Big Papa | DROPPED | Jordyn Tyson | WR | NO |
 | Thu Dec 24, 03:57 PM ET | Big Papa | DROPPED | Dallas Goedert | TE | PHI |
 | Thu Dec 24, 03:57 PM ET | Big Papa | FA ADDED | Gunnar Helm | TE | TEN |
 | Thu Dec 24, 10:13 AM ET | Big Papa | DROPPED | Brian Robinson Jr. | RB | ATL |
@@ -276,5 +278,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Thu Dec 03, 01:52 PM ET | Tuten the train | DROPPED | Treylon Burks | WR | WSH |
 | Wed Dec 02, 09:42 PM ET | Thr Short Bus | DROPPED | Mark Andrews | TE | BAL |
 | Wed Dec 02, 09:42 PM ET | Thr Short Bus | FA ADDED | Greg Dulcich | TE | MIA |
-| Wed Dec 02, 04:34 PM ET | Tuten the train | FA ADDED | Shedeur Sanders | QB | CLE |
-| Wed Dec 02, 04:34 PM ET | Tuten the train | DROPPED | Tyler Shough | QB | NO |
