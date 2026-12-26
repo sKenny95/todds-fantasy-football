@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sat Dec 26 2026, 11:16 AM ET · NFL week 16 · The Re-Todds
+Updated: Sat Dec 26 2026, 03:47 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -8,7 +8,7 @@ Updated: Sat Dec 26 2026, 11:16 AM ET · NFL week 16 · The Re-Todds
 
 | Seed | Team | Owner | Div | W-L-T | PF | PA | Streak | Waiver rank | ESPN playoff % | ESPN projected finish | Adds | Trades | Lineup moves |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 11 | 100.0 | 1 | 35 | 3 | 79 |
+| 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 11 | 100.0 | 1 | 36 | 3 | 79 |
 | 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 68 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 7 | 100.0 | 3 | 21 | 3 | 118 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 2 | 100.0 | 4 | 6 | 3 | 60 |
@@ -18,8 +18,8 @@ Updated: Sat Dec 26 2026, 11:16 AM ET · NFL week 16 · The Re-Todds
 | 8 | Murderapolis | Toby | West | 6-8-0 | 1436.3 | 1613.3 | L1 | 9 | 0.0 | 8 | 44 | 2 | 175 |
 | 9 | Tuten the train | Aziz | West | 6-8-0 | 1413.4 | 1634.9 | L1 | 8 | 0.0 | 9 | 31 | 3 | 114 |
 | 10 | The Slim Reapers | Yovani | East | 5-9-0 | 1555.6 | 1679.9 | W2 | 5 | 0.0 | 10 | 39 | 2 | 164 |
-| 11 | Frizztards | Spencer | West | 5-9-0 | 1607.7 | 1686.6 | L2 | 4 | 0.0 | 11 | 10 | 0 | 38 |
-| 12 | GioDoesCokeOnKamara | Andy | West | 3-11-0 | 1425.9 | 1714.6 | W1 | 3 | 0.0 | 12 | 18 | 3 | 62 |
+| 11 | Frizztards | Spencer | West | 5-9-0 | 1607.7 | 1686.6 | L2 | 4 | 0.0 | 11 | 10 | 0 | 39 |
+| 12 | GioDoesCokeOnKamara | Andy | West | 3-11-0 | 1425.9 | 1714.6 | W1 | 3 | 0.0 | 12 | 18 | 3 | 63 |
 
 ## Week 16 matchups
 
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Big Papa | 30.46 | 119.22 | vs | Baba Yaga Swede | 27.2 | 129.3 |
+| Big Papa | 30.46 | 119.22 | vs | Baba Yaga Swede | 27.2 | 129.06 |
 | Brock Hard for TDs | 29.4 | 122.86 | vs | Christian McCracker | 27.9 | 117.14 |
-| The Ghee-talians | 30.8 | 118.11 | vs | the blind side | 36.0 | 124.02 |
+| The Ghee-talians | 30.8 | 118.11 | vs | the blind side | 36.0 | 123.41 |
 | Murderapolis | 26.14 | 118.67 | vs | Tuten the train | 55.2 | 92.96 |
-| Thr Short Bus | 0.0 | 97.9 | vs | GioDoesCokeOnKamara | 0.0 | 106.45 |
-| The Slim Reapers | 30.9 | 114.18 | vs | Frizztards | 13.0 | 86.34 |
+| Thr Short Bus | 0.0 | 97.9 | vs | GioDoesCokeOnKamara | 0.0 | 95.72 |
+| The Slim Reapers | 30.9 | 114.18 | vs | Frizztards | 13.0 | 95.93 |
 
 ## My schedule
 

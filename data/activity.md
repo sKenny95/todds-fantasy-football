@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Sat Dec 26 2026, 11:16 AM ET · NFL week 16 · The Re-Todds
+Updated: Sat Dec 26 2026, 03:47 PM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,9 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Sat Dec 26, 02:32 PM ET | Big Papa | FA ADDED | Brian Robinson Jr. | RB | ATL |
+| Sat Dec 26, 02:32 PM ET | Big Papa | DROPPED | Emmett Johnson | RB | KC |
+| Sat Dec 26, 02:25 PM ET | Big Papa | DROPPED | Samaje Perine | RB | CIN |
 | Thu Dec 24, 06:34 PM ET | Big Papa | FA ADDED | Isaac TeSlaa | WR | DET |
 | Thu Dec 24, 06:34 PM ET | Big Papa | DROPPED | Jordyn Tyson | WR | NO |
 | Thu Dec 24, 03:57 PM ET | Big Papa | DROPPED | Dallas Goedert | TE | PHI |
@@ -274,7 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Thu Dec 03, 06:43 PM ET | Frizztards | FA ADDED | Baker Mayfield | QB | TB |
 | Thu Dec 03, 06:40 PM ET | Frizztards | DROPPED | Kenny Gainwell | RB | TB |
 | Thu Dec 03, 06:40 PM ET | Frizztards | FA ADDED | Woody Marks | RB | HOU |
-| Thu Dec 03, 01:52 PM ET | Tuten the train | FA ADDED | Omar Cooper Jr. | WR | NYJ |
-| Thu Dec 03, 01:52 PM ET | Tuten the train | DROPPED | Treylon Burks | WR | WSH |
-| Wed Dec 02, 09:42 PM ET | Thr Short Bus | DROPPED | Mark Andrews | TE | BAL |
-| Wed Dec 02, 09:42 PM ET | Thr Short Bus | FA ADDED | Greg Dulcich | TE | MIA |
