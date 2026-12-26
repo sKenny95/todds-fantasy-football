@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Fri Dec 25 2026, 09:55 PM ET · NFL week 16 · The Re-Todds
+Updated: Sat Dec 26 2026, 04:45 AM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
