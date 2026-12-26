@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Fri Dec 25 2026, 05:46 PM ET · NFL week 16 · The Re-Todds
+Updated: Fri Dec 25 2026, 09:55 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -9,7 +9,7 @@ Updated: Fri Dec 25 2026, 05:46 PM ET · NFL week 16 · The Re-Todds
 | Seed | Team | Owner | Div | W-L-T | PF | PA | Streak | Waiver rank | ESPN playoff % | ESPN projected finish | Adds | Trades | Lineup moves |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 11 | 100.0 | 1 | 35 | 3 | 79 |
-| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 67 |
+| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 68 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 7 | 100.0 | 3 | 21 | 3 | 118 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 2 | 100.0 | 4 | 6 | 3 | 60 |
 | 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 10 | 100.0 | 5 | 34 | 5 | 119 |
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Big Papa | 30.46 | 119.26 | vs | Baba Yaga Swede | 0.0 | 122.17 |
-| Brock Hard for TDs | 13.9 | 125.31 | vs | Christian McCracker | 0.0 | 109.6 |
-| The Ghee-talians | 10.2 | 121.64 | vs | the blind side | 36.0 | 124.01 |
-| Murderapolis | 8.9 | 113.0 | vs | Tuten the train | 23.8 | 84.16 |
+| Big Papa | 30.46 | 119.26 | vs | Baba Yaga Swede | 4.7 | 116.89 |
+| Brock Hard for TDs | 26.1 | 127.07 | vs | Christian McCracker | 22.0 | 117.89 |
+| The Ghee-talians | 29.8 | 116.63 | vs | the blind side | 36.0 | 124.01 |
+| Murderapolis | 26.14 | 118.67 | vs | Tuten the train | 56.2 | 98.96 |
 | Thr Short Bus | 0.0 | 97.9 | vs | GioDoesCokeOnKamara | 0.0 | 106.45 |
-| The Slim Reapers | 30.9 | 112.52 | vs | Frizztards | 13.0 | 86.35 |
+| The Slim Reapers | 30.9 | 114.16 | vs | Frizztards | 13.0 | 86.35 |
 
 ## My schedule
 
