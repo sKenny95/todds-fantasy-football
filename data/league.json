@@ -1,6 +1,6 @@
 {
- "updated_utc": "2026-12-27T07:04:26+00:00",
- "updated_et": "Sun Dec 27 2026, 02:04 AM ET",
+ "updated_utc": "2026-12-27T14:27:59+00:00",
+ "updated_et": "Sun Dec 27 2026, 09:27 AM ET",
  "league_id": 1241185,
  "season": 2026,
  "week": 16,
@@ -362,8 +362,8 @@
      "proj_season_pts": 55.4,
      "proj_avg": 27.7,
      "bye_week": 6,
-     "pct_owned": 99.88,
-     "pct_started": 89.06,
+     "pct_owned": 99.89,
+     "pct_started": 88.91,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 18.6,
@@ -375,8 +375,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 5,
-     "expert_rank": 2.9,
-     "pct_change": 0.0,
+     "expert_rank": 2.1,
+     "pct_change": 0.01,
      "preseason_avg": 19.5,
      "waivers_until": null
     },
@@ -393,7 +393,7 @@
      "proj_avg": 22.6,
      "bye_week": 5,
      "pct_owned": 99.89,
-     "pct_started": 95.37,
+     "pct_started": 95.38,
      "week": {
       "slot": "RB",
       "proj": 19.5,
@@ -404,7 +404,7 @@
       "game": "2026-12-27 21:25:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 6,
+     "pos_rank": 7,
      "expert_rank": 3.4,
      "pct_change": 0.0,
      "preseason_avg": 17.3,
@@ -422,8 +422,8 @@
      "proj_season_pts": 49.0,
      "proj_avg": 16.3,
      "bye_week": 11,
-     "pct_owned": 97.76,
-     "pct_started": 83.07,
+     "pct_owned": 97.77,
+     "pct_started": 83.09,
      "week": {
       "slot": "WR",
       "proj": 16.3,
@@ -436,7 +436,7 @@
      "acquired": "DRAFT",
      "pos_rank": 4,
      "expert_rank": null,
-     "pct_change": -0.1,
+     "pct_change": 0.01,
      "preseason_avg": 12.8,
      "waivers_until": null
     },
@@ -452,8 +452,8 @@
      "proj_season_pts": 40.0,
      "proj_avg": 13.3,
      "bye_week": 8,
-     "pct_owned": 99.11,
-     "pct_started": 90.59,
+     "pct_owned": 99.12,
+     "pct_started": 90.61,
      "week": {
       "slot": "TE",
       "proj": 13.1,
@@ -466,7 +466,7 @@
      "acquired": "DRAFT",
      "pos_rank": 3,
      "expert_rank": 3.9,
-     "pct_change": -0.03,
+     "pct_change": 0.01,
      "preseason_avg": 11.3,
      "waivers_until": null
     },
@@ -483,7 +483,7 @@
      "proj_avg": 21.4,
      "bye_week": 5,
      "pct_owned": 99.21,
-     "pct_started": 91.98,
+     "pct_started": 91.99,
      "week": {
       "slot": "RB",
       "proj": 19.5,
@@ -496,7 +496,7 @@
      "acquired": "DRAFT",
      "pos_rank": 2,
      "expert_rank": 4.8,
-     "pct_change": -0.05,
+     "pct_change": 0.01,
      "preseason_avg": 13.4,
      "waivers_until": null
     },
@@ -512,8 +512,8 @@
      "proj_season_pts": 16.1,
      "proj_avg": 0.9,
      "bye_week": 10,
-     "pct_owned": 68.6,
-     "pct_started": 57.7,
+     "pct_owned": 68.69,
+     "pct_started": 57.8,
      "week": {
       "slot": "D/ST",
       "proj": 7.3,
@@ -525,8 +525,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 5,
-     "expert_rank": 6.1,
-     "pct_change": 0.28,
+     "expert_rank": 5.5,
+     "pct_change": 0.5,
      "preseason_avg": 5.6,
      "waivers_until": null
     },
@@ -542,8 +542,8 @@
      "proj_season_pts": 30.1,
      "proj_avg": 10.1,
      "bye_week": 13,
-     "pct_owned": 52.75,
-     "pct_started": 47.24,
+     "pct_owned": 52.83,
+     "pct_started": 47.33,
      "week": {
       "slot": "K",
       "proj": 10.8,
@@ -554,9 +554,9 @@
       "game": "2026-12-27 21:05:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 5,
-     "expert_rank": 3.6,
-     "pct_change": 0.54,
+     "pos_rank": 6,
+     "expert_rank": 3.2,
+     "pct_change": 0.72,
      "preseason_avg": 7.7,
      "waivers_until": null
     },
@@ -572,7 +572,7 @@
      "proj_season_pts": 18.4,
      "proj_avg": 1.1,
      "bye_week": 11,
-     "pct_owned": 59.9,
+     "pct_owned": 59.91,
      "pct_started": 49.4,
      "week": {
       "slot": "BE",
@@ -585,8 +585,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 11,
-     "expert_rank": 5.0,
-     "pct_change": -0.23,
+     "expert_rank": 4.5,
+     "pct_change": -0.07,
      "preseason_avg": 5.0,
      "waivers_until": null
     },
@@ -603,7 +603,7 @@
      "proj_avg": 9.1,
      "bye_week": 11,
      "pct_owned": 92.32,
-     "pct_started": 53.96,
+     "pct_started": 53.95,
      "week": {
       "slot": "QB",
       "proj": 17.8,
@@ -616,7 +616,7 @@
      "acquired": "TRADE",
      "pos_rank": 3,
      "expert_rank": null,
-     "pct_change": -0.19,
+     "pct_change": 0.01,
      "preseason_avg": 16.6,
      "waivers_until": null
     },
@@ -632,8 +632,8 @@
      "proj_season_pts": 27.8,
      "proj_avg": 9.2,
      "bye_week": 14,
-     "pct_owned": 79.69,
-     "pct_started": 16.75,
+     "pct_owned": 79.7,
+     "pct_started": 16.82,
      "week": {
       "slot": "BE",
       "proj": 8.4,
@@ -645,8 +645,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 62,
-     "expert_rank": 24.6,
-     "pct_change": -0.34,
+     "expert_rank": 23.2,
+     "pct_change": -0.3,
      "preseason_avg": 13.7,
      "waivers_until": null
     },
@@ -662,8 +662,8 @@
      "proj_season_pts": 38.4,
      "proj_avg": 12.8,
      "bye_week": 10,
-     "pct_owned": 92.95,
-     "pct_started": 57.98,
+     "pct_owned": 92.96,
+     "pct_started": 58.0,
      "week": {
       "slot": "WR",
       "proj": 13.2,
@@ -676,7 +676,7 @@
      "acquired": "TRADE",
      "pos_rank": 16,
      "expert_rank": null,
-     "pct_change": -0.15,
+     "pct_change": 0.01,
      "preseason_avg": 12.7,
      "waivers_until": null
     },
@@ -692,8 +692,8 @@
      "proj_season_pts": 25.3,
      "proj_avg": 8.4,
      "bye_week": 9,
-     "pct_owned": 6.46,
-     "pct_started": 5.29,
+     "pct_owned": 6.47,
+     "pct_started": 5.3,
      "week": {
       "slot": "BE",
       "proj": 9.2,
@@ -705,8 +705,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 20,
-     "expert_rank": 8.2,
-     "pct_change": 0.18,
+     "expert_rank": 7.0,
+     "pct_change": 0.2,
      "preseason_avg": 7.3,
      "waivers_until": null
     },
@@ -722,8 +722,8 @@
      "proj_season_pts": 38.2,
      "proj_avg": 12.7,
      "bye_week": 10,
-     "pct_owned": 70.76,
-     "pct_started": 47.19,
+     "pct_owned": 70.81,
+     "pct_started": 47.23,
      "week": {
       "slot": "BE",
       "proj": 12.7,
@@ -736,7 +736,7 @@
      "acquired": "ADD",
      "pos_rank": 27,
      "expert_rank": null,
-     "pct_change": -0.28,
+     "pct_change": 0.05,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -752,7 +752,7 @@
      "proj_season_pts": 44.9,
      "proj_avg": 7.5,
      "bye_week": 13,
-     "pct_owned": 45.52,
+     "pct_owned": 45.53,
      "pct_started": 22.04,
      "week": {
       "slot": "BE",
@@ -764,9 +764,9 @@
       "game": "2026-12-26 21:30:00"
      },
      "acquired": "ADD",
-     "pos_rank": 39,
-     "expert_rank": 19.0,
-     "pct_change": -0.46,
+     "pos_rank": 35,
+     "expert_rank": null,
+     "pct_change": -0.22,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -782,8 +782,8 @@
      "proj_season_pts": 24.3,
      "proj_avg": 8.1,
      "bye_week": 9,
-     "pct_owned": 25.44,
-     "pct_started": 18.97,
+     "pct_owned": 25.52,
+     "pct_started": 19.05,
      "week": {
       "slot": "BE",
       "proj": 9.9,
@@ -794,9 +794,9 @@
       "game": "2026-12-27 21:05:00"
      },
      "acquired": "ADD",
-     "pos_rank": 32,
-     "expert_rank": 9.2,
-     "pct_change": 0.97,
+     "pos_rank": 33,
+     "expert_rank": 8.5,
+     "pct_change": 1.08,
      "preseason_avg": 7.9,
      "waivers_until": null
     },
@@ -812,7 +812,7 @@
      "proj_season_pts": 14.4,
      "proj_avg": 4.8,
      "bye_week": 6,
-     "pct_owned": 3.75,
+     "pct_owned": 3.84,
      "pct_started": 0.33,
      "week": {
       "slot": "BE",
@@ -825,8 +825,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 92,
-     "expert_rank": 58.2,
-     "pct_change": 0.67,
+     "expert_rank": 55.5,
+     "pct_change": 0.74,
      "preseason_avg": 4.8,
      "waivers_until": null
     },
@@ -842,8 +842,8 @@
      "proj_season_pts": 25.1,
      "proj_avg": 8.4,
      "bye_week": 11,
-     "pct_owned": 40.04,
-     "pct_started": 17.84,
+     "pct_owned": 40.51,
+     "pct_started": 18.11,
      "week": {
       "slot": "BE",
       "proj": 13.9,
@@ -854,9 +854,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 55,
-     "expert_rank": 16.2,
-     "pct_change": 7.45,
+     "pos_rank": 56,
+     "expert_rank": 15.5,
+     "pct_change": 6.84,
      "preseason_avg": 0.0,
      "waivers_until": null
     }
@@ -994,7 +994,7 @@
      "proj_avg": 25.7,
      "bye_week": 6,
      "pct_owned": 99.95,
-     "pct_started": 97.01,
+     "pct_started": 97.03,
      "week": {
       "slot": "RB",
       "proj": 26.5,
@@ -1024,7 +1024,7 @@
      "proj_avg": 15.6,
      "bye_week": 13,
      "pct_owned": 99.83,
-     "pct_started": 91.76,
+     "pct_started": 91.81,
      "week": {
       "slot": "TE",
       "proj": 17.4,
@@ -1037,7 +1037,7 @@
      "acquired": "DRAFT",
      "pos_rank": 5,
      "expert_rank": 1.0,
-     "pct_change": 0.0,
+     "pct_change": 0.01,
      "preseason_avg": 13.7,
      "waivers_until": null
     },
@@ -1053,8 +1053,8 @@
      "proj_season_pts": 29.3,
      "proj_avg": 9.8,
      "bye_week": 11,
-     "pct_owned": 94.21,
-     "pct_started": 42.13,
+     "pct_owned": 94.22,
+     "pct_started": 42.12,
      "week": {
       "slot": "BE",
       "proj": 9.4,
@@ -1067,7 +1067,7 @@
      "acquired": "DRAFT",
      "pos_rank": 14,
      "expert_rank": null,
-     "pct_change": -0.01,
+     "pct_change": 0.01,
      "preseason_avg": 13.9,
      "waivers_until": null
     },
@@ -1083,8 +1083,8 @@
      "proj_season_pts": 42.4,
      "proj_avg": 14.2,
      "bye_week": 13,
-     "pct_owned": 97.63,
-     "pct_started": 74.62,
+     "pct_owned": 97.64,
+     "pct_started": 74.68,
      "week": {
       "slot": "BE",
       "proj": 14.0,
@@ -1096,8 +1096,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 12,
-     "expert_rank": 7.9,
-     "pct_change": -0.03,
+     "expert_rank": 6.9,
+     "pct_change": 0.0,
      "preseason_avg": 15.1,
      "waivers_until": null
     },
@@ -1113,8 +1113,8 @@
      "proj_season_pts": 36.5,
      "proj_avg": 12.2,
      "bye_week": 10,
-     "pct_owned": 91.48,
-     "pct_started": 60.63,
+     "pct_owned": 91.5,
+     "pct_started": 60.65,
      "week": {
       "slot": "WR",
       "proj": 12.5,
@@ -1127,7 +1127,7 @@
      "acquired": "DRAFT",
      "pos_rank": 18,
      "expert_rank": null,
-     "pct_change": -0.15,
+     "pct_change": 0.02,
      "preseason_avg": 12.4,
      "waivers_until": null
     },
@@ -1143,8 +1143,8 @@
      "proj_season_pts": 51.1,
      "proj_avg": 8.5,
      "bye_week": 7,
-     "pct_owned": 91.44,
-     "pct_started": 49.26,
+     "pct_owned": 91.47,
+     "pct_started": 49.37,
      "week": {
       "slot": "QB",
       "proj": 19.4,
@@ -1156,8 +1156,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 14,
-     "expert_rank": 3.2,
-     "pct_change": -0.04,
+     "expert_rank": 2.9,
+     "pct_change": 0.07,
      "preseason_avg": 18.2,
      "waivers_until": null
     },
@@ -1173,8 +1173,8 @@
      "proj_season_pts": 52.5,
      "proj_avg": 17.5,
      "bye_week": 11,
-     "pct_owned": 93.59,
-     "pct_started": 75.52,
+     "pct_owned": 93.61,
+     "pct_started": 75.53,
      "week": {
       "slot": "RB",
       "proj": 16.4,
@@ -1187,7 +1187,7 @@
      "acquired": "DRAFT",
      "pos_rank": 15,
      "expert_rank": null,
-     "pct_change": -0.24,
+     "pct_change": 0.01,
      "preseason_avg": 8.9,
      "waivers_until": null
     },
@@ -1203,8 +1203,8 @@
      "proj_season_pts": 28.5,
      "proj_avg": 14.3,
      "bye_week": 8,
-     "pct_owned": 82.37,
-     "pct_started": 16.4,
+     "pct_owned": 82.36,
+     "pct_started": 15.95,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -1215,9 +1215,9 @@
       "game": "2026-12-27 21:25:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 36,
+     "pos_rank": 37,
      "expert_rank": null,
-     "pct_change": -0.79,
+     "pct_change": -0.51,
      "preseason_avg": 11.3,
      "waivers_until": null
     },
@@ -1233,8 +1233,8 @@
      "proj_season_pts": 22.3,
      "proj_avg": 1.3,
      "bye_week": 7,
-     "pct_owned": 59.52,
-     "pct_started": 37.37,
+     "pct_owned": 59.5,
+     "pct_started": 37.34,
      "week": {
       "slot": "BE",
       "proj": 5.0,
@@ -1246,8 +1246,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 7,
-     "expert_rank": 15.0,
-     "pct_change": -0.46,
+     "expert_rank": 13.5,
+     "pct_change": -0.32,
      "preseason_avg": 5.1,
      "waivers_until": null
     },
@@ -1263,8 +1263,8 @@
      "proj_season_pts": 32.7,
      "proj_avg": 10.9,
      "bye_week": 7,
-     "pct_owned": 94.97,
-     "pct_started": 91.42,
+     "pct_owned": 94.98,
+     "pct_started": 91.44,
      "week": {
       "slot": "K",
       "proj": 11.4,
@@ -1277,7 +1277,7 @@
      "acquired": "DRAFT",
      "pos_rank": 3,
      "expert_rank": 1.6,
-     "pct_change": -0.11,
+     "pct_change": 0.04,
      "preseason_avg": 8.7,
      "waivers_until": null
     },
@@ -1293,8 +1293,8 @@
      "proj_season_pts": 19.4,
      "proj_avg": 1.1,
      "bye_week": 6,
-     "pct_owned": 93.08,
-     "pct_started": 82.76,
+     "pct_owned": 93.1,
+     "pct_started": 82.8,
      "week": {
       "slot": "D/ST",
       "proj": 7.1,
@@ -1306,8 +1306,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 1,
-     "expert_rank": 6.8,
-     "pct_change": -0.14,
+     "expert_rank": 18.9,
+     "pct_change": 0.06,
      "preseason_avg": 5.9,
      "waivers_until": null
     },
@@ -1323,8 +1323,8 @@
      "proj_season_pts": 27.9,
      "proj_avg": 9.3,
      "bye_week": 13,
-     "pct_owned": 67.74,
-     "pct_started": 58.24,
+     "pct_owned": 67.76,
+     "pct_started": 58.25,
      "week": {
       "slot": "BE",
       "proj": 9.9,
@@ -1335,9 +1335,9 @@
       "game": "2026-12-26 21:30:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 6,
-     "expert_rank": 11.5,
-     "pct_change": -0.31,
+     "pos_rank": 7,
+     "expert_rank": 18.9,
+     "pct_change": -0.12,
      "preseason_avg": 8.4,
      "waivers_until": null
     },
@@ -1353,8 +1353,8 @@
      "proj_season_pts": 25.7,
      "proj_avg": 8.6,
      "bye_week": 8,
-     "pct_owned": 49.42,
-     "pct_started": 14.91,
+     "pct_owned": 49.6,
+     "pct_started": 15.13,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 11.7,
@@ -1365,9 +1365,9 @@
       "game": "2026-12-27 21:25:00"
      },
      "acquired": "ADD",
-     "pos_rank": 37,
-     "expert_rank": 16.8,
-     "pct_change": 1.42,
+     "pos_rank": 38,
+     "expert_rank": 15.4,
+     "pct_change": 1.57,
      "preseason_avg": 8.9,
      "waivers_until": null
     },
@@ -1383,8 +1383,8 @@
      "proj_season_pts": 40.2,
      "proj_avg": 13.4,
      "bye_week": 8,
-     "pct_owned": 98.02,
-     "pct_started": 76.59,
+     "pct_owned": 98.03,
+     "pct_started": 76.61,
      "week": {
       "slot": "WR",
       "proj": 13.0,
@@ -1397,7 +1397,7 @@
      "acquired": "TRADE",
      "pos_rank": 19,
      "expert_rank": null,
-     "pct_change": -0.01,
+     "pct_change": 0.01,
      "preseason_avg": 15.5,
      "waivers_until": null
     },
@@ -1413,8 +1413,8 @@
      "proj_season_pts": 50.8,
      "proj_avg": 8.5,
      "bye_week": 9,
-     "pct_owned": 70.07,
-     "pct_started": 54.03,
+     "pct_owned": 70.14,
+     "pct_started": 54.07,
      "week": {
       "slot": "BE",
       "proj": 20.8,
@@ -1426,8 +1426,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 11,
-     "expert_rank": 3.1,
-     "pct_change": -0.06,
+     "expert_rank": 2.6,
+     "pct_change": 0.24,
      "preseason_avg": 13.0,
      "waivers_until": null
     },
@@ -1443,8 +1443,8 @@
      "proj_season_pts": 14.2,
      "proj_avg": 7.1,
      "bye_week": 13,
-     "pct_owned": 17.7,
-     "pct_started": 2.27,
+     "pct_owned": 17.68,
+     "pct_started": 2.21,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -1457,7 +1457,7 @@
      "acquired": "ADD",
      "pos_rank": 14,
      "expert_rank": null,
-     "pct_change": -0.44,
+     "pct_change": -0.37,
      "preseason_avg": 6.0,
      "waivers_until": null
     },
@@ -1473,7 +1473,7 @@
      "proj_season_pts": 7.4,
      "proj_avg": 2.5,
      "bye_week": 6,
-     "pct_owned": 16.23,
+     "pct_owned": 16.21,
      "pct_started": 1.62,
      "week": {
       "slot": "IR",
@@ -1486,8 +1486,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 63,
-     "expert_rank": 43.0,
-     "pct_change": -0.43,
+     "expert_rank": 40.0,
+     "pct_change": -0.34,
      "preseason_avg": 5.6,
      "waivers_until": null
     },
@@ -1503,7 +1503,7 @@
      "proj_season_pts": 5.8,
      "proj_avg": 2.9,
      "bye_week": 6,
-     "pct_owned": 18.28,
+     "pct_owned": 18.27,
      "pct_started": 0.74,
      "week": {
       "slot": "BE",
@@ -1516,8 +1516,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 110,
-     "expert_rank": 45.5,
-     "pct_change": -0.26,
+     "expert_rank": 42.5,
+     "pct_change": -0.2,
      "preseason_avg": null,
      "waivers_until": null
     }
@@ -1654,8 +1654,8 @@
      "proj_season_pts": 46.8,
      "proj_avg": 15.6,
      "bye_week": 13,
-     "pct_owned": 99.37,
-     "pct_started": 91.76,
+     "pct_owned": 99.38,
+     "pct_started": 91.77,
      "week": {
       "slot": "RB",
       "proj": 17.6,
@@ -1666,9 +1666,9 @@
       "game": "2026-12-26 21:30:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 8,
-     "expert_rank": 35.0,
-     "pct_change": 0.01,
+     "pos_rank": 6,
+     "expert_rank": null,
+     "pct_change": 0.0,
      "preseason_avg": 19.7,
      "waivers_until": null
     },
@@ -1684,8 +1684,8 @@
      "proj_season_pts": 47.0,
      "proj_avg": 15.7,
      "bye_week": 8,
-     "pct_owned": 98.65,
-     "pct_started": 84.63,
+     "pct_owned": 98.67,
+     "pct_started": 84.72,
      "week": {
       "slot": "WR",
       "proj": 15.0,
@@ -1697,8 +1697,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 11,
-     "expert_rank": 5.8,
-     "pct_change": 0.01,
+     "expert_rank": 4.9,
+     "pct_change": 0.03,
      "preseason_avg": 15.0,
      "waivers_until": null
     },
@@ -1714,8 +1714,8 @@
      "proj_season_pts": 46.3,
      "proj_avg": 15.4,
      "bye_week": 7,
-     "pct_owned": 96.72,
-     "pct_started": 71.59,
+     "pct_owned": 96.74,
+     "pct_started": 71.74,
      "week": {
       "slot": "WR",
       "proj": 16.7,
@@ -1727,8 +1727,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 24,
-     "expert_rank": 3.6,
-     "pct_change": -0.03,
+     "expert_rank": 2.9,
+     "pct_change": 0.09,
      "preseason_avg": 13.0,
      "waivers_until": null
     },
@@ -1744,8 +1744,8 @@
      "proj_season_pts": 43.6,
      "proj_avg": 14.5,
      "bye_week": 8,
-     "pct_owned": 97.61,
-     "pct_started": 81.34,
+     "pct_owned": 97.62,
+     "pct_started": 81.37,
      "week": {
       "slot": "TE",
       "proj": 13.9,
@@ -1758,7 +1758,7 @@
      "acquired": "DRAFT",
      "pos_rank": 2,
      "expert_rank": 3.2,
-     "pct_change": -0.1,
+     "pct_change": 0.01,
      "preseason_avg": 11.5,
      "waivers_until": null
     },
@@ -1774,7 +1774,7 @@
      "proj_season_pts": 20.4,
      "proj_avg": 1.2,
      "bye_week": 11,
-     "pct_owned": 94.74,
+     "pct_owned": 94.75,
      "pct_started": 79.84,
      "week": {
       "slot": "D/ST",
@@ -1788,7 +1788,7 @@
      "acquired": "DRAFT",
      "pos_rank": 2,
      "expert_rank": null,
-     "pct_change": -0.05,
+     "pct_change": 0.0,
      "preseason_avg": 7.1,
      "waivers_until": null
     },
@@ -1804,7 +1804,7 @@
      "proj_season_pts": 26.3,
      "proj_avg": 8.8,
      "bye_week": 10,
-     "pct_owned": 13.4,
+     "pct_owned": 13.41,
      "pct_started": 10.65,
      "week": {
       "slot": "BE",
@@ -1818,7 +1818,7 @@
      "acquired": "DRAFT",
      "pos_rank": 11,
      "expert_rank": null,
-     "pct_change": -0.05,
+     "pct_change": 0.01,
      "preseason_avg": 8.3,
      "waivers_until": null
     },
@@ -1834,8 +1834,8 @@
      "proj_season_pts": 50.8,
      "proj_avg": 8.5,
      "bye_week": 5,
-     "pct_owned": 76.35,
-     "pct_started": 34.08,
+     "pct_owned": 76.37,
+     "pct_started": 34.06,
      "week": {
       "slot": "QB",
       "proj": 15.1,
@@ -1847,8 +1847,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 7,
-     "expert_rank": 12.9,
-     "pct_change": -0.29,
+     "expert_rank": 12.1,
+     "pct_change": -0.08,
      "preseason_avg": 15.4,
      "waivers_until": null
     },
@@ -1864,8 +1864,8 @@
      "proj_season_pts": 37.2,
      "proj_avg": 12.4,
      "bye_week": 10,
-     "pct_owned": 72.99,
-     "pct_started": 29.26,
+     "pct_owned": 73.02,
+     "pct_started": 29.28,
      "week": {
       "slot": "IR",
       "proj": 12.4,
@@ -1876,9 +1876,9 @@
       "game": "2026-12-25 21:30:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 30,
+     "pos_rank": 31,
      "expert_rank": null,
-     "pct_change": -0.22,
+     "pct_change": 0.04,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -1895,7 +1895,7 @@
      "proj_avg": 17.2,
      "bye_week": 7,
      "pct_owned": 99.81,
-     "pct_started": 96.07,
+     "pct_started": 96.08,
      "week": {
       "slot": "RB",
       "proj": 16.0,
@@ -1925,7 +1925,7 @@
      "proj_avg": 6.7,
      "bye_week": 7,
      "pct_owned": 37.72,
-     "pct_started": 9.82,
+     "pct_started": 9.83,
      "week": {
       "slot": "BE",
       "proj": 7.3,
@@ -1937,8 +1937,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 22,
-     "expert_rank": 15.2,
-     "pct_change": -0.34,
+     "expert_rank": 14.4,
+     "pct_change": -0.18,
      "preseason_avg": 8.5,
      "waivers_until": null
     },
@@ -1954,8 +1954,8 @@
      "proj_season_pts": 45.0,
      "proj_avg": 15.0,
      "bye_week": 10,
-     "pct_owned": 93.76,
-     "pct_started": 75.39,
+     "pct_owned": 93.78,
+     "pct_started": 75.41,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 14.8,
@@ -1966,9 +1966,9 @@
       "game": "2026-12-25 21:30:00"
      },
      "acquired": "ADD",
-     "pos_rank": 20,
+     "pos_rank": 21,
      "expert_rank": null,
-     "pct_change": -0.22,
+     "pct_change": 0.02,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -1984,7 +1984,7 @@
      "proj_season_pts": 27.2,
      "proj_avg": 9.1,
      "bye_week": 11,
-     "pct_owned": 11.42,
+     "pct_owned": 11.43,
      "pct_started": 9.52,
      "week": {
       "slot": "K",
@@ -1997,8 +1997,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 14,
-     "expert_rank": 9.9,
-     "pct_change": 0.0,
+     "expert_rank": 8.5,
+     "pct_change": 0.05,
      "preseason_avg": 7.2,
      "waivers_until": null
     },
@@ -2014,7 +2014,7 @@
      "proj_season_pts": 29.6,
      "proj_avg": 9.8,
      "bye_week": 10,
-     "pct_owned": 77.97,
+     "pct_owned": 77.98,
      "pct_started": 23.61,
      "week": {
       "slot": "BE",
@@ -2028,7 +2028,7 @@
      "acquired": "TRADE",
      "pos_rank": 33,
      "expert_rank": null,
-     "pct_change": -0.08,
+     "pct_change": 0.01,
      "preseason_avg": 11.9,
      "waivers_until": null
     },
@@ -2044,8 +2044,8 @@
      "proj_season_pts": 44.2,
      "proj_avg": 14.7,
      "bye_week": 5,
-     "pct_owned": 98.04,
-     "pct_started": 85.52,
+     "pct_owned": 98.06,
+     "pct_started": 85.57,
      "week": {
       "slot": "BE",
       "proj": 14.5,
@@ -2057,8 +2057,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 7,
-     "expert_rank": 9.2,
-     "pct_change": -0.01,
+     "expert_rank": 8.1,
+     "pct_change": 0.03,
      "preseason_avg": 13.2,
      "waivers_until": null
     },
@@ -2074,7 +2074,7 @@
      "proj_season_pts": 14.6,
      "proj_avg": 4.9,
      "bye_week": 7,
-     "pct_owned": 18.51,
+     "pct_owned": 18.5,
      "pct_started": 2.07,
      "week": {
       "slot": "BE",
@@ -2087,8 +2087,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 68,
-     "expert_rank": 51.8,
-     "pct_change": -0.33,
+     "expert_rank": 49.0,
+     "pct_change": -0.23,
      "preseason_avg": 0.5,
      "waivers_until": null
     },
@@ -2104,7 +2104,7 @@
      "proj_season_pts": 0.0,
      "proj_avg": 0.0,
      "bye_week": 10,
-     "pct_owned": 22.19,
+     "pct_owned": 22.2,
      "pct_started": 5.07,
      "week": {
       "slot": "BE",
@@ -2118,7 +2118,7 @@
      "acquired": "ADD",
      "pos_rank": 32,
      "expert_rank": null,
-     "pct_change": -0.08,
+     "pct_change": 0.0,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -2135,7 +2135,7 @@
      "proj_avg": 0.6,
      "bye_week": 13,
      "pct_owned": 7.75,
-     "pct_started": 4.47,
+     "pct_started": 4.46,
      "week": {
       "slot": "BE",
       "proj": 3.0,
@@ -2147,8 +2147,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 23,
-     "expert_rank": 20.2,
-     "pct_change": -0.11,
+     "expert_rank": 18.5,
+     "pct_change": -0.08,
      "preseason_avg": 3.8,
      "waivers_until": null
     },
@@ -2164,7 +2164,7 @@
      "proj_season_pts": 0.0,
      "proj_avg": 0.0,
      "bye_week": 8,
-     "pct_owned": 16.89,
+     "pct_owned": 16.88,
      "pct_started": 1.94,
      "week": {
       "slot": "BE",
@@ -2178,7 +2178,7 @@
      "acquired": "ADD",
      "pos_rank": 60,
      "expert_rank": null,
-     "pct_change": -0.26,
+     "pct_change": -0.17,
      "preseason_avg": 0.0,
      "waivers_until": null
     }
@@ -2345,8 +2345,8 @@
      "proj_season_pts": 51.8,
      "proj_avg": 17.3,
      "bye_week": 13,
-     "pct_owned": 98.9,
-     "pct_started": 90.65,
+     "pct_owned": 98.92,
+     "pct_started": 90.7,
      "week": {
       "slot": "RB",
       "proj": 19.0,
@@ -2359,7 +2359,7 @@
      "acquired": "DRAFT",
      "pos_rank": 11,
      "expert_rank": 5.9,
-     "pct_change": 0.03,
+     "pct_change": 0.05,
      "preseason_avg": 17.1,
      "waivers_until": null
     },
@@ -2376,7 +2376,7 @@
      "proj_avg": 13.8,
      "bye_week": 6,
      "pct_owned": 98.39,
-     "pct_started": 82.37,
+     "pct_started": 82.4,
      "week": {
       "slot": "WR",
       "proj": 13.7,
@@ -2388,8 +2388,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 10,
-     "expert_rank": 41.2,
-     "pct_change": -0.03,
+     "expert_rank": null,
+     "pct_change": 0.01,
      "preseason_avg": 13.1,
      "waivers_until": null
     },
@@ -2405,8 +2405,8 @@
      "proj_season_pts": 38.7,
      "proj_avg": 12.9,
      "bye_week": 13,
-     "pct_owned": 95.73,
-     "pct_started": 64.39,
+     "pct_owned": 95.75,
+     "pct_started": 64.47,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 12.5,
@@ -2418,8 +2418,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 21,
-     "expert_rank": 11.8,
-     "pct_change": -0.04,
+     "expert_rank": 10.6,
+     "pct_change": 0.0,
      "preseason_avg": 15.5,
      "waivers_until": null
     },
@@ -2436,7 +2436,7 @@
      "proj_avg": 8.0,
      "bye_week": 7,
      "pct_owned": 88.09,
-     "pct_started": 39.74,
+     "pct_started": 39.73,
      "week": {
       "slot": "BE",
       "proj": 13.7,
@@ -2447,9 +2447,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 17,
-     "expert_rank": 22.8,
-     "pct_change": -0.25,
+     "pos_rank": 15,
+     "expert_rank": null,
+     "pct_change": -0.2,
      "preseason_avg": 19.9,
      "waivers_until": null
     },
@@ -2465,8 +2465,8 @@
      "proj_season_pts": 34.9,
      "proj_avg": 11.6,
      "bye_week": 11,
-     "pct_owned": 93.8,
-     "pct_started": 75.23,
+     "pct_owned": 93.82,
+     "pct_started": 75.27,
      "week": {
       "slot": "TE",
       "proj": 11.7,
@@ -2478,8 +2478,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 6,
-     "expert_rank": 5.1,
-     "pct_change": -0.14,
+     "expert_rank": 5.0,
+     "pct_change": 0.01,
      "preseason_avg": 10.5,
      "waivers_until": null
     },
@@ -2496,7 +2496,7 @@
      "proj_avg": 13.8,
      "bye_week": 8,
      "pct_owned": 91.69,
-     "pct_started": 25.63,
+     "pct_started": 24.95,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -2509,7 +2509,7 @@
      "acquired": "DRAFT",
      "pos_rank": 32,
      "expert_rank": null,
-     "pct_change": -0.46,
+     "pct_change": -0.29,
      "preseason_avg": 12.4,
      "waivers_until": null
     },
@@ -2526,7 +2526,7 @@
      "proj_avg": 8.6,
      "bye_week": 5,
      "pct_owned": 90.97,
-     "pct_started": 38.93,
+     "pct_started": 38.88,
      "week": {
       "slot": "QB",
       "proj": 14.9,
@@ -2538,8 +2538,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 10,
-     "expert_rank": 10.6,
-     "pct_change": -0.23,
+     "expert_rank": 9.9,
+     "pct_change": -0.13,
      "preseason_avg": 17.5,
      "waivers_until": null
     },
@@ -2555,8 +2555,8 @@
      "proj_season_pts": 21.3,
      "proj_avg": 1.2,
      "bye_week": 5,
-     "pct_owned": 60.7,
-     "pct_started": 34.85,
+     "pct_owned": 60.64,
+     "pct_started": 34.77,
      "week": {
       "slot": "BE",
       "proj": 3.6,
@@ -2568,8 +2568,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 10,
-     "expert_rank": 19.4,
-     "pct_change": -0.86,
+     "expert_rank": 17.0,
+     "pct_change": -0.71,
      "preseason_avg": 6.5,
      "waivers_until": null
     },
@@ -2599,7 +2599,7 @@
      "acquired": "DRAFT",
      "pos_rank": 18,
      "expert_rank": null,
-     "pct_change": -0.03,
+     "pct_change": 0.0,
      "preseason_avg": 8.9,
      "waivers_until": null
     },
@@ -2615,7 +2615,7 @@
      "proj_season_pts": 24.5,
      "proj_avg": 8.2,
      "bye_week": 8,
-     "pct_owned": 25.41,
+     "pct_owned": 25.42,
      "pct_started": 8.65,
      "week": {
       "slot": "BE",
@@ -2627,9 +2627,9 @@
       "game": "2026-12-25 01:15:00"
      },
      "acquired": "ADD",
-     "pos_rank": 18,
+     "pos_rank": 19,
      "expert_rank": null,
-     "pct_change": -0.08,
+     "pct_change": 0.01,
      "preseason_avg": 7.7,
      "waivers_until": null
     },
@@ -2645,8 +2645,8 @@
      "proj_season_pts": 42.6,
      "proj_avg": 14.2,
      "bye_week": 8,
-     "pct_owned": 89.01,
-     "pct_started": 59.23,
+     "pct_owned": 89.05,
+     "pct_started": 59.3,
      "week": {
       "slot": "RB",
       "proj": 14.9,
@@ -2657,9 +2657,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 38,
-     "expert_rank": 13.1,
-     "pct_change": -0.02,
+     "pos_rank": 39,
+     "expert_rank": 12.5,
+     "pct_change": 0.11,
      "preseason_avg": 14.2,
      "waivers_until": null
     },
@@ -2675,8 +2675,8 @@
      "proj_season_pts": 23.8,
      "proj_avg": 7.9,
      "bye_week": 7,
-     "pct_owned": 55.31,
-     "pct_started": 44.2,
+     "pct_owned": 55.29,
+     "pct_started": 44.18,
      "week": {
       "slot": "K",
       "proj": 8.3,
@@ -2688,8 +2688,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 24,
-     "expert_rank": 13.0,
-     "pct_change": -0.09,
+     "expert_rank": 11.5,
+     "pct_change": -0.15,
      "preseason_avg": 9.2,
      "waivers_until": null
     },
@@ -2705,8 +2705,8 @@
      "proj_season_pts": 40.3,
      "proj_avg": 13.4,
      "bye_week": 11,
-     "pct_owned": 89.72,
-     "pct_started": 35.96,
+     "pct_owned": 89.75,
+     "pct_started": 36.1,
      "week": {
       "slot": "BE",
       "proj": 12.2,
@@ -2718,8 +2718,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 29,
-     "expert_rank": 19.1,
-     "pct_change": -0.12,
+     "expert_rank": 18.4,
+     "pct_change": -0.02,
      "preseason_avg": 12.9,
      "waivers_until": null
     },
@@ -2749,7 +2749,7 @@
      "acquired": "TRADE",
      "pos_rank": 49,
      "expert_rank": null,
-     "pct_change": -0.01,
+     "pct_change": 0.0,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -2765,8 +2765,8 @@
      "proj_season_pts": 0.0,
      "proj_avg": 0.0,
      "bye_week": null,
-     "pct_owned": 9.39,
-     "pct_started": 0.07,
+     "pct_owned": 9.38,
+     "pct_started": 0.08,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -2779,7 +2779,7 @@
      "acquired": "ADD",
      "pos_rank": 0,
      "expert_rank": null,
-     "pct_change": -0.24,
+     "pct_change": -0.19,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -2795,8 +2795,8 @@
      "proj_season_pts": 13.0,
      "proj_avg": 0.8,
      "bye_week": 7,
-     "pct_owned": 27.01,
-     "pct_started": 23.1,
+     "pct_owned": 27.04,
+     "pct_started": 23.12,
      "week": {
       "slot": "D/ST",
       "proj": 6.8,
@@ -2808,8 +2808,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 22,
-     "expert_rank": 5.6,
-     "pct_change": 0.15,
+     "expert_rank": 5.0,
+     "pct_change": 0.22,
      "preseason_avg": 5.2,
      "waivers_until": null
     }
@@ -2947,7 +2947,7 @@
      "proj_avg": 20.4,
      "bye_week": 6,
      "pct_owned": 99.93,
-     "pct_started": 98.64,
+     "pct_started": 98.65,
      "week": {
       "slot": "WR",
       "proj": 20.2,
@@ -2959,7 +2959,7 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 3,
-     "expert_rank": 38.5,
+     "expert_rank": null,
      "pct_change": 0.0,
      "preseason_avg": 20.1,
      "waivers_until": null
@@ -2976,8 +2976,8 @@
      "proj_season_pts": 54.1,
      "proj_avg": 18.0,
      "bye_week": 14,
-     "pct_owned": 98.58,
-     "pct_started": 78.69,
+     "pct_owned": 98.59,
+     "pct_started": 78.72,
      "week": {
       "slot": "RB",
       "proj": 16.4,
@@ -2988,9 +2988,9 @@
       "game": "2026-12-28 01:20:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 7,
-     "expert_rank": 9.5,
-     "pct_change": -0.01,
+     "pos_rank": 8,
+     "expert_rank": 9.1,
+     "pct_change": 0.01,
      "preseason_avg": 14.9,
      "waivers_until": null
     },
@@ -3006,8 +3006,8 @@
      "proj_season_pts": 18.1,
      "proj_avg": 1.1,
      "bye_week": 8,
-     "pct_owned": 83.81,
-     "pct_started": 68.41,
+     "pct_owned": 83.83,
+     "pct_started": 68.43,
      "week": {
       "slot": "D/ST",
       "proj": 7.3,
@@ -3018,9 +3018,9 @@
       "game": "2026-12-25 01:15:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 14,
+     "pos_rank": 15,
      "expert_rank": null,
-     "pct_change": -0.04,
+     "pct_change": 0.02,
      "preseason_avg": 7.5,
      "waivers_until": null
     },
@@ -3036,8 +3036,8 @@
      "proj_season_pts": 30.4,
      "proj_avg": 10.1,
      "bye_week": 8,
-     "pct_owned": 89.15,
-     "pct_started": 81.41,
+     "pct_owned": 89.17,
+     "pct_started": 81.42,
      "week": {
       "slot": "K",
       "proj": 9.4,
@@ -3050,7 +3050,7 @@
      "acquired": "DRAFT",
      "pos_rank": 2,
      "expert_rank": null,
-     "pct_change": -0.13,
+     "pct_change": 0.01,
      "preseason_avg": 9.4,
      "waivers_until": null
     },
@@ -3079,8 +3079,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 13,
-     "expert_rank": 14.9,
-     "pct_change": -0.23,
+     "expert_rank": 13.4,
+     "pct_change": -0.11,
      "preseason_avg": 8.6,
      "waivers_until": null
     },
@@ -3096,8 +3096,8 @@
      "proj_season_pts": 58.5,
      "proj_avg": 9.8,
      "bye_week": 6,
-     "pct_owned": 99.32,
-     "pct_started": 86.66,
+     "pct_owned": 99.33,
+     "pct_started": 86.67,
      "week": {
       "slot": "QB",
       "proj": 19.2,
@@ -3109,7 +3109,7 @@
      },
      "acquired": "TRADE",
      "pos_rank": 2,
-     "expert_rank": 16.1,
+     "expert_rank": null,
      "pct_change": 0.0,
      "preseason_avg": 18.8,
      "waivers_until": null
@@ -3126,8 +3126,8 @@
      "proj_season_pts": 25.3,
      "proj_avg": 8.4,
      "bye_week": 11,
-     "pct_owned": 71.49,
-     "pct_started": 35.5,
+     "pct_owned": 71.53,
+     "pct_started": 35.57,
      "week": {
       "slot": "TE",
       "proj": 9.3,
@@ -3139,8 +3139,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 14,
-     "expert_rank": 11.8,
-     "pct_change": 0.07,
+     "expert_rank": 11.0,
+     "pct_change": 0.18,
      "preseason_avg": 10.9,
      "waivers_until": null
     },
@@ -3156,8 +3156,8 @@
      "proj_season_pts": 33.6,
      "proj_avg": 11.2,
      "bye_week": 7,
-     "pct_owned": 72.88,
-     "pct_started": 22.79,
+     "pct_owned": 72.91,
+     "pct_started": 22.78,
      "week": {
       "slot": "BE",
       "proj": 9.8,
@@ -3168,9 +3168,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 37,
-     "expert_rank": 41.6,
-     "pct_change": -0.57,
+     "pos_rank": 30,
+     "expert_rank": null,
+     "pct_change": -0.27,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -3186,7 +3186,7 @@
      "proj_season_pts": 16.7,
      "proj_avg": 1.0,
      "bye_week": 7,
-     "pct_owned": 23.6,
+     "pct_owned": 23.61,
      "pct_started": 16.38,
      "week": {
       "slot": "BE",
@@ -3198,9 +3198,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 15,
-     "expert_rank": 15.0,
-     "pct_change": -0.33,
+     "pos_rank": 11,
+     "expert_rank": 19.8,
+     "pct_change": -0.22,
      "preseason_avg": 3.9,
      "waivers_until": null
     },
@@ -3217,7 +3217,7 @@
      "proj_avg": 7.2,
      "bye_week": 9,
      "pct_owned": 23.4,
-     "pct_started": 3.16,
+     "pct_started": 3.17,
      "week": {
       "slot": "BE",
       "proj": 7.3,
@@ -3229,8 +3229,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 54,
-     "expert_rank": 42.4,
-     "pct_change": -0.19,
+     "expert_rank": 39.9,
+     "pct_change": -0.12,
      "preseason_avg": 0.8,
      "waivers_until": null
     },
@@ -3246,8 +3246,8 @@
      "proj_season_pts": 44.2,
      "proj_avg": 14.7,
      "bye_week": 10,
-     "pct_owned": 96.83,
-     "pct_started": 76.82,
+     "pct_owned": 96.84,
+     "pct_started": 76.84,
      "week": {
       "slot": "RB",
       "proj": 15.9,
@@ -3260,7 +3260,7 @@
      "acquired": "TRADE",
      "pos_rank": 10,
      "expert_rank": null,
-     "pct_change": -0.07,
+     "pct_change": 0.01,
      "preseason_avg": 13.5,
      "waivers_until": null
     },
@@ -3276,8 +3276,8 @@
      "proj_season_pts": 29.9,
      "proj_avg": 10.0,
      "bye_week": 6,
-     "pct_owned": 38.27,
-     "pct_started": 12.64,
+     "pct_owned": 38.28,
+     "pct_started": 12.68,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 10.4,
@@ -3289,8 +3289,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 49,
-     "expert_rank": 20.2,
-     "pct_change": -0.33,
+     "expert_rank": 19.0,
+     "pct_change": -0.14,
      "preseason_avg": 9.5,
      "waivers_until": null
     },
@@ -3306,8 +3306,8 @@
      "proj_season_pts": 54.5,
      "proj_avg": 9.1,
      "bye_week": 13,
-     "pct_owned": 64.72,
-     "pct_started": 43.31,
+     "pct_owned": 64.83,
+     "pct_started": 43.42,
      "week": {
       "slot": "BE",
       "proj": 21.2,
@@ -3319,8 +3319,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 31,
-     "expert_rank": 2.8,
-     "pct_change": 0.39,
+     "expert_rank": 2.4,
+     "pct_change": 0.64,
      "preseason_avg": 14.3,
      "waivers_until": null
     },
@@ -3336,8 +3336,8 @@
      "proj_season_pts": 27.1,
      "proj_avg": 9.0,
      "bye_week": 9,
-     "pct_owned": 45.02,
-     "pct_started": 26.33,
+     "pct_owned": 45.27,
+     "pct_started": 26.57,
      "week": {
       "slot": "WR",
       "proj": 12.0,
@@ -3349,8 +3349,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 51,
-     "expert_rank": 13.8,
-     "pct_change": 2.16,
+     "expert_rank": 12.6,
+     "pct_change": 2.29,
      "preseason_avg": 2.3,
      "waivers_until": null
     },
@@ -3366,8 +3366,8 @@
      "proj_season_pts": 24.1,
      "proj_avg": 8.1,
      "bye_week": 10,
-     "pct_owned": 40.78,
-     "pct_started": 20.99,
+     "pct_owned": 40.74,
+     "pct_started": 20.97,
      "week": {
       "slot": "BE",
       "proj": 8.3,
@@ -3379,8 +3379,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 24,
-     "expert_rank": 12.8,
-     "pct_change": -0.69,
+     "expert_rank": 12.0,
+     "pct_change": -0.48,
      "preseason_avg": 6.3,
      "waivers_until": null
     },
@@ -3396,8 +3396,8 @@
      "proj_season_pts": 1.5,
      "proj_avg": 0.5,
      "bye_week": 11,
-     "pct_owned": 22.05,
-     "pct_started": 3.82,
+     "pct_owned": 21.98,
+     "pct_started": 3.79,
      "week": {
       "slot": "BE",
       "proj": 0.5,
@@ -3409,8 +3409,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 59,
-     "expert_rank": 50.2,
-     "pct_change": -1.02,
+     "expert_rank": 48.6,
+     "pct_change": -0.86,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -3426,8 +3426,8 @@
      "proj_season_pts": 30.0,
      "proj_avg": 10.0,
      "bye_week": 10,
-     "pct_owned": 15.98,
-     "pct_started": 5.17,
+     "pct_owned": 15.99,
+     "pct_started": 5.19,
      "week": {
       "slot": "BE",
       "proj": 10.3,
@@ -3438,9 +3438,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 58,
-     "expert_rank": 24.0,
-     "pct_change": -0.01,
+     "pos_rank": 59,
+     "expert_rank": 22.2,
+     "pct_change": 0.06,
      "preseason_avg": 5.6,
      "waivers_until": null
     }
@@ -3578,7 +3578,7 @@
      "proj_avg": 19.4,
      "bye_week": 11,
      "pct_owned": 99.75,
-     "pct_started": 47.84,
+     "pct_started": 47.05,
      "week": {
       "slot": "RB",
       "proj": 0.0,
@@ -3607,8 +3607,8 @@
      "proj_season_pts": 28.8,
      "proj_avg": 9.6,
      "bye_week": 10,
-     "pct_owned": 88.32,
-     "pct_started": 38.28,
+     "pct_owned": 88.33,
+     "pct_started": 38.33,
      "week": {
       "slot": "WR",
       "proj": 9.9,
@@ -3619,9 +3619,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 40,
-     "expert_rank": 23.9,
-     "pct_change": -0.25,
+     "pos_rank": 41,
+     "expert_rank": 22.2,
+     "pct_change": -0.17,
      "preseason_avg": 14.1,
      "waivers_until": null
     },
@@ -3637,8 +3637,8 @@
      "proj_season_pts": 28.6,
      "proj_avg": 9.5,
      "bye_week": 13,
-     "pct_owned": 92.06,
-     "pct_started": 61.33,
+     "pct_owned": 92.07,
+     "pct_started": 61.35,
      "week": {
       "slot": "TE",
       "proj": 10.2,
@@ -3649,9 +3649,9 @@
       "game": "2026-12-26 21:30:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 12,
-     "expert_rank": 19.2,
-     "pct_change": -0.08,
+     "pos_rank": 8,
+     "expert_rank": null,
+     "pct_change": -0.02,
      "preseason_avg": 11.6,
      "waivers_until": null
     },
@@ -3679,9 +3679,9 @@
       "game": "2026-12-26 21:30:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 165,
+     "pos_rank": 166,
      "expert_rank": null,
-     "pct_change": -0.07,
+     "pct_change": -0.03,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -3697,8 +3697,8 @@
      "proj_season_pts": 50.5,
      "proj_avg": 8.4,
      "bye_week": 6,
-     "pct_owned": 91.03,
-     "pct_started": 48.98,
+     "pct_owned": 91.05,
+     "pct_started": 48.99,
      "week": {
       "slot": "BE",
       "proj": 17.6,
@@ -3709,9 +3709,9 @@
       "game": "2026-12-29 01:15:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 8,
-     "expert_rank": 5.8,
-     "pct_change": -0.22,
+     "pos_rank": 9,
+     "expert_rank": 5.4,
+     "pct_change": -0.06,
      "preseason_avg": 16.5,
      "waivers_until": null
     },
@@ -3727,8 +3727,8 @@
      "proj_season_pts": 27.6,
      "proj_avg": 9.2,
      "bye_week": 6,
-     "pct_owned": 83.71,
-     "pct_started": 76.26,
+     "pct_owned": 83.73,
+     "pct_started": 76.28,
      "week": {
       "slot": "K",
       "proj": 9.3,
@@ -3739,9 +3739,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 7,
-     "expert_rank": 10.8,
-     "pct_change": -0.22,
+     "pos_rank": 8,
+     "expert_rank": 19.2,
+     "pct_change": -0.05,
      "preseason_avg": 8.6,
      "waivers_until": null
     },
@@ -3757,7 +3757,7 @@
      "proj_season_pts": 17.3,
      "proj_avg": 1.0,
      "bye_week": 7,
-     "pct_owned": 47.21,
+     "pct_owned": 47.22,
      "pct_started": 26.43,
      "week": {
       "slot": "BE",
@@ -3771,7 +3771,7 @@
      "acquired": "DRAFT",
      "pos_rank": 21,
      "expert_rank": null,
-     "pct_change": -0.11,
+     "pct_change": 0.01,
      "preseason_avg": 3.7,
      "waivers_until": null
     },
@@ -3801,7 +3801,7 @@
      "acquired": "ADD",
      "pos_rank": 62,
      "expert_rank": null,
-     "pct_change": -0.03,
+     "pct_change": 0.0,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -3817,8 +3817,8 @@
      "proj_season_pts": 32.6,
      "proj_avg": 10.9,
      "bye_week": 13,
-     "pct_owned": 68.18,
-     "pct_started": 27.6,
+     "pct_owned": 68.22,
+     "pct_started": 27.65,
      "week": {
       "slot": "BE",
       "proj": 11.5,
@@ -3829,9 +3829,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 21,
-     "expert_rank": 17.8,
-     "pct_change": -0.14,
+     "pos_rank": 22,
+     "expert_rank": 17.1,
+     "pct_change": 0.12,
      "preseason_avg": 7.7,
      "waivers_until": null
     },
@@ -3847,8 +3847,8 @@
      "proj_season_pts": 67.5,
      "proj_avg": 11.3,
      "bye_week": 8,
-     "pct_owned": 98.89,
-     "pct_started": 75.18,
+     "pct_owned": 98.91,
+     "pct_started": 75.17,
      "week": {
       "slot": "QB",
       "proj": 19.2,
@@ -3860,8 +3860,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 5,
-     "expert_rank": 3.5,
-     "pct_change": -0.03,
+     "expert_rank": 3.1,
+     "pct_change": 0.0,
      "preseason_avg": 18.3,
      "waivers_until": null
     },
@@ -3877,8 +3877,8 @@
      "proj_season_pts": 34.7,
      "proj_avg": 11.6,
      "bye_week": 8,
-     "pct_owned": 90.46,
-     "pct_started": 39.23,
+     "pct_owned": 90.48,
+     "pct_started": 39.3,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 10.0,
@@ -3890,8 +3890,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 26,
-     "expert_rank": 21.4,
-     "pct_change": -0.09,
+     "expert_rank": 20.2,
+     "pct_change": -0.02,
      "preseason_avg": 14.0,
      "waivers_until": null
     },
@@ -3907,7 +3907,7 @@
      "proj_season_pts": 25.4,
      "proj_avg": 8.5,
      "bye_week": 8,
-     "pct_owned": 29.71,
+     "pct_owned": 29.7,
      "pct_started": 23.15,
      "week": {
       "slot": "BE",
@@ -3920,8 +3920,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 26,
-     "expert_rank": 19.5,
-     "pct_change": -0.01,
+     "expert_rank": 18.1,
+     "pct_change": -0.04,
      "preseason_avg": 9.2,
      "waivers_until": null
     },
@@ -3937,8 +3937,8 @@
      "proj_season_pts": 55.0,
      "proj_avg": 18.3,
      "bye_week": 9,
-     "pct_owned": 97.14,
-     "pct_started": 86.05,
+     "pct_owned": 97.17,
+     "pct_started": 86.1,
      "week": {
       "slot": "RB",
       "proj": 22.1,
@@ -3951,7 +3951,7 @@
      "acquired": "TRADE",
      "pos_rank": 12,
      "expert_rank": 2.9,
-     "pct_change": -0.05,
+     "pct_change": 0.13,
      "preseason_avg": 11.9,
      "waivers_until": null
     },
@@ -3967,8 +3967,8 @@
      "proj_season_pts": 33.8,
      "proj_avg": 11.3,
      "bye_week": 7,
-     "pct_owned": 85.54,
-     "pct_started": 32.68,
+     "pct_owned": 85.56,
+     "pct_started": 32.7,
      "week": {
       "slot": "WR",
       "proj": 10.4,
@@ -3980,8 +3980,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 26,
-     "expert_rank": 46.9,
-     "pct_change": -0.31,
+     "expert_rank": null,
+     "pct_change": -0.08,
      "preseason_avg": 10.2,
      "waivers_until": null
     },
@@ -3997,8 +3997,8 @@
      "proj_season_pts": 15.7,
      "proj_avg": 5.2,
      "bye_week": 5,
-     "pct_owned": 45.91,
-     "pct_started": 5.68,
+     "pct_owned": 45.92,
+     "pct_started": 5.71,
      "week": {
       "slot": "BE",
       "proj": 5.0,
@@ -4010,8 +4010,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 66,
-     "expert_rank": 55.2,
-     "pct_change": -0.3,
+     "expert_rank": 52.9,
+     "pct_change": -0.2,
      "preseason_avg": 10.8,
      "waivers_until": null
     },
@@ -4039,9 +4039,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 16,
-     "expert_rank": 5.0,
-     "pct_change": -0.25,
+     "pos_rank": 17,
+     "expert_rank": 4.4,
+     "pct_change": -0.14,
      "preseason_avg": 5.1,
      "waivers_until": null
     },
@@ -4057,8 +4057,8 @@
      "proj_season_pts": 24.3,
      "proj_avg": 8.1,
      "bye_week": 5,
-     "pct_owned": 27.03,
-     "pct_started": 16.26,
+     "pct_owned": 27.11,
+     "pct_started": 16.33,
      "week": {
       "slot": "BE",
       "proj": 9.8,
@@ -4070,8 +4070,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 13,
-     "expert_rank": 10.9,
-     "pct_change": 0.89,
+     "expert_rank": 10.0,
+     "pct_change": 0.98,
      "preseason_avg": 4.1,
      "waivers_until": null
     }
@@ -4208,7 +4208,7 @@
      "proj_season_pts": 65.7,
      "proj_avg": 21.9,
      "bye_week": 8,
-     "pct_owned": 99.92,
+     "pct_owned": 99.93,
      "pct_started": 98.55,
      "week": {
       "slot": "RB",
@@ -4238,8 +4238,8 @@
      "proj_season_pts": 37.3,
      "proj_avg": 12.4,
      "bye_week": 13,
-     "pct_owned": 92.78,
-     "pct_started": 53.77,
+     "pct_owned": 92.8,
+     "pct_started": 53.78,
      "week": {
       "slot": "BE",
       "proj": 13.1,
@@ -4250,9 +4250,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 35,
-     "expert_rank": 17.8,
-     "pct_change": -0.12,
+     "pos_rank": 37,
+     "expert_rank": 17.0,
+     "pct_change": -0.06,
      "preseason_avg": 15.5,
      "waivers_until": null
     },
@@ -4268,8 +4268,8 @@
      "proj_season_pts": 42.0,
      "proj_avg": 14.0,
      "bye_week": 7,
-     "pct_owned": 93.35,
-     "pct_started": 63.36,
+     "pct_owned": 93.37,
+     "pct_started": 63.38,
      "week": {
       "slot": "WR",
       "proj": 12.7,
@@ -4282,7 +4282,7 @@
      "acquired": "DRAFT",
      "pos_rank": 20,
      "expert_rank": null,
-     "pct_change": -0.12,
+     "pct_change": 0.01,
      "preseason_avg": 12.5,
      "waivers_until": null
     },
@@ -4298,8 +4298,8 @@
      "proj_season_pts": 29.2,
      "proj_avg": 9.8,
      "bye_week": 6,
-     "pct_owned": 94.67,
-     "pct_started": 69.01,
+     "pct_owned": 94.68,
+     "pct_started": 69.02,
      "week": {
       "slot": "TE",
       "proj": 9.8,
@@ -4310,9 +4310,9 @@
       "game": "2026-12-29 01:15:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 9,
-     "expert_rank": 8.1,
-     "pct_change": -0.14,
+     "pos_rank": 10,
+     "expert_rank": 7.4,
+     "pct_change": -0.05,
      "preseason_avg": 10.8,
      "waivers_until": null
     },
@@ -4328,8 +4328,8 @@
      "proj_season_pts": 31.7,
      "proj_avg": 10.6,
      "bye_week": 9,
-     "pct_owned": 83.63,
-     "pct_started": 32.23,
+     "pct_owned": 83.65,
+     "pct_started": 32.32,
      "week": {
       "slot": "BE",
       "proj": 10.7,
@@ -4341,8 +4341,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 34,
-     "expert_rank": 19.0,
-     "pct_change": -0.22,
+     "expert_rank": 17.8,
+     "pct_change": -0.05,
      "preseason_avg": 11.5,
      "waivers_until": null
     },
@@ -4358,8 +4358,8 @@
      "proj_season_pts": 58.8,
      "proj_avg": 9.8,
      "bye_week": 14,
-     "pct_owned": 93.87,
-     "pct_started": 52.52,
+     "pct_owned": 93.89,
+     "pct_started": 52.54,
      "week": {
       "slot": "QB",
       "proj": 18.0,
@@ -4371,8 +4371,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 4,
-     "expert_rank": 5.4,
-     "pct_change": -0.12,
+     "expert_rank": 5.0,
+     "pct_change": -0.01,
      "preseason_avg": 17.8,
      "waivers_until": null
     },
@@ -4401,8 +4401,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 20,
-     "expert_rank": 16.2,
-     "pct_change": -0.03,
+     "expert_rank": 14.6,
+     "pct_change": -0.02,
      "preseason_avg": 6.2,
      "waivers_until": null
     },
@@ -4418,8 +4418,8 @@
      "proj_season_pts": 24.1,
      "proj_avg": 1.4,
      "bye_week": 8,
-     "pct_owned": 76.76,
-     "pct_started": 50.65,
+     "pct_owned": 76.78,
+     "pct_started": 50.6,
      "week": {
       "slot": "D/ST",
       "proj": 5.2,
@@ -4431,8 +4431,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 3,
-     "expert_rank": 13.5,
-     "pct_change": -0.52,
+     "expert_rank": 12.1,
+     "pct_change": -0.29,
      "preseason_avg": 5.8,
      "waivers_until": null
     },
@@ -4461,8 +4461,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 19,
-     "expert_rank": 18.8,
-     "pct_change": -0.02,
+     "expert_rank": 17.2,
+     "pct_change": -0.01,
      "preseason_avg": 7.6,
      "waivers_until": null
     },
@@ -4478,8 +4478,8 @@
      "proj_season_pts": 24.3,
      "proj_avg": 8.1,
      "bye_week": 11,
-     "pct_owned": 47.91,
-     "pct_started": 16.65,
+     "pct_owned": 47.93,
+     "pct_started": 16.67,
      "week": {
       "slot": "BE",
       "proj": 8.2,
@@ -4490,9 +4490,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 11,
-     "expert_rank": 12.9,
-     "pct_change": -0.15,
+     "pos_rank": 12,
+     "expert_rank": 12.1,
+     "pct_change": 0.01,
      "preseason_avg": 9.1,
      "waivers_until": null
     },
@@ -4508,8 +4508,8 @@
      "proj_season_pts": 31.5,
      "proj_avg": 10.5,
      "bye_week": 7,
-     "pct_owned": 80.81,
-     "pct_started": 31.23,
+     "pct_owned": 80.84,
+     "pct_started": 31.34,
      "week": {
       "slot": "WR",
       "proj": 11.5,
@@ -4521,8 +4521,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 30,
-     "expert_rank": 16.1,
-     "pct_change": -0.2,
+     "expert_rank": 15.0,
+     "pct_change": 0.03,
      "preseason_avg": 10.5,
      "waivers_until": null
     },
@@ -4538,7 +4538,7 @@
      "proj_season_pts": 40.5,
      "proj_avg": 6.8,
      "bye_week": 11,
-     "pct_owned": 37.51,
+     "pct_owned": 37.52,
      "pct_started": 10.54,
      "week": {
       "slot": "BE",
@@ -4552,7 +4552,7 @@
      "acquired": "ADD",
      "pos_rank": 22,
      "expert_rank": null,
-     "pct_change": -0.12,
+     "pct_change": 0.01,
      "preseason_avg": 14.6,
      "waivers_until": null
     },
@@ -4568,8 +4568,8 @@
      "proj_season_pts": 28.4,
      "proj_avg": 9.5,
      "bye_week": 8,
-     "pct_owned": 53.06,
-     "pct_started": 9.65,
+     "pct_owned": 53.08,
+     "pct_started": 9.66,
      "week": {
       "slot": "BE",
       "proj": 9.3,
@@ -4582,7 +4582,7 @@
      "acquired": "ADD",
      "pos_rank": 53,
      "expert_rank": null,
-     "pct_change": -0.06,
+     "pct_change": 0.01,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -4599,7 +4599,7 @@
      "proj_avg": 8.0,
      "bye_week": 11,
      "pct_owned": 3.0,
-     "pct_started": 2.29,
+     "pct_started": 2.3,
      "week": {
       "slot": "BE",
       "proj": 7.6,
@@ -4612,7 +4612,7 @@
      "acquired": "ADD",
      "pos_rank": 29,
      "expert_rank": null,
-     "pct_change": -0.01,
+     "pct_change": 0.0,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -4628,8 +4628,8 @@
      "proj_season_pts": 24.1,
      "proj_avg": 8.0,
      "bye_week": 10,
-     "pct_owned": 85.36,
-     "pct_started": 77.94,
+     "pct_owned": 85.53,
+     "pct_started": 78.13,
      "week": {
       "slot": "RB",
       "proj": 17.9,
@@ -4641,8 +4641,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 67,
-     "expert_rank": 8.0,
-     "pct_change": 0.29,
+     "expert_rank": 7.8,
+     "pct_change": 0.73,
      "preseason_avg": 1.4,
      "waivers_until": null
     },
@@ -4658,8 +4658,8 @@
      "proj_season_pts": 31.0,
      "proj_avg": 10.3,
      "bye_week": 14,
-     "pct_owned": 25.47,
-     "pct_started": 10.35,
+     "pct_owned": 25.54,
+     "pct_started": 10.41,
      "week": {
       "slot": "BE",
       "proj": 10.2,
@@ -4671,8 +4671,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 87,
-     "expert_rank": 19.0,
-     "pct_change": 0.32,
+     "expert_rank": 17.6,
+     "pct_change": 0.43,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -4688,8 +4688,8 @@
      "proj_season_pts": 28.6,
      "proj_avg": 9.6,
      "bye_week": 11,
-     "pct_owned": 57.18,
-     "pct_started": 28.72,
+     "pct_owned": 57.22,
+     "pct_started": 28.75,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 13.3,
@@ -4700,9 +4700,9 @@
       "game": "2026-12-26 01:15:00"
      },
      "acquired": "ADD",
-     "pos_rank": 32,
+     "pos_rank": 34,
      "expert_rank": null,
-     "pct_change": -0.15,
+     "pct_change": 0.04,
      "preseason_avg": 0.0,
      "waivers_until": null
     }
@@ -4839,8 +4839,8 @@
      "proj_season_pts": 59.4,
      "proj_avg": 19.8,
      "bye_week": 6,
-     "pct_owned": 99.85,
-     "pct_started": 97.74,
+     "pct_owned": 99.86,
+     "pct_started": 97.75,
      "week": {
       "slot": "WR",
       "proj": 19.7,
@@ -4852,8 +4852,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 9,
-     "expert_rank": 39.1,
-     "pct_change": 0.01,
+     "expert_rank": null,
+     "pct_change": 0.0,
      "preseason_avg": 18.1,
      "waivers_until": null
     },
@@ -4869,8 +4869,8 @@
      "proj_season_pts": 44.3,
      "proj_avg": 14.8,
      "bye_week": 13,
-     "pct_owned": 98.0,
-     "pct_started": 78.72,
+     "pct_owned": 98.02,
+     "pct_started": 78.75,
      "week": {
       "slot": "RB",
       "proj": 15.4,
@@ -4882,8 +4882,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 13,
-     "expert_rank": 11.4,
-     "pct_change": -0.01,
+     "expert_rank": 11.0,
+     "pct_change": 0.0,
      "preseason_avg": 16.8,
      "waivers_until": null
     },
@@ -4899,7 +4899,7 @@
      "proj_season_pts": 68.7,
      "proj_avg": 11.4,
      "bye_week": 7,
-     "pct_owned": 99.91,
+     "pct_owned": 99.92,
      "pct_started": 95.17,
      "week": {
       "slot": "QB",
@@ -4929,8 +4929,8 @@
      "proj_season_pts": 37.8,
      "proj_avg": 12.6,
      "bye_week": 7,
-     "pct_owned": 88.37,
-     "pct_started": 53.98,
+     "pct_owned": 88.4,
+     "pct_started": 54.06,
      "week": {
       "slot": "WR",
       "proj": 13.3,
@@ -4941,9 +4941,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 45,
-     "expert_rank": 10.9,
-     "pct_change": 0.0,
+     "pos_rank": 46,
+     "expert_rank": 9.8,
+     "pct_change": 0.12,
      "preseason_avg": 13.8,
      "waivers_until": null
     },
@@ -4959,8 +4959,8 @@
      "proj_season_pts": 26.4,
      "proj_avg": 8.8,
      "bye_week": 14,
-     "pct_owned": 80.73,
-     "pct_started": 50.12,
+     "pct_owned": 80.71,
+     "pct_started": 50.1,
      "week": {
       "slot": "K",
       "proj": 8.4,
@@ -4972,8 +4972,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 17,
-     "expert_rank": 9.0,
-     "pct_change": -0.18,
+     "expert_rank": 8.0,
+     "pct_change": -0.2,
      "preseason_avg": 10.0,
      "waivers_until": null
     },
@@ -4989,8 +4989,8 @@
      "proj_season_pts": 23.9,
      "proj_avg": 8.0,
      "bye_week": 7,
-     "pct_owned": 74.15,
-     "pct_started": 27.73,
+     "pct_owned": 74.17,
+     "pct_started": 27.74,
      "week": {
       "slot": "BE",
       "proj": 7.7,
@@ -5001,9 +5001,9 @@
       "game": "2026-12-25 21:30:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 8,
+     "pos_rank": 9,
      "expert_rank": null,
-     "pct_change": -0.18,
+     "pct_change": 0.02,
      "preseason_avg": 10.4,
      "waivers_until": null
     },
@@ -5019,8 +5019,8 @@
      "proj_season_pts": 55.3,
      "proj_avg": 9.2,
      "bye_week": 8,
-     "pct_owned": 85.11,
-     "pct_started": 44.05,
+     "pct_owned": 85.14,
+     "pct_started": 44.07,
      "week": {
       "slot": "BE",
       "proj": 17.4,
@@ -5033,7 +5033,7 @@
      "acquired": "DRAFT",
      "pos_rank": 6,
      "expert_rank": null,
-     "pct_change": -0.22,
+     "pct_change": 0.03,
      "preseason_avg": 15.6,
      "waivers_until": null
     },
@@ -5050,7 +5050,7 @@
      "proj_avg": 0.0,
      "bye_week": 10,
      "pct_owned": 83.76,
-     "pct_started": 34.46,
+     "pct_started": 34.45,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -5061,9 +5061,9 @@
       "game": "2026-12-25 01:15:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 34,
+     "pos_rank": 36,
      "expert_rank": null,
-     "pct_change": 0.01,
+     "pct_change": 0.0,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -5079,8 +5079,8 @@
      "proj_season_pts": 35.0,
      "proj_avg": 11.7,
      "bye_week": 6,
-     "pct_owned": 91.51,
-     "pct_started": 59.25,
+     "pct_owned": 91.53,
+     "pct_started": 59.28,
      "week": {
       "slot": "TE",
       "proj": 11.6,
@@ -5092,8 +5092,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 7,
-     "expert_rank": 18.4,
-     "pct_change": -0.23,
+     "expert_rank": null,
+     "pct_change": 0.0,
      "preseason_avg": 9.4,
      "waivers_until": null
     },
@@ -5109,8 +5109,8 @@
      "proj_season_pts": 36.7,
      "proj_avg": 12.2,
      "bye_week": 13,
-     "pct_owned": 77.54,
-     "pct_started": 74.94,
+     "pct_owned": 77.6,
+     "pct_started": 75.01,
      "week": {
       "slot": "BE",
       "proj": 12.7,
@@ -5122,8 +5122,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 3,
-     "expert_rank": 1.8,
-     "pct_change": -0.04,
+     "expert_rank": 1.5,
+     "pct_change": 0.24,
      "preseason_avg": 7.9,
      "waivers_until": null
     },
@@ -5139,8 +5139,8 @@
      "proj_season_pts": 17.4,
      "proj_avg": 1.0,
      "bye_week": 6,
-     "pct_owned": 59.18,
-     "pct_started": 49.38,
+     "pct_owned": 59.24,
+     "pct_started": 49.44,
      "week": {
       "slot": "D/ST",
       "proj": 7.0,
@@ -5152,8 +5152,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 11,
-     "expert_rank": 2.4,
-     "pct_change": 0.19,
+     "expert_rank": 2.0,
+     "pct_change": 0.36,
      "preseason_avg": 6.2,
      "waivers_until": null
     },
@@ -5169,8 +5169,8 @@
      "proj_season_pts": 23.4,
      "proj_avg": 7.8,
      "bye_week": 13,
-     "pct_owned": 34.9,
-     "pct_started": 7.17,
+     "pct_owned": 34.89,
+     "pct_started": 7.2,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 8.4,
@@ -5182,8 +5182,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 64,
-     "expert_rank": 33.4,
-     "pct_change": -0.4,
+     "expert_rank": 31.4,
+     "pct_change": -0.23,
      "preseason_avg": 8.4,
      "waivers_until": null
     },
@@ -5200,7 +5200,7 @@
      "proj_avg": 8.3,
      "bye_week": 14,
      "pct_owned": 63.53,
-     "pct_started": 16.13,
+     "pct_started": 16.15,
      "week": {
       "slot": "RB",
       "proj": 8.7,
@@ -5212,8 +5212,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 25,
-     "expert_rank": 26.9,
-     "pct_change": -0.55,
+     "expert_rank": 25.0,
+     "pct_change": -0.28,
      "preseason_avg": 7.6,
      "waivers_until": null
     },
@@ -5229,8 +5229,8 @@
      "proj_season_pts": 34.2,
      "proj_avg": 11.4,
      "bye_week": 6,
-     "pct_owned": 68.94,
-     "pct_started": 22.92,
+     "pct_owned": 68.97,
+     "pct_started": 22.96,
      "week": {
       "slot": "BE",
       "proj": 11.3,
@@ -5241,9 +5241,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 60,
-     "expert_rank": 46.9,
-     "pct_change": 0.08,
+     "pos_rank": 57,
+     "expert_rank": null,
+     "pct_change": 0.26,
      "preseason_avg": 9.9,
      "waivers_until": null
     },
@@ -5259,8 +5259,8 @@
      "proj_season_pts": 22.0,
      "proj_avg": 7.3,
      "bye_week": 8,
-     "pct_owned": 32.8,
-     "pct_started": 5.27,
+     "pct_owned": 32.79,
+     "pct_started": 5.29,
      "week": {
       "slot": "BE",
       "proj": 7.3,
@@ -5272,8 +5272,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 35,
-     "expert_rank": 42.8,
-     "pct_change": -0.35,
+     "expert_rank": 40.5,
+     "pct_change": -0.21,
      "preseason_avg": 7.4,
      "waivers_until": null
     },
@@ -5289,8 +5289,8 @@
      "proj_season_pts": 16.5,
      "proj_avg": 1.0,
      "bye_week": 5,
-     "pct_owned": 16.66,
-     "pct_started": 11.95,
+     "pct_owned": 16.67,
+     "pct_started": 11.96,
      "week": {
       "slot": "BE",
       "proj": 6.2,
@@ -5302,8 +5302,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 26,
-     "expert_rank": 10.9,
-     "pct_change": 0.0,
+     "expert_rank": 10.0,
+     "pct_change": 0.07,
      "preseason_avg": 3.4,
      "waivers_until": null
     },
@@ -5319,8 +5319,8 @@
      "proj_season_pts": 27.0,
      "proj_avg": 9.0,
      "bye_week": 11,
-     "pct_owned": 44.7,
-     "pct_started": 12.92,
+     "pct_owned": 44.69,
+     "pct_started": 12.91,
      "week": {
       "slot": "BE",
       "proj": 8.7,
@@ -5331,9 +5331,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 47,
-     "expert_rank": 25.1,
-     "pct_change": -0.64,
+     "pos_rank": 48,
+     "expert_rank": 23.6,
+     "pct_change": -0.42,
      "preseason_avg": 0.0,
      "waivers_until": null
     }
@@ -5471,7 +5471,7 @@
      "proj_avg": 9.3,
      "bye_week": 5,
      "pct_owned": 88.33,
-     "pct_started": 36.21,
+     "pct_started": 36.26,
      "week": {
       "slot": "BE",
       "proj": 8.8,
@@ -5483,8 +5483,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 48,
-     "expert_rank": 28.0,
-     "pct_change": -0.27,
+     "expert_rank": 26.2,
+     "pct_change": -0.23,
      "preseason_avg": 14.8,
      "waivers_until": null
     },
@@ -5500,8 +5500,8 @@
      "proj_season_pts": 49.0,
      "proj_avg": 16.3,
      "bye_week": 7,
-     "pct_owned": 95.53,
-     "pct_started": 73.17,
+     "pct_owned": 95.57,
+     "pct_started": 73.3,
      "week": {
       "slot": "RB",
       "proj": 18.2,
@@ -5514,7 +5514,7 @@
      "acquired": "DRAFT",
      "pos_rank": 19,
      "expert_rank": 7.2,
-     "pct_change": 0.02,
+     "pct_change": 0.16,
      "preseason_avg": 11.3,
      "waivers_until": null
     },
@@ -5542,9 +5542,9 @@
       "game": "2026-12-26 01:15:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 13,
+     "pos_rank": 14,
      "expert_rank": null,
-     "pct_change": 0.0,
+     "pct_change": 0.01,
      "preseason_avg": 6.1,
      "waivers_until": null
     },
@@ -5574,7 +5574,7 @@
      "acquired": "DRAFT",
      "pos_rank": 9,
      "expert_rank": null,
-     "pct_change": 0.07,
+     "pct_change": 0.0,
      "preseason_avg": 9.3,
      "waivers_until": null
     },
@@ -5590,8 +5590,8 @@
      "proj_season_pts": 33.3,
      "proj_avg": 16.7,
      "bye_week": 11,
-     "pct_owned": 89.31,
-     "pct_started": 20.15,
+     "pct_owned": 89.33,
+     "pct_started": 20.12,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -5604,7 +5604,7 @@
      "acquired": "DRAFT",
      "pos_rank": 43,
      "expert_rank": null,
-     "pct_change": -0.23,
+     "pct_change": 0.02,
      "preseason_avg": 12.1,
      "waivers_until": null
     },
@@ -5620,8 +5620,8 @@
      "proj_season_pts": 28.7,
      "proj_avg": 9.6,
      "bye_week": 7,
-     "pct_owned": 82.21,
-     "pct_started": 73.25,
+     "pct_owned": 82.22,
+     "pct_started": 73.26,
      "week": {
       "slot": "BE",
       "proj": 9.0,
@@ -5634,7 +5634,7 @@
      "acquired": "DRAFT",
      "pos_rank": 1,
      "expert_rank": null,
-     "pct_change": -0.19,
+     "pct_change": 0.02,
      "preseason_avg": 8.5,
      "waivers_until": null
     },
@@ -5650,7 +5650,7 @@
      "proj_season_pts": 24.4,
      "proj_avg": 12.2,
      "bye_week": 11,
-     "pct_owned": 88.83,
+     "pct_owned": 88.84,
      "pct_started": 8.09,
      "week": {
       "slot": "IR",
@@ -5664,7 +5664,7 @@
      "acquired": "TRADE",
      "pos_rank": 55,
      "expert_rank": null,
-     "pct_change": -0.05,
+     "pct_change": 0.02,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -5680,8 +5680,8 @@
      "proj_season_pts": 37.4,
      "proj_avg": 18.7,
      "bye_week": 10,
-     "pct_owned": 92.43,
-     "pct_started": 18.43,
+     "pct_owned": 92.4,
+     "pct_started": 18.4,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -5694,7 +5694,7 @@
      "acquired": "TRADE",
      "pos_rank": 9,
      "expert_rank": null,
-     "pct_change": -0.4,
+     "pct_change": -0.43,
      "preseason_avg": 14.2,
      "waivers_until": null
     },
@@ -5710,8 +5710,8 @@
      "proj_season_pts": 54.6,
      "proj_avg": 9.1,
      "bye_week": 10,
-     "pct_owned": 92.87,
-     "pct_started": 64.53,
+     "pct_owned": 92.88,
+     "pct_started": 64.55,
      "week": {
       "slot": "QB",
       "proj": 19.6,
@@ -5724,7 +5724,7 @@
      "acquired": "TRADE",
      "pos_rank": 12,
      "expert_rank": null,
-     "pct_change": -0.16,
+     "pct_change": 0.02,
      "preseason_avg": 19.5,
      "waivers_until": null
     },
@@ -5740,8 +5740,8 @@
      "proj_season_pts": 29.1,
      "proj_avg": 9.7,
      "bye_week": 10,
-     "pct_owned": 84.32,
-     "pct_started": 31.08,
+     "pct_owned": 84.33,
+     "pct_started": 31.09,
      "week": {
       "slot": "TE",
       "proj": 9.9,
@@ -5754,7 +5754,7 @@
      "acquired": "TRADE",
      "pos_rank": 22,
      "expert_rank": null,
-     "pct_change": -0.02,
+     "pct_change": 0.01,
      "preseason_avg": 11.6,
      "waivers_until": null
     },
@@ -5770,8 +5770,8 @@
      "proj_season_pts": 34.7,
      "proj_avg": 11.6,
      "bye_week": 11,
-     "pct_owned": 63.78,
-     "pct_started": 17.25,
+     "pct_owned": 63.81,
+     "pct_started": 17.36,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 11.6,
@@ -5783,8 +5783,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 47,
-     "expert_rank": 16.8,
-     "pct_change": -0.21,
+     "expert_rank": 15.2,
+     "pct_change": 0.0,
      "preseason_avg": 10.0,
      "waivers_until": null
     },
@@ -5800,8 +5800,8 @@
      "proj_season_pts": 30.5,
      "proj_avg": 10.2,
      "bye_week": 10,
-     "pct_owned": 80.98,
-     "pct_started": 30.14,
+     "pct_owned": 81.01,
+     "pct_started": 30.16,
      "week": {
       "slot": "RB",
       "proj": 11.2,
@@ -5812,9 +5812,9 @@
       "game": "2026-12-25 18:00:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 31,
+     "pos_rank": 33,
      "expert_rank": null,
-     "pct_change": -0.23,
+     "pct_change": 0.03,
      "preseason_avg": 9.8,
      "waivers_until": null
     },
@@ -5830,8 +5830,8 @@
      "proj_season_pts": 37.0,
      "proj_avg": 12.3,
      "bye_week": 7,
-     "pct_owned": 75.98,
-     "pct_started": 36.09,
+     "pct_owned": 76.02,
+     "pct_started": 36.11,
      "week": {
       "slot": "WR",
       "proj": 11.9,
@@ -5844,7 +5844,7 @@
      "acquired": "ADD",
      "pos_rank": 17,
      "expert_rank": null,
-     "pct_change": -0.22,
+     "pct_change": 0.03,
      "preseason_avg": 10.3,
      "waivers_until": null
     },
@@ -5861,7 +5861,7 @@
      "proj_avg": 0.6,
      "bye_week": 10,
      "pct_owned": 33.79,
-     "pct_started": 24.28,
+     "pct_started": 24.27,
      "week": {
       "slot": "BE",
       "proj": 4.5,
@@ -5874,7 +5874,7 @@
      "acquired": "ADD",
      "pos_rank": 28,
      "expert_rank": null,
-     "pct_change": 0.01,
+     "pct_change": 0.0,
      "preseason_avg": 6.7,
      "waivers_until": null
     },
@@ -5890,8 +5890,8 @@
      "proj_season_pts": 24.5,
      "proj_avg": 8.2,
      "bye_week": 8,
-     "pct_owned": 29.02,
-     "pct_started": 5.07,
+     "pct_owned": 29.03,
+     "pct_started": 5.09,
      "week": {
       "slot": "BE",
       "proj": 8.1,
@@ -5902,9 +5902,9 @@
       "game": "2026-12-29 01:15:00"
      },
      "acquired": "ADD",
-     "pos_rank": 59,
-     "expert_rank": 38.2,
-     "pct_change": -0.26,
+     "pos_rank": 60,
+     "expert_rank": 36.1,
+     "pct_change": -0.11,
      "preseason_avg": 6.2,
      "waivers_until": null
     },
@@ -5920,8 +5920,8 @@
      "proj_season_pts": 46.7,
      "proj_avg": 7.8,
      "bye_week": 11,
-     "pct_owned": 24.63,
-     "pct_started": 8.63,
+     "pct_owned": 24.62,
+     "pct_started": 8.62,
      "week": {
       "slot": "BE",
       "proj": 14.9,
@@ -5932,9 +5932,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 37,
-     "expert_rank": 15.2,
-     "pct_change": -0.35,
+     "pos_rank": 38,
+     "expert_rank": 14.1,
+     "pct_change": -0.22,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -5951,7 +5951,7 @@
      "proj_avg": 7.4,
      "bye_week": 13,
      "pct_owned": 20.45,
-     "pct_started": 1.92,
+     "pct_started": 1.94,
      "week": {
       "slot": "WR",
       "proj": 7.9,
@@ -5963,8 +5963,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 80,
-     "expert_rank": 38.2,
-     "pct_change": -0.24,
+     "expert_rank": 36.1,
+     "pct_change": -0.15,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -5980,7 +5980,7 @@
      "proj_season_pts": 22.1,
      "proj_avg": 7.4,
      "bye_week": 11,
-     "pct_owned": 47.89,
+     "pct_owned": 47.91,
      "pct_started": 19.11,
      "week": {
       "slot": "BE",
@@ -5992,9 +5992,9 @@
       "game": "2026-12-26 01:15:00"
      },
      "acquired": "ADD",
-     "pos_rank": 16,
+     "pos_rank": 17,
      "expert_rank": null,
-     "pct_change": -0.16,
+     "pct_change": 0.02,
      "preseason_avg": 6.6,
      "waivers_until": null
     }
@@ -6132,7 +6132,7 @@
      "proj_avg": 20.2,
      "bye_week": 14,
      "pct_owned": 99.91,
-     "pct_started": 93.0,
+     "pct_started": 93.04,
      "week": {
       "slot": "WR",
       "proj": 19.6,
@@ -6144,8 +6144,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 2,
-     "expert_rank": 1.5,
-     "pct_change": 0.0,
+     "expert_rank": 1.0,
+     "pct_change": 0.01,
      "preseason_avg": 17.0,
      "waivers_until": null
     },
@@ -6161,8 +6161,8 @@
      "proj_season_pts": 38.8,
      "proj_avg": 12.9,
      "bye_week": 7,
-     "pct_owned": 92.92,
-     "pct_started": 70.71,
+     "pct_owned": 92.94,
+     "pct_started": 70.77,
      "week": {
       "slot": "RB",
       "proj": 15.3,
@@ -6174,8 +6174,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 24,
-     "expert_rank": 12.1,
-     "pct_change": -0.01,
+     "expert_rank": 11.6,
+     "pct_change": 0.06,
      "preseason_avg": 14.0,
      "waivers_until": null
     },
@@ -6191,8 +6191,8 @@
      "proj_season_pts": 46.5,
      "proj_avg": 15.5,
      "bye_week": 10,
-     "pct_owned": 96.9,
-     "pct_started": 72.3,
+     "pct_owned": 96.91,
+     "pct_started": 72.31,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 15.1,
@@ -6205,7 +6205,7 @@
      "acquired": "DRAFT",
      "pos_rank": 25,
      "expert_rank": null,
-     "pct_change": -0.05,
+     "pct_change": 0.01,
      "preseason_avg": 14.0,
      "waivers_until": null
     },
@@ -6221,8 +6221,8 @@
      "proj_season_pts": 0.0,
      "proj_avg": 0.0,
      "bye_week": 13,
-     "pct_owned": 65.29,
-     "pct_started": 9.85,
+     "pct_owned": 65.28,
+     "pct_started": 9.83,
      "week": {
       "slot": "IR",
       "proj": 0.0,
@@ -6235,7 +6235,7 @@
      "acquired": "DRAFT",
      "pos_rank": 34,
      "expert_rank": null,
-     "pct_change": -0.2,
+     "pct_change": -0.23,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -6263,9 +6263,9 @@
       "game": "2026-12-25 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 19,
+     "pos_rank": 20,
      "expert_rank": null,
-     "pct_change": -0.03,
+     "pct_change": -0.01,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -6281,8 +6281,8 @@
      "proj_season_pts": 32.1,
      "proj_avg": 16.1,
      "bye_week": 9,
-     "pct_owned": 91.27,
-     "pct_started": 21.49,
+     "pct_owned": 91.28,
+     "pct_started": 21.03,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -6295,7 +6295,7 @@
      "acquired": "DRAFT",
      "pos_rank": 23,
      "expert_rank": null,
-     "pct_change": -0.45,
+     "pct_change": -0.25,
      "preseason_avg": 11.8,
      "waivers_until": null
     },
@@ -6311,8 +6311,8 @@
      "proj_season_pts": 25.0,
      "proj_avg": 8.3,
      "bye_week": 6,
-     "pct_owned": 58.98,
-     "pct_started": 13.3,
+     "pct_owned": 59.0,
+     "pct_started": 13.31,
      "week": {
       "slot": "BE",
       "proj": 7.9,
@@ -6323,9 +6323,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 48,
-     "expert_rank": 42.6,
-     "pct_change": -0.51,
+     "pos_rank": 44,
+     "expert_rank": null,
+     "pct_change": -0.24,
      "preseason_avg": 9.9,
      "waivers_until": null
     },
@@ -6341,8 +6341,8 @@
      "proj_season_pts": 49.7,
      "proj_avg": 16.6,
      "bye_week": 11,
-     "pct_owned": 97.9,
-     "pct_started": 84.75,
+     "pct_owned": 97.91,
+     "pct_started": 84.76,
      "week": {
       "slot": "WR",
       "proj": 16.5,
@@ -6355,7 +6355,7 @@
      "acquired": "DRAFT",
      "pos_rank": 6,
      "expert_rank": null,
-     "pct_change": -0.11,
+     "pct_change": 0.0,
      "preseason_avg": 11.1,
      "waivers_until": null
     },
@@ -6371,8 +6371,8 @@
      "proj_season_pts": 19.9,
      "proj_avg": 1.2,
      "bye_week": 10,
-     "pct_owned": 80.9,
-     "pct_started": 51.97,
+     "pct_owned": 80.91,
+     "pct_started": 51.95,
      "week": {
       "slot": "D/ST",
       "proj": 4.0,
@@ -6385,7 +6385,7 @@
      "acquired": "DRAFT",
      "pos_rank": 7,
      "expert_rank": null,
-     "pct_change": -0.03,
+     "pct_change": 0.0,
      "preseason_avg": 7.4,
      "waivers_until": null
     },
@@ -6401,8 +6401,8 @@
      "proj_season_pts": 28.6,
      "proj_avg": 9.5,
      "bye_week": 8,
-     "pct_owned": 34.41,
-     "pct_started": 15.73,
+     "pct_owned": 34.45,
+     "pct_started": 15.77,
      "week": {
       "slot": "TE",
       "proj": 9.5,
@@ -6413,9 +6413,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 17,
-     "expert_rank": 10.6,
-     "pct_change": 0.27,
+     "pos_rank": 18,
+     "expert_rank": 9.9,
+     "pct_change": 0.39,
      "preseason_avg": 8.9,
      "waivers_until": null
     },
@@ -6431,8 +6431,8 @@
      "proj_season_pts": 11.7,
      "proj_avg": 0.7,
      "bye_week": 11,
-     "pct_owned": 36.41,
-     "pct_started": 18.53,
+     "pct_owned": 36.42,
+     "pct_started": 18.52,
      "week": {
       "slot": "BE",
       "proj": 3.5,
@@ -6445,7 +6445,7 @@
      "acquired": "DRAFT",
      "pos_rank": 9,
      "expert_rank": null,
-     "pct_change": -0.13,
+     "pct_change": 0.01,
      "preseason_avg": 4.1,
      "waivers_until": null
     },
@@ -6461,8 +6461,8 @@
      "proj_season_pts": 25.5,
      "proj_avg": 8.5,
      "bye_week": 6,
-     "pct_owned": 26.84,
-     "pct_started": 22.9,
+     "pct_owned": 26.86,
+     "pct_started": 22.92,
      "week": {
       "slot": "K",
       "proj": 8.2,
@@ -6473,9 +6473,9 @@
       "game": "2026-12-26 21:30:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 8,
-     "expert_rank": 13.8,
-     "pct_change": 0.01,
+     "pos_rank": 5,
+     "expert_rank": 20.2,
+     "pct_change": 0.11,
      "preseason_avg": 8.6,
      "waivers_until": null
     },
@@ -6491,8 +6491,8 @@
      "proj_season_pts": 38.0,
      "proj_avg": 12.7,
      "bye_week": 6,
-     "pct_owned": 82.93,
-     "pct_started": 31.45,
+     "pct_owned": 82.98,
+     "pct_started": 31.61,
      "week": {
       "slot": "RB",
       "proj": 13.3,
@@ -6504,8 +6504,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 28,
-     "expert_rank": 16.9,
-     "pct_change": -0.13,
+     "expert_rank": 16.1,
+     "pct_change": 0.11,
      "preseason_avg": 2.0,
      "waivers_until": null
     },
@@ -6521,8 +6521,8 @@
      "proj_season_pts": 0.0,
      "proj_avg": 0.0,
      "bye_week": 8,
-     "pct_owned": 21.25,
-     "pct_started": 12.33,
+     "pct_owned": 21.23,
+     "pct_started": 12.31,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -6535,7 +6535,7 @@
      "acquired": "ADD",
      "pos_rank": 22,
      "expert_rank": null,
-     "pct_change": -0.39,
+     "pct_change": -0.31,
      "preseason_avg": 8.4,
      "waivers_until": null
     },
@@ -6551,8 +6551,8 @@
      "proj_season_pts": 52.9,
      "proj_avg": 8.8,
      "bye_week": 10,
-     "pct_owned": 70.27,
-     "pct_started": 32.56,
+     "pct_owned": 70.29,
+     "pct_started": 32.57,
      "week": {
       "slot": "BE",
       "proj": 17.1,
@@ -6565,7 +6565,7 @@
      "acquired": "ADD",
      "pos_rank": 13,
      "expert_rank": null,
-     "pct_change": -0.14,
+     "pct_change": 0.01,
      "preseason_avg": 18.2,
      "waivers_until": null
     },
@@ -6581,8 +6581,8 @@
      "proj_season_pts": 45.1,
      "proj_avg": 7.5,
      "bye_week": 7,
-     "pct_owned": 41.72,
-     "pct_started": 18.54,
+     "pct_owned": 41.77,
+     "pct_started": 18.56,
      "week": {
       "slot": "QB",
       "proj": 17.3,
@@ -6594,8 +6594,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 20,
-     "expert_rank": 7.9,
-     "pct_change": 0.31,
+     "expert_rank": 7.2,
+     "pct_change": 0.28,
      "preseason_avg": 17.3,
      "waivers_until": null
     },
@@ -6611,8 +6611,8 @@
      "proj_season_pts": 10.2,
      "proj_avg": 3.4,
      "bye_week": 9,
-     "pct_owned": 28.12,
-     "pct_started": 1.8,
+     "pct_owned": 28.11,
+     "pct_started": 1.81,
      "week": {
       "slot": "BE",
       "proj": 3.7,
@@ -6624,8 +6624,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 132,
-     "expert_rank": 60.5,
-     "pct_change": -0.07,
+     "expert_rank": 60.4,
+     "pct_change": -0.09,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -6641,8 +6641,8 @@
      "proj_season_pts": 10.2,
      "proj_avg": 3.4,
      "bye_week": 6,
-     "pct_owned": 15.54,
-     "pct_started": 2.44,
+     "pct_owned": 15.53,
+     "pct_started": 2.43,
      "week": {
       "slot": "BE",
       "proj": 3.5,
@@ -6654,8 +6654,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 79,
-     "expert_rank": 39.2,
-     "pct_change": -0.37,
+     "expert_rank": 36.4,
+     "pct_change": -0.29,
      "preseason_avg": 2.1,
      "waivers_until": null
     }
@@ -6806,7 +6806,7 @@
      "acquired": "DRAFT",
      "pos_rank": 22,
      "expert_rank": null,
-     "pct_change": 0.1,
+     "pct_change": 0.0,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -6822,8 +6822,8 @@
      "proj_season_pts": 30.8,
      "proj_avg": 15.4,
      "bye_week": 11,
-     "pct_owned": 97.62,
-     "pct_started": 46.4,
+     "pct_owned": 97.63,
+     "pct_started": 45.74,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -6836,7 +6836,7 @@
      "acquired": "DRAFT",
      "pos_rank": 13,
      "expert_rank": null,
-     "pct_change": -0.31,
+     "pct_change": -0.27,
      "preseason_avg": 14.9,
      "waivers_until": null
     },
@@ -6852,8 +6852,8 @@
      "proj_season_pts": 44.4,
      "proj_avg": 14.8,
      "bye_week": 14,
-     "pct_owned": 99.82,
-     "pct_started": 92.48,
+     "pct_owned": 99.83,
+     "pct_started": 92.5,
      "week": {
       "slot": "TE",
       "proj": 14.6,
@@ -6866,7 +6866,7 @@
      "acquired": "DRAFT",
      "pos_rank": 1,
      "expert_rank": 2.0,
-     "pct_change": 0.0,
+     "pct_change": 0.01,
      "preseason_avg": 15.2,
      "waivers_until": null
     },
@@ -6882,8 +6882,8 @@
      "proj_season_pts": 38.9,
      "proj_avg": 12.9,
      "bye_week": 6,
-     "pct_owned": 93.63,
-     "pct_started": 67.02,
+     "pct_owned": 93.66,
+     "pct_started": 67.09,
      "week": {
       "slot": "WR",
       "proj": 13.1,
@@ -6895,8 +6895,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 15,
-     "expert_rank": 10.5,
-     "pct_change": -0.06,
+     "expert_rank": 9.4,
+     "pct_change": 0.08,
      "preseason_avg": 11.9,
      "waivers_until": null
     },
@@ -6912,8 +6912,8 @@
      "proj_season_pts": 40.3,
      "proj_avg": 13.4,
      "bye_week": 9,
-     "pct_owned": 93.52,
-     "pct_started": 63.72,
+     "pct_owned": 93.53,
+     "pct_started": 63.74,
      "week": {
       "slot": "RB",
       "proj": 14.1,
@@ -6925,8 +6925,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 17,
-     "expert_rank": 15.5,
-     "pct_change": -0.15,
+     "expert_rank": 14.9,
+     "pct_change": -0.02,
      "preseason_avg": 12.0,
      "waivers_until": null
     },
@@ -6942,8 +6942,8 @@
      "proj_season_pts": 47.1,
      "proj_avg": 15.7,
      "bye_week": 11,
-     "pct_owned": 93.18,
-     "pct_started": 68.51,
+     "pct_owned": 93.2,
+     "pct_started": 68.53,
      "week": {
       "slot": "RB",
       "proj": 15.8,
@@ -6954,9 +6954,9 @@
       "game": "2026-12-25 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 39,
+     "pos_rank": 40,
      "expert_rank": null,
-     "pct_change": -0.16,
+     "pct_change": 0.02,
      "preseason_avg": 15.0,
      "waivers_until": null
     },
@@ -6972,7 +6972,7 @@
      "proj_season_pts": 23.3,
      "proj_avg": 7.8,
      "bye_week": 10,
-     "pct_owned": 40.16,
+     "pct_owned": 40.18,
      "pct_started": 4.77,
      "week": {
       "slot": "RB/WR/TE",
@@ -6984,9 +6984,9 @@
       "game": "2026-12-25 01:15:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 42,
+     "pos_rank": 43,
      "expert_rank": null,
-     "pct_change": -0.09,
+     "pct_change": 0.02,
      "preseason_avg": 9.0,
      "waivers_until": null
     },
@@ -7003,7 +7003,7 @@
      "proj_avg": 5.7,
      "bye_week": 11,
      "pct_owned": 67.73,
-     "pct_started": 14.45,
+     "pct_started": 14.44,
      "week": {
       "slot": "BE",
       "proj": 10.5,
@@ -7014,9 +7014,9 @@
       "game": "2026-12-26 01:15:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 15,
+     "pos_rank": 16,
      "expert_rank": null,
-     "pct_change": -0.07,
+     "pct_change": 0.0,
      "preseason_avg": 17.7,
      "waivers_until": null
     },
@@ -7032,8 +7032,8 @@
      "proj_season_pts": 22.4,
      "proj_avg": 1.3,
      "bye_week": 9,
-     "pct_owned": 84.33,
-     "pct_started": 62.76,
+     "pct_owned": 84.32,
+     "pct_started": 62.72,
      "week": {
       "slot": "D/ST",
       "proj": 6.2,
@@ -7045,8 +7045,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 4,
-     "expert_rank": 8.2,
-     "pct_change": -0.25,
+     "expert_rank": 7.6,
+     "pct_change": -0.21,
      "preseason_avg": 7.4,
      "waivers_until": null
     },
@@ -7062,8 +7062,8 @@
      "proj_season_pts": 27.9,
      "proj_avg": 9.3,
      "bye_week": 6,
-     "pct_owned": 73.93,
-     "pct_started": 64.95,
+     "pct_owned": 73.94,
+     "pct_started": 64.98,
      "week": {
       "slot": "K",
       "proj": 9.7,
@@ -7075,8 +7075,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 9,
-     "expert_rank": 5.6,
-     "pct_change": -0.16,
+     "expert_rank": 4.6,
+     "pct_change": 0.01,
      "preseason_avg": 8.6,
      "waivers_until": null
     },
@@ -7092,8 +7092,8 @@
      "proj_season_pts": 14.4,
      "proj_avg": 7.2,
      "bye_week": 9,
-     "pct_owned": 36.94,
-     "pct_started": 8.22,
+     "pct_owned": 36.88,
+     "pct_started": 8.07,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -7104,9 +7104,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 10,
-     "expert_rank": 23.5,
-     "pct_change": -1.51,
+     "pos_rank": 11,
+     "expert_rank": null,
+     "pct_change": -1.38,
      "preseason_avg": 8.7,
      "waivers_until": null
     },
@@ -7122,8 +7122,8 @@
      "proj_season_pts": 28.8,
      "proj_avg": 9.6,
      "bye_week": 9,
-     "pct_owned": 48.3,
-     "pct_started": 32.96,
+     "pct_owned": 48.31,
+     "pct_started": 32.98,
      "week": {
       "slot": "BE",
       "proj": 9.9,
@@ -7135,8 +7135,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 16,
-     "expert_rank": 6.9,
-     "pct_change": -0.17,
+     "expert_rank": 5.8,
+     "pct_change": -0.01,
      "preseason_avg": 8.2,
      "waivers_until": null
     },
@@ -7152,8 +7152,8 @@
      "proj_season_pts": 14.3,
      "proj_avg": 0.8,
      "bye_week": 10,
-     "pct_owned": 49.09,
-     "pct_started": 24.48,
+     "pct_owned": 49.1,
+     "pct_started": 24.49,
      "week": {
       "slot": "BE",
       "proj": 4.8,
@@ -7166,7 +7166,7 @@
      "acquired": "DRAFT",
      "pos_rank": 6,
      "expert_rank": null,
-     "pct_change": -0.15,
+     "pct_change": 0.01,
      "preseason_avg": 4.0,
      "waivers_until": null
     },
@@ -7182,7 +7182,7 @@
      "proj_season_pts": 18.3,
      "proj_avg": 9.2,
      "bye_week": 8,
-     "pct_owned": 37.53,
+     "pct_owned": 37.55,
      "pct_started": 3.25,
      "week": {
       "slot": "BE",
@@ -7196,7 +7196,7 @@
      "acquired": "ADD",
      "pos_rank": 79,
      "expert_rank": null,
-     "pct_change": -0.11,
+     "pct_change": 0.02,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -7212,8 +7212,8 @@
      "proj_season_pts": 28.0,
      "proj_avg": 9.3,
      "bye_week": 9,
-     "pct_owned": 56.01,
-     "pct_started": 12.76,
+     "pct_owned": 56.05,
+     "pct_started": 12.83,
      "week": {
       "slot": "BE",
       "proj": 10.0,
@@ -7225,8 +7225,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 50,
-     "expert_rank": 24.5,
-     "pct_change": 0.0,
+     "expert_rank": 23.0,
+     "pct_change": 0.15,
      "preseason_avg": 10.7,
      "waivers_until": null
     },
@@ -7242,7 +7242,7 @@
      "proj_season_pts": 36.2,
      "proj_avg": 12.1,
      "bye_week": 8,
-     "pct_owned": 61.64,
+     "pct_owned": 61.67,
      "pct_started": 15.72,
      "week": {
       "slot": "BE",
@@ -7254,9 +7254,9 @@
       "game": "2026-12-25 01:15:00"
      },
      "acquired": "ADD",
-     "pos_rank": 33,
+     "pos_rank": 35,
      "expert_rank": null,
-     "pct_change": -0.18,
+     "pct_change": 0.02,
      "preseason_avg": 6.8,
      "waivers_until": null
     },
@@ -7272,8 +7272,8 @@
      "proj_season_pts": 44.7,
      "proj_avg": 7.5,
      "bye_week": 10,
-     "pct_owned": 34.64,
-     "pct_started": 12.21,
+     "pct_owned": 34.65,
+     "pct_started": 12.2,
      "week": {
       "slot": "QB",
       "proj": 15.7,
@@ -7285,8 +7285,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 25,
-     "expert_rank": 12.1,
-     "pct_change": -0.29,
+     "expert_rank": 11.1,
+     "pct_change": -0.2,
      "preseason_avg": 16.7,
      "waivers_until": null
     },
@@ -7302,8 +7302,8 @@
      "proj_season_pts": 28.2,
      "proj_avg": 9.4,
      "bye_week": 11,
-     "pct_owned": 12.9,
-     "pct_started": 2.95,
+     "pct_owned": 12.91,
+     "pct_started": 2.97,
      "week": {
       "slot": "WR",
       "proj": 9.5,
@@ -7315,8 +7315,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 65,
-     "expert_rank": 28.4,
-     "pct_change": -0.09,
+     "expert_rank": 26.5,
+     "pct_change": -0.02,
      "preseason_avg": 0.0,
      "waivers_until": null
     }
@@ -7453,8 +7453,8 @@
      "proj_season_pts": 46.5,
      "proj_avg": 15.5,
      "bye_week": 8,
-     "pct_owned": 98.95,
-     "pct_started": 90.27,
+     "pct_owned": 98.96,
+     "pct_started": 90.31,
      "week": {
       "slot": "WR",
       "proj": 15.4,
@@ -7466,8 +7466,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 8,
-     "expert_rank": 4.9,
-     "pct_change": 0.01,
+     "expert_rank": 4.1,
+     "pct_change": 0.02,
      "preseason_avg": 15.8,
      "waivers_until": null
     },
@@ -7483,8 +7483,8 @@
      "proj_season_pts": 49.1,
      "proj_avg": 24.6,
      "bye_week": 11,
-     "pct_owned": 91.6,
-     "pct_started": 63.46,
+     "pct_owned": 91.63,
+     "pct_started": 63.48,
      "week": {
       "slot": "RB",
       "proj": 17.0,
@@ -7496,8 +7496,8 @@
      },
      "acquired": "DRAFT",
      "pos_rank": 16,
-     "expert_rank": 11.1,
-     "pct_change": -0.13,
+     "expert_rank": 10.8,
+     "pct_change": 0.05,
      "preseason_avg": 13.8,
      "waivers_until": null
     },
@@ -7513,8 +7513,8 @@
      "proj_season_pts": 18.7,
      "proj_avg": 1.1,
      "bye_week": 13,
-     "pct_owned": 40.45,
-     "pct_started": 29.67,
+     "pct_owned": 40.46,
+     "pct_started": 29.69,
      "week": {
       "slot": "D/ST",
       "proj": 6.8,
@@ -7525,9 +7525,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "DRAFT",
-     "pos_rank": 18,
-     "expert_rank": 8.9,
-     "pct_change": 0.16,
+     "pos_rank": 19,
+     "expert_rank": 7.9,
+     "pct_change": 0.13,
      "preseason_avg": 7.2,
      "waivers_until": null
     },
@@ -7543,7 +7543,7 @@
      "proj_season_pts": 43.6,
      "proj_avg": 7.3,
      "bye_week": 6,
-     "pct_owned": 62.77,
+     "pct_owned": 62.79,
      "pct_started": 23.63,
      "week": {
       "slot": "QB",
@@ -7555,9 +7555,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 9,
-     "expert_rank": 22.0,
-     "pct_change": -0.4,
+     "pos_rank": 8,
+     "expert_rank": null,
+     "pct_change": -0.13,
      "preseason_avg": 12.4,
      "waivers_until": null
     },
@@ -7573,8 +7573,8 @@
      "proj_season_pts": 12.7,
      "proj_avg": 4.2,
      "bye_week": 8,
-     "pct_owned": 34.32,
-     "pct_started": 4.35,
+     "pct_owned": 34.31,
+     "pct_started": 4.36,
      "week": {
       "slot": "RB",
       "proj": 4.3,
@@ -7585,9 +7585,9 @@
       "game": "2026-12-27 18:00:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 36,
-     "expert_rank": 38.6,
-     "pct_change": -0.32,
+     "pos_rank": 38,
+     "expert_rank": 35.8,
+     "pct_change": -0.2,
      "preseason_avg": 7.2,
      "waivers_until": null
     },
@@ -7603,8 +7603,8 @@
      "proj_season_pts": 24.5,
      "proj_avg": 12.2,
      "bye_week": 5,
-     "pct_owned": 80.25,
-     "pct_started": 21.06,
+     "pct_owned": 80.23,
+     "pct_started": 20.76,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -7617,7 +7617,7 @@
      "acquired": "TRADE",
      "pos_rank": 31,
      "expert_rank": null,
-     "pct_change": -0.77,
+     "pct_change": -0.55,
      "preseason_avg": 11.6,
      "waivers_until": null
     },
@@ -7633,8 +7633,8 @@
      "proj_season_pts": 37.4,
      "proj_avg": 12.5,
      "bye_week": 5,
-     "pct_owned": 95.4,
-     "pct_started": 75.36,
+     "pct_owned": 95.42,
+     "pct_started": 75.38,
      "week": {
       "slot": "TE",
       "proj": 12.0,
@@ -7646,8 +7646,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 4,
-     "expert_rank": 6.2,
-     "pct_change": -0.14,
+     "expert_rank": 5.9,
+     "pct_change": 0.0,
      "preseason_avg": 10.4,
      "waivers_until": null
     },
@@ -7664,7 +7664,7 @@
      "proj_avg": 0.6,
      "bye_week": 14,
      "pct_owned": 6.38,
-     "pct_started": 2.86,
+     "pct_started": 2.85,
      "week": {
       "slot": "BE",
       "proj": 2.7,
@@ -7676,8 +7676,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 32,
-     "expert_rank": 20.8,
-     "pct_change": -0.03,
+     "expert_rank": 19.8,
+     "pct_change": -0.02,
      "preseason_avg": 4.5,
      "waivers_until": null
     },
@@ -7694,7 +7694,7 @@
      "proj_avg": 8.4,
      "bye_week": 8,
      "pct_owned": 24.44,
-     "pct_started": 7.57,
+     "pct_started": 7.56,
      "week": {
       "slot": "BE",
       "proj": 14.7,
@@ -7706,8 +7706,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 28,
-     "expert_rank": 15.6,
-     "pct_change": -0.17,
+     "expert_rank": 14.6,
+     "pct_change": -0.06,
      "preseason_avg": null,
      "waivers_until": null
     },
@@ -7723,8 +7723,8 @@
      "proj_season_pts": 45.0,
      "proj_avg": 15.0,
      "bye_week": 14,
-     "pct_owned": 98.11,
-     "pct_started": 75.37,
+     "pct_owned": 98.13,
+     "pct_started": 75.45,
      "week": {
       "slot": "RB/WR/TE",
       "proj": 14.5,
@@ -7736,8 +7736,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 14,
-     "expert_rank": 7.4,
-     "pct_change": 0.0,
+     "expert_rank": 6.4,
+     "pct_change": 0.02,
      "preseason_avg": 14.0,
      "waivers_until": null
     },
@@ -7753,8 +7753,8 @@
      "proj_season_pts": 26.8,
      "proj_avg": 8.9,
      "bye_week": 5,
-     "pct_owned": 72.19,
-     "pct_started": 15.88,
+     "pct_owned": 72.18,
+     "pct_started": 15.91,
      "week": {
       "slot": "BE",
       "proj": 8.4,
@@ -7765,9 +7765,9 @@
       "game": "2026-12-27 21:25:00"
      },
      "acquired": "TRADE",
-     "pos_rank": 41,
-     "expert_rank": 27.5,
-     "pct_change": -0.54,
+     "pos_rank": 42,
+     "expert_rank": 25.6,
+     "pct_change": -0.31,
      "preseason_avg": 9.6,
      "waivers_until": null
     },
@@ -7783,8 +7783,8 @@
      "proj_season_pts": 28.6,
      "proj_avg": 14.3,
      "bye_week": 6,
-     "pct_owned": 96.32,
-     "pct_started": 54.95,
+     "pct_owned": 96.33,
+     "pct_started": 54.97,
      "week": {
       "slot": "BE",
       "proj": 0.0,
@@ -7796,8 +7796,8 @@
      },
      "acquired": "TRADE",
      "pos_rank": 18,
-     "expert_rank": 41.6,
-     "pct_change": -0.28,
+     "expert_rank": null,
+     "pct_change": -0.27,
      "preseason_avg": 17.0,
      "waivers_until": null
     },
@@ -7813,8 +7813,8 @@
      "proj_season_pts": 33.7,
      "proj_avg": 11.2,
      "bye_week": 11,
-     "pct_owned": 78.12,
-     "pct_started": 33.59,
+     "pct_owned": 78.15,
+     "pct_started": 33.65,
      "week": {
       "slot": "WR",
       "proj": 11.2,
@@ -7826,8 +7826,8 @@
      },
      "acquired": "ADD",
      "pos_rank": 28,
-     "expert_rank": 16.2,
-     "pct_change": -0.31,
+     "expert_rank": 15.1,
+     "pct_change": -0.02,
      "preseason_avg": 10.1,
      "waivers_until": null
     },
@@ -7843,8 +7843,8 @@
      "proj_season_pts": 22.2,
      "proj_avg": 7.4,
      "bye_week": 7,
-     "pct_owned": 47.17,
-     "pct_started": 18.88,
+     "pct_owned": 47.18,
+     "pct_started": 18.87,
      "week": {
       "slot": "BE",
       "proj": 6.8,
@@ -7855,9 +7855,9 @@
       "game": "2026-12-27 01:00:00"
      },
      "acquired": "ADD",
-     "pos_rank": 34,
-     "expert_rank": 23.4,
-     "pct_change": -0.71,
+     "pos_rank": 32,
+     "expert_rank": null,
+     "pct_change": -0.46,
      "preseason_avg": 7.5,
      "waivers_until": null
     },
@@ -7873,8 +7873,8 @@
      "proj_season_pts": 0.0,
      "proj_avg": 0.0,
      "bye_week": 7,
-     "pct_owned": 21.53,
-     "pct_started": 12.14,
+     "pct_owned": 21.51,
+     "pct_started": 12.12,
      "week": {
       "slot": "K",
       "proj": 0.0,
@@ -7887,7 +7887,7 @@
      "acquired": "ADD",
      "pos_rank": 11,
      "expert_rank": null,
-     "pct_change": -0.93,
+     "pct_change": -0.74,
      "preseason_avg": 8.4,
      "waivers_until": null
     },
@@ -7917,7 +7917,7 @@
      "acquired": "ADD",
      "pos_rank": 74,
      "expert_rank": null,
-     "pct_change": -0.01,
+     "pct_change": 0.0,
      "preseason_avg": 0.0,
      "waivers_until": null
     },
@@ -7933,8 +7933,8 @@
      "proj_season_pts": 27.6,
      "proj_avg": 9.2,
      "bye_week": 10,
-     "pct_owned": 35.3,
-     "pct_started": 29.28,
+     "pct_owned": 35.32,
+     "pct_started": 29.29,
      "week": {
       "slot": "BE",
       "proj": 9.7,
@@ -7947,7 +7947,7 @@
      "acquired": "ADD",
      "pos_rank": 14,
      "expert_rank": null,
-     "pct_change": -0.11,
+     "pct_change": 0.01,
      "preseason_avg": 9.0,
      "waivers_until": null
     }
@@ -8057,8 +8057,8 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 11,
-    "pct_owned": 56.52,
-    "pct_started": 12.6,
+    "pct_owned": 56.51,
+    "pct_started": 12.57,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -8071,7 +8071,7 @@
     "acquired": null,
     "pos_rank": 19,
     "expert_rank": null,
-    "pct_change": -0.16,
+    "pct_change": -0.22,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8087,8 +8087,8 @@
     "proj_season_pts": 32.4,
     "proj_avg": 8.1,
     "bye_week": 8,
-    "pct_owned": 28.94,
-    "pct_started": 3.12,
+    "pct_owned": 28.93,
+    "pct_started": 3.11,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -8101,7 +8101,7 @@
     "acquired": null,
     "pos_rank": 18,
     "expert_rank": null,
-    "pct_change": -0.19,
+    "pct_change": -0.15,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8117,7 +8117,7 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 10,
-    "pct_owned": 23.21,
+    "pct_owned": 23.2,
     "pct_started": 8.91,
     "week": {
      "slot": "FA",
@@ -8131,7 +8131,7 @@
     "acquired": null,
     "pos_rank": 33,
     "expert_rank": null,
-    "pct_change": 0.1,
+    "pct_change": -0.01,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8161,7 +8161,7 @@
     "acquired": null,
     "pos_rank": 49,
     "expert_rank": null,
-    "pct_change": 0.03,
+    "pct_change": -0.01,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8189,7 +8189,7 @@
      "game": "2026-12-27 01:00:00"
     },
     "acquired": null,
-    "pos_rank": 35,
+    "pos_rank": 36,
     "expert_rank": null,
     "pct_change": -0.04,
     "preseason_avg": 0.0,
@@ -8208,7 +8208,7 @@
     "proj_avg": 7.2,
     "bye_week": 13,
     "pct_owned": 15.2,
-    "pct_started": 4.62,
+    "pct_started": 4.61,
     "week": {
      "slot": "FA",
      "proj": 16.0,
@@ -8219,9 +8219,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 16,
-    "expert_rank": 12.0,
-    "pct_change": -0.13,
+    "pos_rank": 17,
+    "expert_rank": 11.0,
+    "pct_change": -0.07,
     "preseason_avg": 14.6,
     "waivers_until": null
    },
@@ -8250,8 +8250,8 @@
     },
     "acquired": null,
     "pos_rank": 21,
-    "expert_rank": 20.2,
-    "pct_change": -0.05,
+    "expert_rank": 18.8,
+    "pct_change": -0.03,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8267,7 +8267,7 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 11,
-    "pct_owned": 7.9,
+    "pct_owned": 7.89,
     "pct_started": 1.12,
     "week": {
      "slot": "FA",
@@ -8281,7 +8281,7 @@
     "acquired": null,
     "pos_rank": 23,
     "expert_rank": null,
-    "pct_change": -0.08,
+    "pct_change": -0.06,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8297,7 +8297,7 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": null,
-    "pct_owned": 7.25,
+    "pct_owned": 7.24,
     "pct_started": 1.09,
     "week": {
      "slot": "FA",
@@ -8311,7 +8311,7 @@
     "acquired": null,
     "pos_rank": 24,
     "expert_rank": null,
-    "pct_change": -0.05,
+    "pct_change": -0.04,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8327,8 +8327,8 @@
     "proj_season_pts": 17.4,
     "proj_avg": 8.7,
     "bye_week": 8,
-    "pct_owned": 6.99,
-    "pct_started": 4.57,
+    "pct_owned": 7.02,
+    "pct_started": 4.6,
     "week": {
      "slot": "FA",
      "proj": 17.4,
@@ -8340,8 +8340,8 @@
     },
     "acquired": null,
     "pos_rank": 40,
-    "expert_rank": 9.2,
-    "pct_change": 0.19,
+    "expert_rank": 8.4,
+    "pct_change": 0.22,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -8370,7 +8370,7 @@
     },
     "acquired": null,
     "pos_rank": 29,
-    "expert_rank": 20.2,
+    "expert_rank": 18.8,
     "pct_change": 0.0,
     "preseason_avg": 0.0,
     "waivers_until": null
@@ -8387,7 +8387,7 @@
     "proj_season_pts": 42.2,
     "proj_avg": 7.0,
     "bye_week": 6,
-    "pct_owned": 5.27,
+    "pct_owned": 5.28,
     "pct_started": 0.93,
     "week": {
      "slot": "FA",
@@ -8400,8 +8400,8 @@
     },
     "acquired": null,
     "pos_rank": 26,
-    "expert_rank": 16.1,
-    "pct_change": 0.02,
+    "expert_rank": 15.0,
+    "pct_change": 0.01,
     "preseason_avg": 14.8,
     "waivers_until": null
    },
@@ -8431,7 +8431,7 @@
     "acquired": null,
     "pos_rank": 27,
     "expert_rank": null,
-    "pct_change": -0.04,
+    "pct_change": -0.03,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8447,7 +8447,7 @@
     "proj_season_pts": 49.5,
     "proj_avg": 9.9,
     "bye_week": 11,
-    "pct_owned": 4.06,
+    "pct_owned": 4.07,
     "pct_started": 1.79,
     "week": {
      "slot": "FA",
@@ -8459,9 +8459,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 36,
-    "expert_rank": 12.6,
-    "pct_change": 0.0,
+    "pos_rank": 37,
+    "expert_rank": 11.6,
+    "pct_change": 0.02,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -8489,9 +8489,9 @@
      "game": "2026-12-26 01:15:00"
     },
     "acquired": null,
-    "pos_rank": 38,
+    "pos_rank": 39,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.0,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    }
@@ -8509,8 +8509,8 @@
     "proj_season_pts": 32.8,
     "proj_avg": 10.9,
     "bye_week": 6,
-    "pct_owned": 82.67,
-    "pct_started": 31.79,
+    "pct_owned": 82.69,
+    "pct_started": 31.82,
     "week": {
      "slot": "FA",
      "proj": 10.5,
@@ -8521,9 +8521,9 @@
      "game": "2026-12-27 01:00:00"
     },
     "acquired": null,
-    "pos_rank": 22,
-    "expert_rank": 40.0,
-    "pct_change": -0.25,
+    "pos_rank": 20,
+    "expert_rank": null,
+    "pct_change": -0.05,
     "preseason_avg": 12.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8539,8 +8539,8 @@
     "proj_season_pts": 16.6,
     "proj_avg": 5.5,
     "bye_week": 5,
-    "pct_owned": 61.53,
-    "pct_started": 5.5,
+    "pct_owned": 61.49,
+    "pct_started": 5.51,
     "week": {
      "slot": "FA",
      "proj": 5.1,
@@ -8552,8 +8552,8 @@
     },
     "acquired": null,
     "pos_rank": 23,
-    "expert_rank": 34.2,
-    "pct_change": -0.82,
+    "expert_rank": 31.8,
+    "pct_change": -0.67,
     "preseason_avg": 6.3,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8569,8 +8569,8 @@
     "proj_season_pts": 18.7,
     "proj_avg": 6.2,
     "bye_week": 7,
-    "pct_owned": 43.76,
-    "pct_started": 6.63,
+    "pct_owned": 43.77,
+    "pct_started": 6.65,
     "week": {
      "slot": "FA",
      "proj": 7.6,
@@ -8581,9 +8581,9 @@
      "game": "2026-12-28 01:20:00"
     },
     "acquired": null,
-    "pos_rank": 45,
-    "expert_rank": 31.2,
-    "pct_change": -0.03,
+    "pos_rank": 46,
+    "expert_rank": 29.0,
+    "pct_change": 0.07,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8599,8 +8599,8 @@
     "proj_season_pts": 29.9,
     "proj_avg": 10.0,
     "bye_week": 13,
-    "pct_owned": 42.79,
-    "pct_started": 14.69,
+    "pct_owned": 42.83,
+    "pct_started": 14.72,
     "week": {
      "slot": "FA",
      "proj": 10.1,
@@ -8612,8 +8612,8 @@
     },
     "acquired": null,
     "pos_rank": 27,
-    "expert_rank": 21.8,
-    "pct_change": -0.12,
+    "expert_rank": 20.6,
+    "pct_change": 0.06,
     "preseason_avg": 7.5,
     "waivers_until": null
    },
@@ -8629,8 +8629,8 @@
     "proj_season_pts": 6.1,
     "proj_avg": 3.0,
     "bye_week": 11,
-    "pct_owned": 38.18,
-    "pct_started": 4.05,
+    "pct_owned": 38.17,
+    "pct_started": 4.04,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -8643,7 +8643,7 @@
     "acquired": null,
     "pos_rank": 73,
     "expert_rank": null,
-    "pct_change": -0.15,
+    "pct_change": -0.13,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8659,8 +8659,8 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 10,
-    "pct_owned": 37.97,
-    "pct_started": 2.95,
+    "pct_owned": 37.96,
+    "pct_started": 2.94,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -8671,9 +8671,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 46,
+    "pos_rank": 47,
     "expert_rank": null,
-    "pct_change": -0.21,
+    "pct_change": -0.16,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8689,7 +8689,7 @@
     "proj_season_pts": 29.3,
     "proj_avg": 9.8,
     "bye_week": 6,
-    "pct_owned": 37.53,
+    "pct_owned": 37.55,
     "pct_started": 12.05,
     "week": {
      "slot": "FA",
@@ -8701,9 +8701,9 @@
      "game": "2026-12-26 21:30:00"
     },
     "acquired": null,
-    "pos_rank": 40,
-    "expert_rank": 42.4,
-    "pct_change": 2.61,
+    "pos_rank": 32,
+    "expert_rank": null,
+    "pct_change": 2.85,
     "preseason_avg": 6.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8719,7 +8719,7 @@
     "proj_season_pts": 8.7,
     "proj_avg": 2.9,
     "bye_week": 7,
-    "pct_owned": 37.23,
+    "pct_owned": 37.24,
     "pct_started": 4.34,
     "week": {
      "slot": "FA",
@@ -8732,8 +8732,8 @@
     },
     "acquired": null,
     "pos_rank": 41,
-    "expert_rank": 50.0,
-    "pct_change": -0.22,
+    "expert_rank": null,
+    "pct_change": -0.13,
     "preseason_avg": 7.7,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8763,7 +8763,7 @@
     "acquired": null,
     "pos_rank": 65,
     "expert_rank": null,
-    "pct_change": 0.01,
+    "pct_change": 0.0,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8779,8 +8779,8 @@
     "proj_season_pts": 18.8,
     "proj_avg": 6.3,
     "bye_week": 8,
-    "pct_owned": 30.63,
-    "pct_started": 3.05,
+    "pct_owned": 30.64,
+    "pct_started": 3.06,
     "week": {
      "slot": "FA",
      "proj": 5.7,
@@ -8791,9 +8791,9 @@
      "game": "2026-12-27 21:25:00"
     },
     "acquired": null,
-    "pos_rank": 44,
-    "expert_rank": 34.6,
-    "pct_change": -0.25,
+    "pos_rank": 45,
+    "expert_rank": 32.0,
+    "pct_change": -0.1,
     "preseason_avg": 7.6,
     "waivers_until": null
    },
@@ -8809,7 +8809,7 @@
     "proj_season_pts": 4.8,
     "proj_avg": 1.6,
     "bye_week": 7,
-    "pct_owned": 26.09,
+    "pct_owned": 26.07,
     "pct_started": 2.76,
     "week": {
      "slot": "FA",
@@ -8822,8 +8822,8 @@
     },
     "acquired": null,
     "pos_rank": 42,
-    "expert_rank": 46.2,
-    "pct_change": -0.42,
+    "expert_rank": 44.1,
+    "pct_change": -0.32,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8839,7 +8839,7 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 6,
-    "pct_owned": 24.75,
+    "pct_owned": 24.74,
     "pct_started": 9.64,
     "week": {
      "slot": "FA",
@@ -8853,7 +8853,7 @@
     "acquired": null,
     "pos_rank": 83,
     "expert_rank": null,
-    "pct_change": 0.12,
+    "pct_change": 0.0,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -8869,7 +8869,7 @@
     "proj_season_pts": 15.4,
     "proj_avg": 5.1,
     "bye_week": 5,
-    "pct_owned": 23.8,
+    "pct_owned": 23.79,
     "pct_started": 1.29,
     "week": {
      "slot": "FA",
@@ -8882,7 +8882,7 @@
     },
     "acquired": null,
     "pos_rank": 77,
-    "expert_rank": 36.9,
+    "expert_rank": 34.2,
     "pct_change": -0.09,
     "preseason_avg": 0.0,
     "waivers_until": null
@@ -8899,8 +8899,8 @@
     "proj_season_pts": 29.5,
     "proj_avg": 9.8,
     "bye_week": 10,
-    "pct_owned": 23.23,
-    "pct_started": 8.55,
+    "pct_owned": 23.25,
+    "pct_started": 8.56,
     "week": {
      "slot": "FA",
      "proj": 11.6,
@@ -8913,7 +8913,7 @@
     "acquired": null,
     "pos_rank": 75,
     "expert_rank": null,
-    "pct_change": -0.08,
+    "pct_change": 0.02,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8929,7 +8929,7 @@
     "proj_season_pts": 3.2,
     "proj_avg": 1.1,
     "bye_week": 11,
-    "pct_owned": 19.35,
+    "pct_owned": 19.34,
     "pct_started": 1.97,
     "week": {
      "slot": "FA",
@@ -8941,9 +8941,9 @@
      "game": "2026-12-25 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 53,
+    "pos_rank": 55,
     "expert_rank": null,
-    "pct_change": 0.01,
+    "pct_change": -0.01,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -8959,7 +8959,7 @@
     "proj_season_pts": 20.3,
     "proj_avg": 6.8,
     "bye_week": 7,
-    "pct_owned": 13.8,
+    "pct_owned": 13.81,
     "pct_started": 3.2,
     "week": {
      "slot": "FA",
@@ -8971,9 +8971,9 @@
      "game": "2026-12-27 01:00:00"
     },
     "acquired": null,
-    "pos_rank": 54,
-    "expert_rank": 45.5,
-    "pct_change": -0.15,
+    "pos_rank": 53,
+    "expert_rank": null,
+    "pct_change": -0.08,
     "preseason_avg": null,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9002,8 +9002,8 @@
     },
     "acquired": null,
     "pos_rank": 58,
-    "expert_rank": 31.6,
-    "pct_change": -0.08,
+    "expert_rank": 29.4,
+    "pct_change": -0.02,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -9019,8 +9019,8 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 9,
-    "pct_owned": 13.45,
-    "pct_started": 0.65,
+    "pct_owned": 13.44,
+    "pct_started": 0.64,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -9049,8 +9049,8 @@
     "proj_season_pts": 19.0,
     "proj_avg": 6.3,
     "bye_week": 13,
-    "pct_owned": 12.39,
-    "pct_started": 1.97,
+    "pct_owned": 12.4,
+    "pct_started": 1.98,
     "week": {
      "slot": "FA",
      "proj": 7.2,
@@ -9062,8 +9062,8 @@
     },
     "acquired": null,
     "pos_rank": 57,
-    "expert_rank": 30.5,
-    "pct_change": 0.0,
+    "expert_rank": 28.5,
+    "pct_change": 0.05,
     "preseason_avg": 3.5,
     "waivers_until": null
    },
@@ -9080,7 +9080,7 @@
     "proj_avg": 3.3,
     "bye_week": 7,
     "pct_owned": 10.4,
-    "pct_started": 2.12,
+    "pct_started": 2.13,
     "week": {
      "slot": "FA",
      "proj": 4.8,
@@ -9092,8 +9092,8 @@
     },
     "acquired": null,
     "pos_rank": 61,
-    "expert_rank": 39.0,
-    "pct_change": -0.11,
+    "expert_rank": 36.1,
+    "pct_change": -0.06,
     "preseason_avg": 7.3,
     "waivers_until": null
    },
@@ -9109,7 +9109,7 @@
     "proj_season_pts": 8.4,
     "proj_avg": 2.8,
     "bye_week": 11,
-    "pct_owned": 7.58,
+    "pct_owned": 7.59,
     "pct_started": 0.99,
     "week": {
      "slot": "FA",
@@ -9122,8 +9122,8 @@
     },
     "acquired": null,
     "pos_rank": 69,
-    "expert_rank": 42.0,
-    "pct_change": 0.03,
+    "expert_rank": 39.0,
+    "pct_change": 0.07,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -9152,8 +9152,8 @@
     },
     "acquired": null,
     "pos_rank": 98,
-    "expert_rank": 28.1,
-    "pct_change": 0.06,
+    "expert_rank": 26.2,
+    "pct_change": 0.1,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -9183,7 +9183,7 @@
     "acquired": null,
     "pos_rank": 82,
     "expert_rank": null,
-    "pct_change": -0.09,
+    "pct_change": -0.06,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9199,7 +9199,7 @@
     "proj_season_pts": 25.2,
     "proj_avg": 8.4,
     "bye_week": 8,
-    "pct_owned": 5.62,
+    "pct_owned": 5.64,
     "pct_started": 1.0,
     "week": {
      "slot": "FA",
@@ -9212,8 +9212,8 @@
     },
     "acquired": null,
     "pos_rank": 66,
-    "expert_rank": 29.9,
-    "pct_change": 0.22,
+    "expert_rank": 27.9,
+    "pct_change": 0.25,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9241,9 +9241,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 52,
+    "pos_rank": 54,
     "expert_rank": null,
-    "pct_change": -0.05,
+    "pct_change": -0.03,
     "preseason_avg": 1.4,
     "waivers_until": null
    },
@@ -9259,7 +9259,7 @@
     "proj_season_pts": 6.4,
     "proj_avg": 6.4,
     "bye_week": 11,
-    "pct_owned": 4.84,
+    "pct_owned": 4.85,
     "pct_started": 0.45,
     "week": {
      "slot": "FA",
@@ -9271,9 +9271,9 @@
      "game": "2026-12-26 01:15:00"
     },
     "acquired": null,
-    "pos_rank": 133,
+    "pos_rank": 134,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.01,
     "preseason_avg": null,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9303,7 +9303,7 @@
     "acquired": null,
     "pos_rank": 81,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.0,
     "preseason_avg": null,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9319,7 +9319,7 @@
     "proj_season_pts": 11.9,
     "proj_avg": 4.0,
     "bye_week": 13,
-    "pct_owned": 4.33,
+    "pct_owned": 4.34,
     "pct_started": 0.4,
     "week": {
      "slot": "FA",
@@ -9331,9 +9331,9 @@
      "game": "2026-12-26 21:30:00"
     },
     "acquired": null,
-    "pos_rank": 56,
-    "expert_rank": 47.2,
-    "pct_change": -0.02,
+    "pos_rank": 52,
+    "expert_rank": null,
+    "pct_change": 0.0,
     "preseason_avg": 2.9,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9362,8 +9362,8 @@
     },
     "acquired": null,
     "pos_rank": 70,
-    "expert_rank": 47.6,
-    "pct_change": -0.06,
+    "expert_rank": 46.4,
+    "pct_change": -0.04,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9380,7 +9380,7 @@
     "proj_avg": 0.0,
     "bye_week": 14,
     "pct_owned": 3.31,
-    "pct_started": 0.45,
+    "pct_started": 0.44,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -9393,7 +9393,7 @@
     "acquired": null,
     "pos_rank": 71,
     "expert_rank": null,
-    "pct_change": -0.02,
+    "pct_change": -0.01,
     "preseason_avg": 0.0,
     "waivers_until": null
    }
@@ -9411,7 +9411,7 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 11,
-    "pct_owned": 58.04,
+    "pct_owned": 58.02,
     "pct_started": 8.94,
     "week": {
      "slot": "FA",
@@ -9425,7 +9425,7 @@
     "acquired": null,
     "pos_rank": 136,
     "expert_rank": null,
-    "pct_change": -0.22,
+    "pct_change": -0.26,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9441,7 +9441,7 @@
     "proj_season_pts": 19.2,
     "proj_avg": 6.4,
     "bye_week": 10,
-    "pct_owned": 50.94,
+    "pct_owned": 50.95,
     "pct_started": 8.28,
     "week": {
      "slot": "FA",
@@ -9455,7 +9455,7 @@
     "acquired": null,
     "pos_rank": 77,
     "expert_rank": null,
-    "pct_change": -0.06,
+    "pct_change": 0.01,
     "preseason_avg": 11.7,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9471,8 +9471,8 @@
     "proj_season_pts": 24.3,
     "proj_avg": 8.1,
     "bye_week": 8,
-    "pct_owned": 40.68,
-    "pct_started": 4.95,
+    "pct_owned": 40.67,
+    "pct_started": 4.97,
     "week": {
      "slot": "FA",
      "proj": 8.1,
@@ -9484,8 +9484,8 @@
     },
     "acquired": null,
     "pos_rank": 88,
-    "expert_rank": 35.8,
-    "pct_change": -0.42,
+    "expert_rank": 33.6,
+    "pct_change": -0.26,
     "preseason_avg": 10.5,
     "waivers_until": null
    },
@@ -9501,8 +9501,8 @@
     "proj_season_pts": 25.6,
     "proj_avg": 8.6,
     "bye_week": 13,
-    "pct_owned": 37.81,
-    "pct_started": 8.43,
+    "pct_owned": 37.85,
+    "pct_started": 8.52,
     "week": {
      "slot": "FA",
      "proj": 10.2,
@@ -9514,8 +9514,8 @@
     },
     "acquired": null,
     "pos_rank": 29,
-    "expert_rank": 26.1,
-    "pct_change": 0.17,
+    "expert_rank": 24.2,
+    "pct_change": 0.35,
     "preseason_avg": 8.2,
     "waivers_until": null
    },
@@ -9532,7 +9532,7 @@
     "proj_avg": 8.4,
     "bye_week": 11,
     "pct_owned": 34.79,
-    "pct_started": 4.0,
+    "pct_started": 4.02,
     "week": {
      "slot": "FA",
      "proj": 8.5,
@@ -9544,8 +9544,8 @@
     },
     "acquired": null,
     "pos_rank": 75,
-    "expert_rank": 29.1,
-    "pct_change": -0.25,
+    "expert_rank": 27.1,
+    "pct_change": -0.15,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9561,8 +9561,8 @@
     "proj_season_pts": 22.1,
     "proj_avg": 7.4,
     "bye_week": 11,
-    "pct_owned": 32.53,
-    "pct_started": 3.89,
+    "pct_owned": 32.52,
+    "pct_started": 3.92,
     "week": {
      "slot": "FA",
      "proj": 7.5,
@@ -9573,9 +9573,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 38,
-    "expert_rank": 39.4,
-    "pct_change": -0.36,
+    "pos_rank": 39,
+    "expert_rank": 37.2,
+    "pct_change": -0.22,
     "preseason_avg": 6.2,
     "waivers_until": null
    },
@@ -9592,7 +9592,7 @@
     "proj_avg": 4.8,
     "bye_week": 10,
     "pct_owned": 31.85,
-    "pct_started": 2.91,
+    "pct_started": 2.93,
     "week": {
      "slot": "FA",
      "proj": 4.9,
@@ -9604,8 +9604,8 @@
     },
     "acquired": null,
     "pos_rank": 76,
-    "expert_rank": 57.2,
-    "pct_change": -0.17,
+    "expert_rank": 55.5,
+    "pct_change": -0.11,
     "preseason_avg": 10.2,
     "waivers_until": null
    },
@@ -9621,8 +9621,8 @@
     "proj_season_pts": 14.3,
     "proj_avg": 4.8,
     "bye_week": 7,
-    "pct_owned": 29.74,
-    "pct_started": 2.56,
+    "pct_owned": 29.75,
+    "pct_started": 2.58,
     "week": {
      "slot": "FA",
      "proj": 5.2,
@@ -9634,8 +9634,8 @@
     },
     "acquired": null,
     "pos_rank": 98,
-    "expert_rank": 53.8,
-    "pct_change": -0.12,
+    "expert_rank": 51.0,
+    "pct_change": -0.07,
     "preseason_avg": 10.4,
     "waivers_until": null
    },
@@ -9651,8 +9651,8 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 14,
-    "pct_owned": 29.28,
-    "pct_started": 2.98,
+    "pct_owned": 29.27,
+    "pct_started": 2.97,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -9663,9 +9663,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 43,
+    "pos_rank": 44,
     "expert_rank": null,
-    "pct_change": -0.06,
+    "pct_change": -0.08,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9723,9 +9723,9 @@
      "game": "2026-12-27 01:00:00"
     },
     "acquired": null,
-    "pos_rank": 107,
+    "pos_rank": 109,
     "expert_rank": null,
-    "pct_change": 0.05,
+    "pct_change": -0.03,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9741,8 +9741,8 @@
     "proj_season_pts": 29.4,
     "proj_avg": 9.8,
     "bye_week": 8,
-    "pct_owned": 24.57,
-    "pct_started": 5.43,
+    "pct_owned": 24.58,
+    "pct_started": 5.44,
     "week": {
      "slot": "FA",
      "proj": 9.6,
@@ -9753,9 +9753,9 @@
      "game": "2026-12-25 01:15:00"
     },
     "acquired": null,
-    "pos_rank": 39,
+    "pos_rank": 40,
     "expert_rank": null,
-    "pct_change": -0.1,
+    "pct_change": 0.01,
     "preseason_avg": 7.1,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9771,8 +9771,8 @@
     "proj_season_pts": 23.4,
     "proj_avg": 7.8,
     "bye_week": 7,
-    "pct_owned": 24.44,
-    "pct_started": 3.88,
+    "pct_owned": 24.45,
+    "pct_started": 3.91,
     "week": {
      "slot": "FA",
      "proj": 9.0,
@@ -9784,8 +9784,8 @@
     },
     "acquired": null,
     "pos_rank": 61,
-    "expert_rank": 33.9,
-    "pct_change": 0.0,
+    "expert_rank": 31.8,
+    "pct_change": 0.06,
     "preseason_avg": 9.4,
     "waivers_until": null
    },
@@ -9801,7 +9801,7 @@
     "proj_season_pts": 22.2,
     "proj_avg": 7.4,
     "bye_week": 11,
-    "pct_owned": 23.35,
+    "pct_owned": 23.37,
     "pct_started": 5.9,
     "week": {
      "slot": "FA",
@@ -9815,7 +9815,7 @@
     "acquired": null,
     "pos_rank": 56,
     "expert_rank": null,
-    "pct_change": -0.1,
+    "pct_change": 0.02,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9831,8 +9831,8 @@
     "proj_season_pts": 30.1,
     "proj_avg": 10.0,
     "bye_week": 7,
-    "pct_owned": 22.23,
-    "pct_started": 2.82,
+    "pct_owned": 22.24,
+    "pct_started": 2.83,
     "week": {
      "slot": "FA",
      "proj": 9.3,
@@ -9843,9 +9843,9 @@
      "game": "2026-12-27 01:00:00"
     },
     "acquired": null,
-    "pos_rank": 46,
-    "expert_rank": 51.0,
-    "pct_change": -0.14,
+    "pos_rank": 36,
+    "expert_rank": null,
+    "pct_change": -0.03,
     "preseason_avg": 5.5,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -9862,7 +9862,7 @@
     "proj_avg": 4.0,
     "bye_week": 7,
     "pct_owned": 21.87,
-    "pct_started": 3.65,
+    "pct_started": 3.66,
     "week": {
      "slot": "FA",
      "proj": 2.9,
@@ -9891,8 +9891,8 @@
     "proj_season_pts": 24.6,
     "proj_avg": 8.2,
     "bye_week": 14,
-    "pct_owned": 18.15,
-    "pct_started": 2.25,
+    "pct_owned": 18.14,
+    "pct_started": 2.27,
     "week": {
      "slot": "FA",
      "proj": 7.9,
@@ -9903,9 +9903,9 @@
      "game": "2026-12-28 01:20:00"
     },
     "acquired": null,
-    "pos_rank": 44,
-    "expert_rank": 42.6,
-    "pct_change": -0.19,
+    "pos_rank": 45,
+    "expert_rank": 40.4,
+    "pct_change": -0.11,
     "preseason_avg": 6.9,
     "waivers_until": null
    },
@@ -9935,7 +9935,7 @@
     "acquired": null,
     "pos_rank": 211,
     "expert_rank": null,
-    "pct_change": -0.06,
+    "pct_change": -0.04,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -9982,7 +9982,7 @@
     "proj_avg": 5.2,
     "bye_week": 11,
     "pct_owned": 15.02,
-    "pct_started": 2.23,
+    "pct_started": 2.22,
     "week": {
      "slot": "FA",
      "proj": 5.0,
@@ -9995,7 +9995,7 @@
     "acquired": null,
     "pos_rank": 89,
     "expert_rank": null,
-    "pct_change": -0.03,
+    "pct_change": 0.0,
     "preseason_avg": 8.9,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10011,8 +10011,8 @@
     "proj_season_pts": 26.8,
     "proj_avg": 8.9,
     "bye_week": 9,
-    "pct_owned": 13.26,
-    "pct_started": 7.36,
+    "pct_owned": 13.35,
+    "pct_started": 7.43,
     "week": {
      "slot": "FA",
      "proj": 11.1,
@@ -10023,9 +10023,9 @@
      "game": "2026-12-27 21:05:00"
     },
     "acquired": null,
-    "pos_rank": 110,
-    "expert_rank": 20.6,
-    "pct_change": 1.03,
+    "pos_rank": 111,
+    "expert_rank": 18.9,
+    "pct_change": 1.07,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -10041,7 +10041,7 @@
     "proj_season_pts": 22.3,
     "proj_avg": 7.4,
     "bye_week": 11,
-    "pct_owned": 12.62,
+    "pct_owned": 12.63,
     "pct_started": 2.65,
     "week": {
      "slot": "FA",
@@ -10055,7 +10055,7 @@
     "acquired": null,
     "pos_rank": 50,
     "expert_rank": null,
-    "pct_change": -0.03,
+    "pct_change": 0.01,
     "preseason_avg": 7.3,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10083,9 +10083,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 57,
+    "pos_rank": 58,
     "expert_rank": null,
-    "pct_change": -0.11,
+    "pct_change": -0.06,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -10114,8 +10114,8 @@
     },
     "acquired": null,
     "pos_rank": 71,
-    "expert_rank": 59.4,
-    "pct_change": -0.1,
+    "expert_rank": 57.4,
+    "pct_change": -0.06,
     "preseason_avg": 7.5,
     "waivers_until": null
    },
@@ -10145,7 +10145,7 @@
     "acquired": null,
     "pos_rank": 94,
     "expert_rank": null,
-    "pct_change": -0.02,
+    "pct_change": 0.0,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10174,7 +10174,7 @@
     },
     "acquired": null,
     "pos_rank": 153,
-    "expert_rank": 53.6,
+    "expert_rank": 50.8,
     "pct_change": -0.02,
     "preseason_avg": 0.0,
     "waivers_until": null
@@ -10205,7 +10205,7 @@
     "acquired": null,
     "pos_rank": 70,
     "expert_rank": null,
-    "pct_change": -0.02,
+    "pct_change": 0.0,
     "preseason_avg": null,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10235,9 +10235,39 @@
     "acquired": null,
     "pos_rank": 74,
     "expert_rank": null,
-    "pct_change": -0.04,
+    "pct_change": -0.03,
     "preseason_avg": 0.0,
     "waivers_until": null
+   },
+   {
+    "id": 4567156,
+    "name": "Treylon Burks",
+    "pos": "WR",
+    "nfl": "WSH",
+    "status": "OUT",
+    "slot": "",
+    "season_pts": 82.8,
+    "season_avg": 6.9,
+    "proj_season_pts": 12.4,
+    "proj_avg": 6.2,
+    "bye_week": 7,
+    "pct_owned": 5.1,
+    "pct_started": 0.48,
+    "week": {
+     "slot": "FA",
+     "proj": 0.0,
+     "pts": 0.0,
+     "opp": "MIN",
+     "opp_rank_vs_pos": 3,
+     "bye": false,
+     "game": "2026-12-27 01:00:00"
+    },
+    "acquired": null,
+    "pos_rank": 69,
+    "expert_rank": null,
+    "pct_change": -0.04,
+    "preseason_avg": null,
+    "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
    {
     "id": 2973405,
@@ -10265,38 +10295,8 @@
     "acquired": null,
     "pos_rank": 52,
     "expert_rank": null,
-    "pct_change": -0.02,
+    "pct_change": 0.0,
     "preseason_avg": 5.8,
-    "waivers_until": "Wed Dec 30, 03:00 AM ET"
-   },
-   {
-    "id": 4567156,
-    "name": "Treylon Burks",
-    "pos": "WR",
-    "nfl": "WSH",
-    "status": "OUT",
-    "slot": "",
-    "season_pts": 82.8,
-    "season_avg": 6.9,
-    "proj_season_pts": 12.4,
-    "proj_avg": 6.2,
-    "bye_week": 7,
-    "pct_owned": 5.09,
-    "pct_started": 0.48,
-    "week": {
-     "slot": "FA",
-     "proj": 0.0,
-     "pts": 0.0,
-     "opp": "MIN",
-     "opp_rank_vs_pos": 3,
-     "bye": false,
-     "game": "2026-12-27 01:00:00"
-    },
-    "acquired": null,
-    "pos_rank": 69,
-    "expert_rank": null,
-    "pct_change": -0.08,
-    "preseason_avg": null,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    }
   ],
@@ -10313,8 +10313,8 @@
     "proj_season_pts": 23.0,
     "proj_avg": 7.7,
     "bye_week": 10,
-    "pct_owned": 53.49,
-    "pct_started": 9.45,
+    "pct_owned": 53.5,
+    "pct_started": 9.46,
     "week": {
      "slot": "FA",
      "proj": 7.2,
@@ -10327,7 +10327,7 @@
     "acquired": null,
     "pos_rank": 30,
     "expert_rank": null,
-    "pct_change": -0.08,
+    "pct_change": 0.01,
     "preseason_avg": 10.8,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10343,8 +10343,8 @@
     "proj_season_pts": 14.1,
     "proj_avg": 4.7,
     "bye_week": 13,
-    "pct_owned": 42.58,
-    "pct_started": 8.05,
+    "pct_owned": 42.59,
+    "pct_started": 8.06,
     "week": {
      "slot": "FA",
      "proj": 4.6,
@@ -10356,8 +10356,8 @@
     },
     "acquired": null,
     "pos_rank": 28,
-    "expert_rank": 24.0,
-    "pct_change": -0.23,
+    "expert_rank": 22.5,
+    "pct_change": -0.15,
     "preseason_avg": 10.2,
     "waivers_until": null
    },
@@ -10373,8 +10373,8 @@
     "proj_season_pts": 19.7,
     "proj_avg": 6.6,
     "bye_week": 6,
-    "pct_owned": 27.9,
-    "pct_started": 9.69,
+    "pct_owned": 27.91,
+    "pct_started": 9.7,
     "week": {
      "slot": "FA",
      "proj": 6.5,
@@ -10385,9 +10385,9 @@
      "game": "2026-12-26 21:30:00"
     },
     "acquired": null,
-    "pos_rank": 20,
-    "expert_rank": 24.2,
-    "pct_change": -0.24,
+    "pos_rank": 16,
+    "expert_rank": null,
+    "pct_change": -0.1,
     "preseason_avg": 6.9,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10403,8 +10403,8 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 14,
-    "pct_owned": 24.43,
-    "pct_started": 4.29,
+    "pct_owned": 24.42,
+    "pct_started": 4.26,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -10417,7 +10417,7 @@
     "acquired": null,
     "pos_rank": 42,
     "expert_rank": null,
-    "pct_change": -0.12,
+    "pct_change": -0.13,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -10433,8 +10433,8 @@
     "proj_season_pts": 13.2,
     "proj_avg": 6.6,
     "bye_week": 5,
-    "pct_owned": 16.26,
-    "pct_started": 2.43,
+    "pct_owned": 16.24,
+    "pct_started": 2.41,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -10447,7 +10447,7 @@
     "acquired": null,
     "pos_rank": 21,
     "expert_rank": null,
-    "pct_change": -0.31,
+    "pct_change": -0.23,
     "preseason_avg": 5.9,
     "waivers_until": null
    },
@@ -10463,7 +10463,7 @@
     "proj_season_pts": 16.6,
     "proj_avg": 5.5,
     "bye_week": 13,
-    "pct_owned": 12.33,
+    "pct_owned": 12.34,
     "pct_started": 1.81,
     "week": {
      "slot": "FA",
@@ -10476,8 +10476,8 @@
     },
     "acquired": null,
     "pos_rank": 31,
-    "expert_rank": 21.0,
-    "pct_change": -0.04,
+    "expert_rank": 19.4,
+    "pct_change": 0.0,
     "preseason_avg": 7.9,
     "waivers_until": null
    },
@@ -10507,7 +10507,7 @@
     "acquired": null,
     "pos_rank": 27,
     "expert_rank": null,
-    "pct_change": -0.04,
+    "pct_change": 0.01,
     "preseason_avg": 1.8,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10523,8 +10523,8 @@
     "proj_season_pts": 25.3,
     "proj_avg": 8.4,
     "bye_week": 11,
-    "pct_owned": 7.44,
-    "pct_started": 3.38,
+    "pct_owned": 7.45,
+    "pct_started": 3.39,
     "week": {
      "slot": "FA",
      "proj": 8.8,
@@ -10537,7 +10537,7 @@
     "acquired": null,
     "pos_rank": 35,
     "expert_rank": null,
-    "pct_change": -0.03,
+    "pct_change": 0.0,
     "preseason_avg": 6.9,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10567,7 +10567,7 @@
     "acquired": null,
     "pos_rank": 69,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.0,
     "preseason_avg": 0.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10583,8 +10583,8 @@
     "proj_season_pts": 21.7,
     "proj_avg": 7.2,
     "bye_week": 11,
-    "pct_owned": 5.31,
-    "pct_started": 2.17,
+    "pct_owned": 5.32,
+    "pct_started": 2.18,
     "week": {
      "slot": "FA",
      "proj": 7.3,
@@ -10596,8 +10596,8 @@
     },
     "acquired": null,
     "pos_rank": 25,
-    "expert_rank": 18.0,
-    "pct_change": 0.06,
+    "expert_rank": 16.6,
+    "pct_change": 0.08,
     "preseason_avg": 3.0,
     "waivers_until": null
    },
@@ -10626,8 +10626,8 @@
     },
     "acquired": null,
     "pos_rank": 26,
-    "expert_rank": 15.8,
-    "pct_change": -0.02,
+    "expert_rank": 14.6,
+    "pct_change": 0.0,
     "preseason_avg": 6.8,
     "waivers_until": null
    },
@@ -10643,8 +10643,8 @@
     "proj_season_pts": 15.2,
     "proj_avg": 5.1,
     "bye_week": 9,
-    "pct_owned": 3.99,
-    "pct_started": 1.13,
+    "pct_owned": 4.0,
+    "pct_started": 1.14,
     "week": {
      "slot": "FA",
      "proj": 7.4,
@@ -10655,9 +10655,9 @@
      "game": "2026-12-27 18:00:00"
     },
     "acquired": null,
-    "pos_rank": 33,
-    "expert_rank": 20.5,
-    "pct_change": 0.09,
+    "pos_rank": 34,
+    "expert_rank": 19.2,
+    "pct_change": 0.11,
     "preseason_avg": 4.8,
     "waivers_until": null
    },
@@ -10686,8 +10686,8 @@
     },
     "acquired": null,
     "pos_rank": 29,
-    "expert_rank": 18.1,
-    "pct_change": -0.02,
+    "expert_rank": 16.8,
+    "pct_change": 0.0,
     "preseason_avg": 4.4,
     "waivers_until": null
    },
@@ -10717,7 +10717,7 @@
     "acquired": null,
     "pos_rank": 56,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.0,
     "preseason_avg": 0.5,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10745,9 +10745,9 @@
      "game": "2026-12-25 21:30:00"
     },
     "acquired": null,
-    "pos_rank": 50,
+    "pos_rank": 51,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.0,
     "preseason_avg": 4.0,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    }
@@ -10765,8 +10765,8 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": 5,
-    "pct_owned": 28.43,
-    "pct_started": 18.03,
+    "pct_owned": 28.41,
+    "pct_started": 17.88,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -10779,7 +10779,7 @@
     "acquired": null,
     "pos_rank": 28,
     "expert_rank": null,
-    "pct_change": -0.1,
+    "pct_change": -0.13,
     "preseason_avg": 8.8,
     "waivers_until": null
    },
@@ -10795,7 +10795,7 @@
     "proj_season_pts": 0.0,
     "proj_avg": 0.0,
     "bye_week": null,
-    "pct_owned": 14.4,
+    "pct_owned": 14.39,
     "pct_started": 12.37,
     "week": {
      "slot": "FA",
@@ -10809,7 +10809,7 @@
     "acquired": null,
     "pos_rank": 34,
     "expert_rank": null,
-    "pct_change": 0.09,
+    "pct_change": -0.02,
     "preseason_avg": 0.0,
     "waivers_until": null
    },
@@ -10825,7 +10825,7 @@
     "proj_season_pts": 22.8,
     "proj_avg": 7.6,
     "bye_week": 13,
-    "pct_owned": 13.67,
+    "pct_owned": 13.66,
     "pct_started": 9.25,
     "week": {
      "slot": "FA",
@@ -10838,8 +10838,8 @@
     },
     "acquired": null,
     "pos_rank": 30,
-    "expert_rank": 17.0,
-    "pct_change": -0.02,
+    "expert_rank": 15.4,
+    "pct_change": -0.03,
     "preseason_avg": 8.9,
     "waivers_until": null
    },
@@ -10855,7 +10855,7 @@
     "proj_season_pts": 27.9,
     "proj_avg": 9.3,
     "bye_week": 5,
-    "pct_owned": 11.7,
+    "pct_owned": 11.71,
     "pct_started": 9.48,
     "week": {
      "slot": "FA",
@@ -10868,8 +10868,8 @@
     },
     "acquired": null,
     "pos_rank": 35,
-    "expert_rank": 10.6,
-    "pct_change": -0.07,
+    "expert_rank": 9.4,
+    "pct_change": -0.02,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -10898,8 +10898,8 @@
     },
     "acquired": null,
     "pos_rank": 20,
-    "expert_rank": 17.8,
-    "pct_change": -0.06,
+    "expert_rank": 16.1,
+    "pct_change": -0.03,
     "preseason_avg": 7.7,
     "waivers_until": null
    },
@@ -10929,7 +10929,7 @@
     "acquired": null,
     "pos_rank": 25,
     "expert_rank": null,
-    "pct_change": -0.01,
+    "pct_change": 0.0,
     "preseason_avg": 8.1,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -10958,7 +10958,7 @@
     },
     "acquired": null,
     "pos_rank": 23,
-    "expert_rank": 16.8,
+    "expert_rank": 15.5,
     "pct_change": 0.02,
     "preseason_avg": 7.9,
     "waivers_until": null
@@ -10987,7 +10987,7 @@
      "game": null
     },
     "acquired": null,
-    "pos_rank": 31,
+    "pos_rank": 32,
     "expert_rank": null,
     "pct_change": 0.0,
     "preseason_avg": 0.0,
@@ -11006,7 +11006,7 @@
     "proj_avg": 0.0,
     "bye_week": 9,
     "pct_owned": 0.95,
-    "pct_started": 0.53,
+    "pct_started": 0.52,
     "week": {
      "slot": "FA",
      "proj": 0.0,
@@ -11019,7 +11019,7 @@
     "acquired": null,
     "pos_rank": 38,
     "expert_rank": null,
-    "pct_change": -0.06,
+    "pct_change": -0.05,
     "preseason_avg": null,
     "waivers_until": null
    },
@@ -11035,7 +11035,7 @@
     "proj_season_pts": 24.3,
     "proj_avg": 8.1,
     "bye_week": 8,
-    "pct_owned": 0.69,
+    "pct_owned": 0.7,
     "pct_started": 0.51,
     "week": {
      "slot": "FA",
@@ -11048,7 +11048,7 @@
     },
     "acquired": null,
     "pos_rank": 33,
-    "expert_rank": 11.6,
+    "expert_rank": 10.1,
     "pct_change": 0.01,
     "preseason_avg": null,
     "waivers_until": null
@@ -11067,8 +11067,8 @@
     "proj_season_pts": 16.8,
     "proj_avg": 1.0,
     "bye_week": 8,
-    "pct_owned": 50.97,
-    "pct_started": 47.84,
+    "pct_owned": 51.11,
+    "pct_started": 47.98,
     "week": {
      "slot": "FA",
      "proj": 7.7,
@@ -11080,8 +11080,8 @@
     },
     "acquired": null,
     "pos_rank": 25,
-    "expert_rank": 3.1,
-    "pct_change": 0.78,
+    "expert_rank": 2.5,
+    "pct_change": 0.98,
     "preseason_avg": 5.0,
     "waivers_until": null
    },
@@ -11097,8 +11097,8 @@
     "proj_season_pts": 16.4,
     "proj_avg": 1.0,
     "bye_week": 6,
-    "pct_owned": 29.25,
-    "pct_started": 18.11,
+    "pct_owned": 29.26,
+    "pct_started": 18.12,
     "week": {
      "slot": "FA",
      "proj": 4.8,
@@ -11109,9 +11109,9 @@
      "game": "2026-12-26 21:30:00"
     },
     "acquired": null,
-    "pos_rank": 19,
-    "expert_rank": 16.1,
-    "pct_change": -0.22,
+    "pos_rank": 16,
+    "expert_rank": 20.4,
+    "pct_change": -0.09,
     "preseason_avg": 4.6,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -11127,8 +11127,8 @@
     "proj_season_pts": 13.1,
     "proj_avg": 0.8,
     "bye_week": 8,
-    "pct_owned": 12.16,
-    "pct_started": 6.08,
+    "pct_owned": 12.15,
+    "pct_started": 6.07,
     "week": {
      "slot": "FA",
      "proj": 2.8,
@@ -11139,9 +11139,9 @@
      "game": "2026-12-29 01:15:00"
     },
     "acquired": null,
-    "pos_rank": 17,
-    "expert_rank": 20.5,
-    "pct_change": -0.18,
+    "pos_rank": 18,
+    "expert_rank": 19.5,
+    "pct_change": -0.14,
     "preseason_avg": 5.2,
     "waivers_until": null
    },
@@ -11170,8 +11170,8 @@
     },
     "acquired": null,
     "pos_rank": 23,
-    "expert_rank": 19.9,
-    "pct_change": -0.03,
+    "expert_rank": 20.8,
+    "pct_change": -0.01,
     "preseason_avg": 4.6,
     "waivers_until": "Wed Dec 30, 03:00 AM ET"
    },
@@ -11200,8 +11200,8 @@
     },
     "acquired": null,
     "pos_rank": 29,
-    "expert_rank": 8.6,
-    "pct_change": 0.03,
+    "expert_rank": 8.0,
+    "pct_change": 0.04,
     "preseason_avg": 2.5,
     "waivers_until": null
    },
@@ -11230,7 +11230,7 @@
     },
     "acquired": null,
     "pos_rank": 31,
-    "expert_rank": 19.1,
+    "expert_rank": 17.0,
     "pct_change": -0.01,
     "preseason_avg": 4.1,
     "waivers_until": null
@@ -11260,8 +11260,8 @@
     },
     "acquired": null,
     "pos_rank": 30,
-    "expert_rank": 13.5,
-    "pct_change": -0.01,
+    "expert_rank": 12.1,
+    "pct_change": 0.0,
     "preseason_avg": 3.0,
     "waivers_until": null
    },
@@ -11290,7 +11290,7 @@
     },
     "acquired": null,
     "pos_rank": 26,
-    "expert_rank": 14.1,
+    "expert_rank": 12.8,
     "pct_change": 0.01,
     "preseason_avg": 3.0,
     "waivers_until": null
