@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sun Dec 27 2026, 09:27 AM ET · NFL week 16 · The Re-Todds
+Updated: Sun Dec 27 2026, 01:30 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -8,8 +8,8 @@ Updated: Sun Dec 27 2026, 09:27 AM ET · NFL week 16 · The Re-Todds
 
 | Seed | Team | Owner | Div | W-L-T | PF | PA | Streak | Waiver rank | ESPN playoff % | ESPN projected finish | Adds | Trades | Lineup moves |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 11 | 100.0 | 1 | 36 | 3 | 79 |
-| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 68 |
+| 1 | Big Papa | Alex | East | 13-1-0 | 1963.5 | 1504.4 | W7 | 11 | 100.0 | 1 | 36 | 3 | 81 |
+| 2 | Brock Hard for TDs **(me)** | Sina | West | 9-5-0 | 1846.7 | 1445.2 | L2 | 6 | 100.0 | 2 | 16 | 1 | 69 |
 | 3 | The Ghee-talians | Christian | East | 9-5-0 | 1831.3 | 1731.6 | W2 | 7 | 100.0 | 3 | 21 | 3 | 118 |
 | 4 | Baba Yaga Swede | Victor | East | 8-6-0 | 1672.8 | 1672.9 | W1 | 2 | 100.0 | 4 | 6 | 3 | 60 |
 | 5 | the blind side | Nick | West | 8-6-0 | 1576.4 | 1572.0 | L2 | 10 | 100.0 | 5 | 34 | 5 | 119 |
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Big Papa | 30.46 | 119.23 | vs | Baba Yaga Swede | 34.5 | 122.64 |
-| Brock Hard for TDs | 36.4 | 122.79 | vs | Christian McCracker | 27.9 | 117.13 |
-| The Ghee-talians | 44.3 | 113.96 | vs | the blind side | 71.48 | 119.44 |
-| Murderapolis | 47.44 | 108.73 | vs | Tuten the train | 55.2 | 92.96 |
-| Thr Short Bus | 29.0 | 97.13 | vs | GioDoesCokeOnKamara | 13.34 | 94.66 |
-| The Slim Reapers | 43.9 | 118.96 | vs | Frizztards | 13.0 | 95.93 |
+| Big Papa | 38.06 | 111.3 | vs | Baba Yaga Swede | 50.0 | 120.2 |
+| Brock Hard for TDs | 38.3 | 124.59 | vs | Christian McCracker | 31.6 | 115.16 |
+| The Ghee-talians | 48.66 | 114.28 | vs | the blind side | 71.48 | 114.99 |
+| Murderapolis | 51.34 | 104.22 | vs | Tuten the train | 57.3 | 91.38 |
+| Thr Short Bus | 55.2 | 109.95 | vs | GioDoesCokeOnKamara | 24.84 | 89.03 |
+| The Slim Reapers | 52.18 | 115.41 | vs | Frizztards | 39.34 | 101.29 |
 
 ## My schedule
 
