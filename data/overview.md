@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Sun Dec 27 2026, 01:30 PM ET · NFL week 16 · The Re-Todds
+Updated: Sun Dec 27 2026, 02:39 PM ET · NFL week 16 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Big Papa | 38.06 | 111.3 | vs | Baba Yaga Swede | 50.0 | 120.2 |
-| Brock Hard for TDs | 38.3 | 124.59 | vs | Christian McCracker | 31.6 | 115.16 |
-| The Ghee-talians | 48.66 | 114.28 | vs | the blind side | 71.48 | 114.99 |
-| Murderapolis | 51.34 | 104.22 | vs | Tuten the train | 57.3 | 91.38 |
-| Thr Short Bus | 55.2 | 109.95 | vs | GioDoesCokeOnKamara | 24.84 | 89.03 |
-| The Slim Reapers | 52.18 | 115.41 | vs | Frizztards | 39.34 | 101.29 |
+| Big Papa | 48.86 | 115.71 | vs | Baba Yaga Swede | 74.6 | 131.14 |
+| Brock Hard for TDs | 42.1 | 123.79 | vs | Christian McCracker | 44.4 | 121.08 |
+| The Ghee-talians | 55.6 | 113.22 | vs | the blind side | 80.68 | 118.82 |
+| Murderapolis | 63.44 | 101.86 | vs | Tuten the train | 67.3 | 95.3 |
+| Thr Short Bus | 58.2 | 110.43 | vs | GioDoesCokeOnKamara | 41.14 | 90.55 |
+| The Slim Reapers | 83.18 | 129.9 | vs | Frizztards | 43.64 | 91.36 |
 
 ## My schedule
 
