@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Mon Dec 28 2026, 01:04 AM ET · NFL week 16 · The Re-Todds
+Updated: Mon Dec 28 2026, 11:24 AM ET · NFL week 16 · The Re-Todds
 
 ## Trade offers
 
@@ -208,72 +208,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
-| Sat Dec 26, 02:32 PM ET | Big Papa | FA ADDED | Brian Robinson Jr. | RB | ATL |
-| Sat Dec 26, 02:32 PM ET | Big Papa | DROPPED | Emmett Johnson | RB | KC |
-| Sat Dec 26, 02:25 PM ET | Big Papa | DROPPED | Samaje Perine | RB | CIN |
-| Thu Dec 24, 06:34 PM ET | Big Papa | FA ADDED | Isaac TeSlaa | WR | DET |
-| Thu Dec 24, 06:34 PM ET | Big Papa | DROPPED | Jordyn Tyson | WR | NO |
-| Thu Dec 24, 03:57 PM ET | Big Papa | DROPPED | Dallas Goedert | TE | PHI |
-| Thu Dec 24, 03:57 PM ET | Big Papa | FA ADDED | Gunnar Helm | TE | TEN |
-| Thu Dec 24, 10:13 AM ET | Big Papa | DROPPED | Brian Robinson Jr. | RB | ATL |
-| Thu Dec 24, 10:13 AM ET | Big Papa | FA ADDED | Samaje Perine | RB | CIN |
-| Thu Dec 24, 07:02 AM ET | Baba Yaga Swede | DROPPED | Colts D/ST | D/ST | IND |
-| Thu Dec 24, 07:02 AM ET | Baba Yaga Swede | FA ADDED | Chargers D/ST | D/ST | LAC |
-| Wed Dec 23, 09:20 PM ET | Christian McCracker | DROPPED | Aaron Jones Sr. | RB | MIN |
-| Wed Dec 23, 09:20 PM ET | Christian McCracker | FA ADDED | Emanuel Wilson | RB | SEA |
-| Wed Dec 23, 03:17 AM ET | Christian McCracker | WAIVER ADDED | Harrison Wallace III | WR | ARI |
-| Wed Dec 23, 03:17 AM ET | Christian McCracker | DROPPED | Romeo Doubs | WR | NE |
-| Wed Dec 23, 03:17 AM ET | Big Papa | WAIVER ADDED | Brian Robinson Jr. | RB | ATL |
-| Wed Dec 23, 03:17 AM ET | Big Papa | DROPPED | Jonathon Brooks | RB | CAR |
-| Sun Dec 20, 06:31 PM ET | Brock Hard for TDs | FA ADDED | Isiah Pacheco | RB | DET |
-| Thu Dec 17, 11:20 PM ET | the blind side | FA ADDED | Ted Hurst III | WR | TB |
-| Thu Dec 17, 11:20 PM ET | the blind side | DROPPED | Simi Fehoko | WR | ARI |
-| Thu Dec 17, 11:12 PM ET | the blind side | FA ADDED | Raheim Sanders | RB | CLE |
-| Thu Dec 17, 11:12 PM ET | the blind side | DROPPED | Kendre Miller | RB | DAL |
-| Thu Dec 17, 07:40 PM ET | Thr Short Bus | FA ADDED | Tommy Tremble | TE | CAR |
-| Thu Dec 17, 07:40 PM ET | Thr Short Bus | DROPPED | Greg Dulcich | TE | MIA |
-| Thu Dec 17, 07:39 PM ET | Thr Short Bus | FA ADDED | Jets D/ST | D/ST | NYJ |
-| Thu Dec 17, 07:39 PM ET | Thr Short Bus | DROPPED | Saints D/ST | D/ST | NO |
-| Thu Dec 17, 01:47 PM ET | the blind side | DROPPED | Jashaun Corbin | RB | DAL |
-| Thu Dec 17, 01:47 PM ET | the blind side | FA ADDED | Kendre Miller | RB | DAL |
-| Wed Dec 16, 09:52 AM ET | Christian McCracker | FA ADDED | Sean Tucker | RB | TB |
-| Wed Dec 16, 09:52 AM ET | Christian McCracker | DROPPED | Chris Rodriguez Jr. | RB | JAX |
-| Wed Dec 16, 09:52 AM ET | Christian McCracker | DROPPED | A.J. Brown | WR | NE |
-| Wed Dec 16, 03:29 AM ET | the blind side | WAIVER ADDED | Cade Otton | TE | TB |
-| Wed Dec 16, 03:29 AM ET | the blind side | DROPPED | Mike Gesicki | TE | CIN |
-| Sun Dec 13, 08:39 AM ET | Brock Hard for TDs | DROPPED | Sam Roush | TE | CHI |
-| Sat Dec 12, 06:46 PM ET | Murderapolis | DROPPED | Justice Hill | RB | BAL |
-| Sat Dec 12, 06:46 PM ET | Murderapolis | FA ADDED | Dylan Sampson | RB | CLE |
-| Thu Dec 10, 06:23 PM ET | The Slim Reapers | DROPPED | Bam Knight | RB | ARI |
-| Thu Dec 10, 06:23 PM ET | The Slim Reapers | FA ADDED | Jaylen Wright | RB | MIA |
-| Thu Dec 10, 03:02 PM ET | Baba Yaga Swede | FA ADDED | Colts D/ST | D/ST | IND |
-| Thu Dec 10, 03:02 PM ET | Baba Yaga Swede | DROPPED | Bengals D/ST | D/ST | CIN |
-| Wed Dec 09, 01:32 PM ET | Big Papa | DROPPED | Geno Smith | QB | NYJ |
-| Wed Dec 09, 01:32 PM ET | Big Papa | FA ADDED | Anthony Richardson Sr. | QB | IND |
-| Wed Dec 09, 09:05 AM ET | Tuten the train | DROPPED | Gunnar Helm | TE | TEN |
-| Wed Dec 09, 09:05 AM ET | Tuten the train | FA ADDED | AJ Barner | TE | SEA |
-| Wed Dec 09, 08:56 AM ET | Murderapolis | FA ADDED | Panthers D/ST | D/ST | CAR |
-| Wed Dec 09, 08:56 AM ET | Murderapolis | DROPPED | Giants D/ST | D/ST | NYG |
-| Wed Dec 09, 08:56 AM ET | Murderapolis | DROPPED | Samaje Perine | RB | CIN |
-| Wed Dec 09, 08:56 AM ET | Murderapolis | FA ADDED | Justice Hill | RB | BAL |
-| Wed Dec 09, 08:52 AM ET | Big Papa | FA ADDED | Pat Bryant | WR | DEN |
-| Wed Dec 09, 08:52 AM ET | Big Papa | DROPPED | Xavier Hutchinson | WR | HOU |
-| Sun Dec 06, 12:55 PM ET | Tuten the train | DROPPED | AJ Barner | TE | SEA |
-| Sun Dec 06, 12:55 PM ET | Tuten the train | FA ADDED | Gunnar Helm | TE | TEN |
-| Sat Dec 05, 07:10 PM ET | Thr Short Bus | DROPPED | Anthony Richardson Sr. | QB | IND |
-| Sat Dec 05, 05:18 PM ET | the blind side | FA ADDED | Jashaun Corbin | RB | DAL |
-| Sat Dec 05, 05:18 PM ET | the blind side | DROPPED | Rachaad White | RB | WSH |
-| Sat Dec 05, 03:59 AM ET | Murderapolis | WAIVER ADDED | Devaughn Vele | WR | NO |
-| Sat Dec 05, 03:59 AM ET | Murderapolis | DROPPED | Treylon Burks | WR | WSH |
-| Sat Dec 05, 12:12 AM ET | The Ghee-talians | FA ADDED | Devin Singletary | RB | NYG |
-| Sat Dec 05, 12:12 AM ET | The Ghee-talians | DROPPED | De'Zhaun Stribling | WR | SF |
-| Fri Dec 04, 08:26 PM ET | the blind side | FA ADDED | Elic Ayomanor | WR | TEN |
-| Fri Dec 04, 08:26 PM ET | the blind side | DROPPED | Chimere Dike | WR | TEN |
-| Fri Dec 04, 04:36 PM ET | Murderapolis | DROPPED | Jadarian Price | RB | SEA |
-| Fri Dec 04, 04:36 PM ET | Murderapolis | FA ADDED | Samaje Perine | RB | CIN |
-| Thu Dec 03, 07:37 PM ET | Murderapolis | FA ADDED | Treylon Burks | WR | WSH |
-| Thu Dec 03, 07:37 PM ET | Murderapolis | DROPPED | Devaughn Vele | WR | NO |
-| Thu Dec 03, 06:49 PM ET | Frizztards | FA ADDED | Mack Hollins | WR | NE |
-| Thu Dec 03, 06:43 PM ET | Frizztards | FA ADDED | Baker Mayfield | QB | TB |
-| Thu Dec 03, 06:40 PM ET | Frizztards | DROPPED | Kenny Gainwell | RB | TB |
-| Thu Dec 03, 06:40 PM ET | Frizztards | FA ADDED | Woody Marks | RB | HOU |

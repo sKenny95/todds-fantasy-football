@@ -1,6 +1,9 @@
 # League overview
 
-Updated: Mon Dec 28 2026, 01:04 AM ET · NFL week 16 · The Re-Todds
+Updated: Mon Dec 28 2026, 11:24 AM ET · NFL week 16 · The Re-Todds
+
+**Problems in this pull (those sections may be empty or stale):**
+- activity: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
