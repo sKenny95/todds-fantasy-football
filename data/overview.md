@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Tue Dec 29 2026, 03:11 AM ET · NFL week 17 · The Re-Todds
+Updated: Tue Dec 29 2026, 12:09 PM ET · NFL week 17 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -32,7 +32,7 @@ Scores are live points so far; Proj is ESPN's projected final.
 | The Ghee-talians | 0.0 | 123.01 | vs | the blind side | 0.0 | 120.03 |
 | Tuten the train | 0.0 | 90.8 | vs | GioDoesCokeOnKamara | 0.0 | 90.63 |
 | Murderapolis | 0.0 | 104.5 | vs | The Slim Reapers | 0.0 | 109.72 |
-| Thr Short Bus | 0.0 | 94.61 | vs | Frizztards | 0.0 | 101.18 |
+| Thr Short Bus | 0.0 | 112.77 | vs | Frizztards | 0.0 | 101.18 |
 
 ## My schedule
 

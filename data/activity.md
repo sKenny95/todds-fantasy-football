@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Tue Dec 29 2026, 03:11 AM ET · NFL week 17 · The Re-Todds
+Updated: Tue Dec 29 2026, 12:09 PM ET · NFL week 17 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,8 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Tue Dec 29, 11:16 AM ET | Baba Yaga Swede | DROPPED | Brandon Aiyuk | WR | None |
+| Tue Dec 29, 11:16 AM ET | Baba Yaga Swede | DROPPED | David Montgomery | RB | HOU |
 | Sat Dec 26, 02:32 PM ET | Big Papa | FA ADDED | Brian Robinson Jr. | RB | ATL |
 | Sat Dec 26, 02:32 PM ET | Big Papa | DROPPED | Emmett Johnson | RB | KC |
 | Sat Dec 26, 02:25 PM ET | Big Papa | DROPPED | Samaje Perine | RB | CIN |
@@ -274,6 +276,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Thu Dec 03, 07:37 PM ET | Murderapolis | FA ADDED | Treylon Burks | WR | WSH |
 | Thu Dec 03, 07:37 PM ET | Murderapolis | DROPPED | Devaughn Vele | WR | NO |
 | Thu Dec 03, 06:49 PM ET | Frizztards | FA ADDED | Mack Hollins | WR | NE |
-| Thu Dec 03, 06:43 PM ET | Frizztards | FA ADDED | Baker Mayfield | QB | TB |
-| Thu Dec 03, 06:40 PM ET | Frizztards | DROPPED | Kenny Gainwell | RB | TB |
-| Thu Dec 03, 06:40 PM ET | Frizztards | FA ADDED | Woody Marks | RB | HOU |
