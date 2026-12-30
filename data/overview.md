@@ -1,6 +1,6 @@
 # League overview
 
-Updated: Tue Dec 29 2026, 06:27 PM ET · NFL week 17 · The Re-Todds
+Updated: Wed Dec 30 2026, 01:03 AM ET · NFL week 17 · The Re-Todds
 
 **My team:** Brock Hard for TDs (team id 2), 9-5-0, seed 2, waiver rank 6.
 
@@ -27,12 +27,12 @@ Scores are live points so far; Proj is ESPN's projected final.
 
 | Team | Score | Proj | vs | Team | Score | Proj |
 |---|---|---|---|---|---|---|
-| Brock Hard for TDs | 0.0 | 132.18 | vs | Baba Yaga Swede | 0.0 | 121.83 |
+| Brock Hard for TDs | 0.0 | 132.89 | vs | Baba Yaga Swede | 0.0 | 121.84 |
 | Big Papa | 0.0 | 132.15 | vs | Christian McCracker | 0.0 | 118.31 |
-| The Ghee-talians | 0.0 | 123.29 | vs | the blind side | 0.0 | 119.82 |
-| Tuten the train | 0.0 | 90.31 | vs | GioDoesCokeOnKamara | 0.0 | 90.59 |
-| Murderapolis | 0.0 | 104.66 | vs | The Slim Reapers | 0.0 | 110.92 |
-| Thr Short Bus | 0.0 | 110.35 | vs | Frizztards | 0.0 | 100.85 |
+| The Ghee-talians | 0.0 | 123.29 | vs | the blind side | 0.0 | 119.84 |
+| Tuten the train | 0.0 | 90.31 | vs | GioDoesCokeOnKamara | 0.0 | 90.65 |
+| Murderapolis | 0.0 | 104.66 | vs | The Slim Reapers | 0.0 | 110.41 |
+| Thr Short Bus | 0.0 | 110.37 | vs | Frizztards | 0.0 | 101.3 |
 
 ## My schedule
 
