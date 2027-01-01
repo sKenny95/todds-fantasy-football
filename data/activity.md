@@ -1,6 +1,6 @@
 # Trades and recent moves
 
-Updated: Thu Dec 31 2026, 06:27 PM ET · NFL week 17 · The Re-Todds
+Updated: Fri Jan 01 2027, 01:38 AM ET · NFL week 17 · The Re-Todds
 
 ## Trade offers
 
@@ -208,6 +208,10 @@ These never show in the ESPN app. They hint at who a team wanted.
 
 | When | Team | Move | Player | Pos | NFL |
 |---|---|---|---|---|---|
+| Thu Dec 31, 07:11 PM ET | the blind side | FA ADDED | Saints D/ST | D/ST | NO |
+| Thu Dec 31, 07:11 PM ET | the blind side | DROPPED | Commanders D/ST | D/ST | WSH |
+| Thu Dec 31, 07:00 PM ET | Brock Hard for TDs | DROPPED | Kyren Williams | RB | LAR |
+| Thu Dec 31, 07:00 PM ET | Brock Hard for TDs | FA ADDED | Kaelon Black | RB | SF |
 | Tue Dec 29, 11:16 AM ET | Baba Yaga Swede | DROPPED | Brandon Aiyuk | WR | None |
 | Tue Dec 29, 11:16 AM ET | Baba Yaga Swede | DROPPED | David Montgomery | RB | HOU |
 | Sat Dec 26, 02:32 PM ET | Big Papa | FA ADDED | Brian Robinson Jr. | RB | ATL |
@@ -273,6 +277,3 @@ These never show in the ESPN app. They hint at who a team wanted.
 | Fri Dec 04, 08:26 PM ET | the blind side | DROPPED | Chimere Dike | WR | TEN |
 | Fri Dec 04, 04:36 PM ET | Murderapolis | DROPPED | Jadarian Price | RB | SEA |
 | Fri Dec 04, 04:36 PM ET | Murderapolis | FA ADDED | Samaje Perine | RB | CIN |
-| Thu Dec 03, 07:37 PM ET | Murderapolis | FA ADDED | Treylon Burks | WR | WSH |
-| Thu Dec 03, 07:37 PM ET | Murderapolis | DROPPED | Devaughn Vele | WR | NO |
-| Thu Dec 03, 06:49 PM ET | Frizztards | FA ADDED | Mack Hollins | WR | NE |
